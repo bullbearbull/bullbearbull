@@ -33,6 +33,10 @@ DX·AX를 하려면 결국 자료를 옮기고 정리하는 ETL을 거쳐야 한
 </tr>
 </table>
 
+## 참여한 프로젝트
+
+- **[Stockelper](https://github.com/Stockelper-Lab)**: 가짜연구소(Pseudo-Lab) 오픈 리서치 팀 프로젝트
+
 ## 대회
 
 - **LG Aimers 3기** 온라인 채널 제품 판매량 예측: 본선 43팀 중 리더보드 2위
@@ -59,6 +63,8 @@ DX·AX를 하려면 결국 자료를 옮기고 정리하는 ETL을 거쳐야 한
 <summary><b>In English</b></summary>
 
 I am building [AutomaticETL](https://github.com/bullbearbull/AutomaticETL), a local ETL tool that extracts text and tables from 8 document formats (PDF, Hancom HWP/HWPX, Office), designs and loads databases from many Excel/CSV files, and searches original text without a vector DB.
+
+I also took part in [Stockelper](https://github.com/Stockelper-Lab), an open research team project at Pseudo-Lab.
 
 Certifications: Certified Investment Manager (Korea), Big Data Analysis Engineer, ADsP, AFPK.
 
