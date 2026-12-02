@@ -63,3 +63,5 @@ I am building [AutomaticETL](https://github.com/bullbearbull/AutomaticETL), a lo
 Certifications: Certified Investment Manager (Korea), Big Data Analysis Engineer, ADsP, AFPK.
 
 </details>
+
+<sub>Hancom과 한/글은 (주)한글과컴퓨터의, Microsoft·Office·Word·PowerPoint·Excel은 Microsoft Corporation의 상표 또는 등록상표입니다. AutomaticETL은 두 회사와 관계가 없으며, 지원하는 파일 형식을 설명하려고 이 이름을 씁니다.</sub>
