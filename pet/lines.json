@@ -2,6 +2,22 @@
   "lines": [
     {
       "kind": "news",
+      "title": "Inference Cooperative is AI under users' control",
+      "source": "docs.inference.coop",
+      "url": "https://docs.inference.coop/",
+      "reaction": "Members pay dues on a sliding scale and help govern it? Neat idea!",
+      "at": "2026-12-26T01:28+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out",
+      "source": "newscompass.live",
+      "url": "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
+      "reaction": "7,660번이나 왔다고? robots.txt는 자물쇠 아니고 표지판일 뿐이래, Huh!",
+      "at": "2026-12-26T01:28+09:00"
+    },
+    {
+      "kind": "news",
       "title": "The Grug Brained Developer",
       "source": "grugbrain.dev",
       "url": "https://grugbrain.dev/",
@@ -122,6 +138,30 @@
     },
     {
       "kind": "service",
+      "title": "n8n Werk: Run coding agents and bots in one open-source workspace",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/n8n-io",
+      "reaction": "코딩 에이전트랑 bot을 한 workspace에서 돌린다고? 오픈소스라니 궁금해!",
+      "at": "2026-12-26T01:28+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Railway Express: Give every coding agent its own copy of your cloud stack",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "reaction": "Every agent gets its own copy of the cloud stack? So many copies!",
+      "at": "2026-12-26T01:28+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source": "huggingface.co",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "reaction": "Wait, 모델이 확신하면 길게 한 줄, 헷갈리면 가지 치는 거래? Smart!",
+      "at": "2026-12-26T01:28+09:00"
+    },
+    {
+      "kind": "service",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "source": "mistral.ai",
       "url": "https://mistral.ai/news/mistral-discovery/",
@@ -204,6 +244,11 @@
     "https://mistral.ai/news/mistral-discovery/",
     "https://openai.com/index/chatgpt-financial-services-updates",
     "https://grugbrain.dev/",
-    "https://www.producthunt.com/products/fastdive"
+    "https://www.producthunt.com/products/fastdive",
+    "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "https://www.producthunt.com/products/railway-2",
+    "https://www.producthunt.com/products/n8n-io",
+    "https://docs.inference.coop/"
   ]
 }
