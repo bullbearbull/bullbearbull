@@ -1,10 +1,12 @@
 """3D 장면(scene.webp)에 모아 둔 대사 중 무작위로 고른 말풍선을 얹어 움직이는 그림을 만든다. 필요한 것은 Pillow 하나."""
 from __future__ import annotations
 
+import html
 import json
 import random
 import re
 import sys
+import urllib.parse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -108,7 +110,7 @@ def build(today: dict, out: Path) -> None:
                 fg = Image.merge("RGBA", [ch.point(lambda v: int(v * k)) for ch in (r, g, b)] + [a])
             img.alpha_composite(fg)
             for key, label, *beat in BEATS:
-                bubble(img, i / FPS, today[key], label, tuple(beat), c)
+                bubble(img, i / FPS, today[key], "Reading AI launches" if today[key]["kind"] == "service" else label, tuple(beat), c)
             d = ImageDraw.Draw(img)
             d.text((W - 24 - note.getlength(stamp), H - 28), stamp, font=note, fill="#8A7F72" if name == "light" else "#4A443C")
             img.putalpha(mask)
@@ -117,9 +119,35 @@ def build(today: dict, out: Path) -> None:
 
 
 def pick(lines: list[dict]) -> dict:
-    chosen = {kind: random.choice([x for x in lines if x["kind"] == kind]) for kind in ("news", "paper")}
+    """신문 장면에는 뉴스나 새 AI 서비스, 노트북 장면에는 논문을 하나씩."""
+    first = random.choice([k for k in ("news", "service") if any(x["kind"] == k for x in lines)])
+    chosen = {key: random.choice([x for x in lines if x["kind"] == kind]) for key, kind in (("news", first), ("paper", "paper"))}
     return chosen | {"date": datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")}
 
 
+def link(today: dict, readme: Path) -> None:
+    """README의 표시 사이에, 지금 그림에 나온 글의 원문 링크를 넣는다. 그림을 누르면 논문으로 간다."""
+    def href(item: dict) -> str:
+        if urllib.parse.urlsplit(item["url"]).scheme not in ("http", "https"):
+            raise ValueError("http(s) 주소가 아닙니다")
+        return html.escape(urllib.parse.quote(item["url"], safe=":/?&=#%~+,;@!$*-._()"), quote=True)
+
+    def name(item: dict) -> str:
+        title = item["title"] if len(item["title"]) <= 60 else item["title"][:59].rstrip() + "…"
+        return "".join(f"&#{ord(ch)};" if ch in "\\`*_[]~|@#:<>&'\"" else ch for ch in title)
+
+    text = readme.read_text("utf-8")
+    start, end = "<!-- pet:start -->", "<!-- pet:end -->"
+    before, rest = text.split(start, 1)
+    inside, after = rest.split(end, 1)
+    inside = re.sub(r'<a href="[^"]*">\n(\s*<picture>)', lambda m: f'<a href="{href(today["paper"])}">\n{m[1]}', inside, count=1)
+    line = " · ".join(f'<a href="{href(today[k])}">{name(today[k])}</a>' for k in ("news", "paper"))
+    inside = re.sub(r"<sub>.*?</sub>", lambda _: f"<sub>{line}</sub>", inside, count=1, flags=re.S)
+    readme.write_text(before + start + inside + end + after, "utf-8")
+
+
 if __name__ == "__main__":
-    build(pick(json.loads((HERE / "lines.json").read_text("utf-8"))["lines"]), Path(sys.argv[1] if len(sys.argv) > 1 else "out"))
+    today = pick(json.loads((HERE / "lines.json").read_text("utf-8"))["lines"])
+    build(today, Path(sys.argv[1] if len(sys.argv) > 1 else "out"))
+    if len(sys.argv) > 2:
+        link(today, Path(sys.argv[2]))

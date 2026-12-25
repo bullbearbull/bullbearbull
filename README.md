@@ -5,10 +5,16 @@
   <img src="https://raw.githubusercontent.com/bullbearbull/bullbearbull/main/assets/banner-light.svg" alt="정민우 Jeong Minwoo. 금융/시계열 데이터 분석, DX/AX, Quant" width="100%">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark.webp">
-  <img src="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light.webp" alt="신문과 논문을 읽고 반응하는 아기 곰. 대사는 AI가 씁니다." width="100%">
-</picture>
+<!-- pet:start -->
+<a href="https://github.com/bullbearbull">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark.webp">
+    <img src="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light.webp" alt="신문과 논문을 읽고 반응하는 아기 곰. 대사는 AI가 씁니다." width="100%">
+  </picture>
+</a>
+
+<sub></sub>
+<!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
 

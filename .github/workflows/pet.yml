@@ -32,14 +32,14 @@ jobs:
           AI_MODEL: ${{ vars.AI_MODEL }}
         run: python pet/react.py
       - name: Draw
-        run: python pet/compose.py "$RUNNER_TEMP/out"
+        run: python pet/compose.py "$RUNNER_TEMP/out" README.md
       - name: Save
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pet/lines.json
+          git add pet/lines.json README.md
           if ! git diff --cached --quiet; then
-            git commit -q -m "Pet: new lines"
+            git commit -q -m "Pet: new page"
             git pull -q --rebase origin main
             git push -q origin HEAD:main
           fi
