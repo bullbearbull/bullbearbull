@@ -2,6 +2,22 @@
   "lines": [
     {
       "kind": "news",
+      "title": "Getting Started with Open Models",
+      "source": "gist.github.com",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "reaction": "Open-weight means downloadable, not that it fits on my laptop!",
+      "at": "2026-12-25T22:48+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "Evenlab, a new color space",
+      "source": "meetevenlab.vercel.app",
+      "url": "https://meetevenlab.vercel.app/",
+      "reaction": "A button that stays readable in any hue? Clever, I want to see that!",
+      "at": "2026-12-25T22:48+09:00"
+    },
+    {
+      "kind": "news",
       "title": "What's New in Ruby 4.1",
       "source": "nithinbekal.com",
       "url": "https://nithinbekal.com/posts/ruby-4-1/",
@@ -15,6 +31,30 @@
       "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
       "reaction": "어우~ 쿼리 하나로 크리스마스 그림을 그린다고? 나도 해 볼래!",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction",
+      "source": "arXiv 2612.40368",
+      "url": "https://arxiv.org/abs/2612.40368",
+      "reaction": "Thirty years of bond hedges across three countries? That is a lot!",
+      "at": "2026-12-25T22:48+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "A Scalable Deep Graph Generative Framework for Digital Twin Networks",
+      "source": "arXiv 2612.40400",
+      "url": "https://arxiv.org/abs/2612.40400",
+      "reaction": "Grow or shrink a network graph on demand? That is handy for testing!",
+      "at": "2026-12-25T22:48+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems",
+      "source": "arXiv 2612.40380",
+      "url": "https://arxiv.org/abs/2612.40380",
+      "reaction": "임베딩이 진짜 물리 상태를 담고 있는지는 거의 테스트된 적이 없대? 궁금하다!",
+      "at": "2026-12-25T22:48+09:00"
     },
     {
       "kind": "paper",
@@ -47,6 +87,30 @@
       "url": "https://arxiv.org/abs/2612.26736",
       "reaction": "No retraining, even for variables it's never seen? Okay, that's wild.",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Roblox Build: Describe a game and Roblox builds it, right on your phone",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/roblox",
+      "reaction": "어우~ 말만 하면 게임을 뚝딱 만든다고? 폰으로도 된다니 신기하다!",
+      "at": "2026-12-25T22:48+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Sound Generation in ChatGPT and Codex: Generate realistic sound for games, videos and animations",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/chatgpt",
+      "reaction": "Game sounds made from a chat prompt? I wonder how real they sound.",
+      "at": "2026-12-25T22:48+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Introducing OpenAI Voyager",
+      "source": "openai.com",
+      "url": "https://openai.com/index/voyager",
+      "reaction": "어우~ 프롬프트 한 번으로 영상 전체를 만들었다고? 나도 해 볼래!",
+      "at": "2026-12-25T22:48+09:00"
     }
   ],
   "seen": [
@@ -66,6 +130,14 @@
     "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
     "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
     "https://arxiv.org/abs/2612.40551",
-    "https://arxiv.org/abs/2612.41379"
+    "https://arxiv.org/abs/2612.41379",
+    "https://www.producthunt.com/products/roblox",
+    "https://openai.com/index/voyager",
+    "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "https://arxiv.org/abs/2612.40380",
+    "https://www.producthunt.com/products/chatgpt",
+    "https://meetevenlab.vercel.app/",
+    "https://arxiv.org/abs/2612.40368",
+    "https://arxiv.org/abs/2612.40400"
   ]
 }

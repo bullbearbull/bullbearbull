@@ -13,7 +13,7 @@
   </picture>
 </a>
 
-<sub><a href="https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/">DuckDB Advent calendar&#58; a daily Christmas scene from a sing…</a> · <a href="https://arxiv.org/abs/2612.26736">Learning to forecast time series independently of the obser…</a></sub>
+<sub><a href="https://openai.com/index/voyager">Introducing OpenAI Voyager</a> · <a href="https://arxiv.org/abs/2612.26736">Learning to forecast time series independently of the obser…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
