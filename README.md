@@ -13,7 +13,7 @@
   </picture>
 </a>
 
-<sub><a href="https://openai.com/index/voyager">Introducing OpenAI Voyager</a> · <a href="https://arxiv.org/abs/2612.26736">Learning to forecast time series independently of the obser…</a></sub>
+<sub><a target="_blank" rel="noopener" href="https://openai.com/index/voyager">Introducing OpenAI Voyager</a> · <a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.26736">Learning to forecast time series independently of the obser…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)

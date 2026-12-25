@@ -21,7 +21,7 @@
       "title": "What's New in Ruby 4.1",
       "source": "nithinbekal.com",
       "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "reaction": "어우~ Ruby 부팅이 3.8배나 빨라졌대! 나도 겨울잠에서 이렇게 빨리 깨고 싶다!",
+      "reaction": "Whoa, Ruby 부팅이 3.8배나 빨라졌대! 나도 겨울잠에서 이렇게 빨리 깨고 싶다!",
       "at": "2026-12-25T22:35+09:00"
     },
     {
@@ -29,7 +29,7 @@
       "title": "DuckDB Advent calendar: a daily Christmas scene from a single SQL query",
       "source": "MotherDuck",
       "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
-      "reaction": "어우~ 쿼리 하나로 크리스마스 그림을 그린다고? 나도 해 볼래!",
+      "reaction": "Wait, 쿼리 하나로 Christmas scene을 그린다고? 나도 해 볼래!",
       "at": "2026-12-25T22:00+09:00"
     },
     {
@@ -53,7 +53,7 @@
       "title": "Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems",
       "source": "arXiv 2612.40380",
       "url": "https://arxiv.org/abs/2612.40380",
-      "reaction": "임베딩이 진짜 물리 상태를 담고 있는지는 거의 테스트된 적이 없대? 궁금하다!",
+      "reaction": "Hmm, embedding이 진짜 물리 상태를 담는지는 거의 테스트된 적이 없대!",
       "at": "2026-12-25T22:48+09:00"
     },
     {
@@ -61,7 +61,7 @@
       "title": "Non-Conservative Sinkhorn: Optimal Transport with Dissipation",
       "source": "arXiv 2612.40052",
       "url": "https://arxiv.org/abs/2612.40052",
-      "reaction": "어? 옮기는 중에 질량이 사라진다고? 그런 OT도 있구나!",
+      "reaction": "Huh, 옮기는 중에 질량이 사라진다고? 그런 optimal transport도 있구나!",
       "at": "2026-12-25T22:35+09:00"
     },
     {
@@ -69,7 +69,7 @@
       "title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
       "source": "arXiv 2612.40863",
       "url": "https://arxiv.org/abs/2612.40863",
-      "reaction": "파형은 달라도 규칙은 같다는 거지? 그럼 시작점 하나로 설명되는지 보면 되겠네!",
+      "reaction": "파형은 달라도 규칙은 같다는 거지? Okay, 시작점 하나로 설명되는지 보면 되겠네!",
       "at": "2026-12-25T22:35+09:00"
     },
     {
@@ -77,7 +77,7 @@
       "title": "Fusing Zero-Shot Foundation Model Forecasts with Arrival Hazards for Serverless Keep-Alive Decisions",
       "source": "arXiv 2612.40401",
       "url": "https://arxiv.org/abs/2612.40401",
-      "reaction": "예측 점수보다 실제 비용이 중요하다는 거네? 오호, 그건 진짜 그렇겠다!",
+      "reaction": "예측 점수보다 실제 비용이 중요하다는 거네? Makes sense!",
       "at": "2026-12-25T22:35+09:00"
     },
     {
@@ -93,7 +93,7 @@
       "title": "Roblox Build: Describe a game and Roblox builds it, right on your phone",
       "source": "producthunt.com",
       "url": "https://www.producthunt.com/products/roblox",
-      "reaction": "어우~ 말만 하면 게임을 뚝딱 만든다고? 폰으로도 된다니 신기하다!",
+      "reaction": "Wait, 말로 설명만 하면 폰에서 게임이 나온다고? So cool!",
       "at": "2026-12-25T22:48+09:00"
     },
     {
@@ -109,7 +109,7 @@
       "title": "Introducing OpenAI Voyager",
       "source": "openai.com",
       "url": "https://openai.com/index/voyager",
-      "reaction": "어우~ 프롬프트 한 번으로 영상 전체를 만들었다고? 나도 해 볼래!",
+      "reaction": "Whoa, prompt 하나로 영상 전체를 만들었다고? 나도 해 볼래!",
       "at": "2026-12-25T22:48+09:00"
     }
   ],

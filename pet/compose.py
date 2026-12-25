@@ -119,10 +119,19 @@ def build(today: dict, out: Path) -> None:
 
 
 def pick(lines: list[dict]) -> dict:
-    """신문 장면에는 뉴스나 새 AI 서비스, 노트북 장면에는 논문을 하나씩."""
-    first = random.choice([k for k in ("news", "service") if any(x["kind"] == k for x in lines)])
-    chosen = {key: random.choice([x for x in lines if x["kind"] == kind]) for key, kind in (("news", first), ("paper", "paper"))}
-    return chosen | {"date": datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")}
+    """신문 장면에는 뉴스나 새 AI 서비스, 노트북 장면에는 논문. 되도록 한쪽은 영어를 섞은 한국어, 한쪽은 전부 영어로."""
+    def korean(x: dict) -> bool:
+        return bool(re.search("[가-힣]", x["reaction"]))
+
+    paper = [x for x in lines if x["kind"] == "paper"]
+    shelves = [group for k in ("news", "service") if (group := [x for x in lines if x["kind"] == k])]
+    pairs = [(group, a, b) for group in range(len(shelves)) for a in shelves[group] for b in paper]
+    pairs = [x for x in pairs if korean(x[1]) != korean(x[2])] or pairs
+    want = random.choice(sorted({korean(x[1]) for x in pairs}))  # 어느 쪽이 영어인지도 번갈아
+    pairs = [x for x in pairs if korean(x[1]) == want]
+    shelf = random.choice(sorted({x[0] for x in pairs}))
+    _, first, second = random.choice([x for x in pairs if x[0] == shelf])
+    return {"news": first, "paper": second, "date": datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")}
 
 
 def link(today: dict, readme: Path) -> None:
