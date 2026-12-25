@@ -6,14 +6,14 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.40380">
+<a href="https://arxiv.org/abs/2612.40863">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark.webp">
     <img src="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light.webp" alt="신문과 논문을 읽고 반응하는 아기 곰. 대사는 AI가 씁니다." width="100%">
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/fastdive">Fastdive&#58; Talk to your Mac&#58; it sees your screen and does th…</a> · <a href="https://arxiv.org/abs/2612.40380">Do Embeddings Know the Physical States? A Benchmark for Rep…</a></sub>
+<sub><a href="https://www.producthunt.com/products/chatgpt">Sound Generation in ChatGPT and Codex&#58; Generate realistic s…</a> · <a href="https://arxiv.org/abs/2612.40863">CISE&#58; Time Series Anomaly Detection as Constrained Initial…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
