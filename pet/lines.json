@@ -2,6 +2,30 @@
   "lines": [
     {
       "kind": "news",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "source": "github.com",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "reaction": "Rotate two columns and every singular value stays put? Neat trick!",
+      "at": "2026-12-26T07:27+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "source": "developers.googleblog.com",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "reaction": "개념부터 찾고 SQL 짠대! 그래서 join 안 틀리는구나, Makes sense!",
+      "at": "2026-12-26T07:27+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "Hy4.1 Flash",
+      "source": "github.com",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "reaction": "Only 12B active per token out of 220B total? How does that even work?",
+      "at": "2026-12-26T07:27+09:00"
+    },
+    {
+      "kind": "news",
       "title": "Inference Cooperative is AI under users' control",
       "source": "docs.inference.coop",
       "url": "https://docs.inference.coop/",
@@ -138,6 +162,30 @@
     },
     {
       "kind": "service",
+      "title": "Neutrino-2: Frontier 26B reasoning in 4.8GB",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/neutrino-2",
+      "reaction": "26B reasoning in 4.8GB? How does that even fit? I want to know how!",
+      "at": "2026-12-26T07:27+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Bringing real-time security oversight to AI agents",
+      "source": "deepmind.google",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "reaction": "행동 전에 먼저 검사한다고? Nice, 그럼 웹페이지에 숨은 나쁜 명령도 걸러지는 거지?",
+      "at": "2026-12-26T07:27+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "HeyMint: Open-source voice assistant that lives in your Mac's notch",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/hey-mint",
+      "reaction": "A voice assistant hiding in the notch? I want to see that!",
+      "at": "2026-12-26T07:27+09:00"
+    },
+    {
+      "kind": "service",
       "title": "n8n Werk: Run coding agents and bots in one open-source workspace",
       "source": "producthunt.com",
       "url": "https://www.producthunt.com/products/n8n-io",
@@ -249,6 +297,12 @@
     "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
     "https://www.producthunt.com/products/railway-2",
     "https://www.producthunt.com/products/n8n-io",
-    "https://docs.inference.coop/"
+    "https://docs.inference.coop/",
+    "https://www.producthunt.com/products/hey-mint",
+    "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "https://github.com/italianconcerto/roguelm",
+    "https://www.producthunt.com/products/neutrino-2",
+    "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
   ]
 }
