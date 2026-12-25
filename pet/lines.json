@@ -2,6 +2,30 @@
   "lines": [
     {
       "kind": "news",
+      "title": "The Grug Brained Developer",
+      "source": "grugbrain.dev",
+      "url": "https://grugbrain.dev/",
+      "reaction": "Complexity보다 T-rex가 낫다니, 최소한 보이기라도 하잖아! Ha!",
+      "at": "2026-12-25T22:52+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "source": "jeffgeerling.com",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "reaction": "Wait, 126 CPU cores on a Mac? That is way more than I expected!",
+      "at": "2026-12-25T22:52+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "Shellvetica",
+      "source": "eieio.games",
+      "url": "https://eieio.games/shellvetica/",
+      "reaction": "Wait, 폰트 파일 하나로 OS가 돌아간다고? 나도 설치해 볼래!",
+      "at": "2026-12-25T22:52+09:00"
+    },
+    {
+      "kind": "news",
       "title": "Getting Started with Open Models",
       "source": "gist.github.com",
       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
@@ -31,6 +55,14 @@
       "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
       "reaction": "Wait, 쿼리 하나로 Christmas scene을 그린다고? 나도 해 볼래!",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices",
+      "source": "arXiv 2612.40219",
+      "url": "https://arxiv.org/abs/2612.40219",
+      "reaction": "A value that needs no fixed currency as its base? Neat idea!",
+      "at": "2026-12-25T22:52+09:00"
     },
     {
       "kind": "paper",
@@ -90,6 +122,30 @@
     },
     {
       "kind": "service",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "mistral.ai",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "reaction": "Even the thinking traces are released? So anyone can check the work!",
+      "at": "2026-12-25T22:52+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Vercel Drives: Persistent file storage for AI agents without a sandbox",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/vercel",
+      "reaction": "AI agent가 sandbox 없이도 파일을 계속 들고 있을 수 있다는 거지? Interesting!",
+      "at": "2026-12-25T22:52+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Fastdive: Talk to your Mac: it sees your screen and does the work",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/fastdive",
+      "reaction": "It sees my screen when I talk? Hmm, how does it know what I mean?",
+      "at": "2026-12-25T22:52+09:00"
+    },
+    {
+      "kind": "service",
       "title": "Roblox Build: Describe a game and Roblox builds it, right on your phone",
       "source": "producthunt.com",
       "url": "https://www.producthunt.com/products/roblox",
@@ -138,6 +194,16 @@
     "https://www.producthunt.com/products/chatgpt",
     "https://meetevenlab.vercel.app/",
     "https://arxiv.org/abs/2612.40368",
-    "https://arxiv.org/abs/2612.40400"
+    "https://arxiv.org/abs/2612.40400",
+    "https://www.producthunt.com/products/vercel",
+    "https://arxiv.org/abs/2612.40219",
+    "https://arxiv.org/abs/2612.41277",
+    "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "https://eieio.games/shellvetica/",
+    "https://arxiv.org/abs/2612.39882",
+    "https://mistral.ai/news/mistral-discovery/",
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "https://grugbrain.dev/",
+    "https://www.producthunt.com/products/fastdive"
   ]
 }
