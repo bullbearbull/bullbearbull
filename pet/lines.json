@@ -2,11 +2,59 @@
   "lines": [
     {
       "kind": "news",
+      "title": "Getting Started with Open Models",
+      "source": "gist.github.com",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "reaction": "오~ 코드 도구랑 모델도 부품처럼 갈아 끼울 수 있대! 신기하다~",
+      "at": "2026-12-25T22:35+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "Ruby 4.1.0 Released",
+      "source": "ruby-lang.org",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "reaction": "어우~ Ractor마다 GC 따로 돈다고? 병렬 돌릴 때 멈춤이 줄어드는 거면 좋겠다!",
+      "at": "2026-12-25T22:35+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "What's New in Ruby 4.1",
+      "source": "nithinbekal.com",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "reaction": "어우~ Ruby 부팅이 3.8배나 빨라졌대! 나도 겨울잠에서 이렇게 빨리 깨고 싶다!",
+      "at": "2026-12-25T22:35+09:00"
+    },
+    {
+      "kind": "news",
       "title": "DuckDB Advent calendar: a daily Christmas scene from a single SQL query",
       "source": "MotherDuck",
       "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
       "reaction": "어우~ 쿼리 하나로 크리스마스 그림을 그린다고? 나도 해 볼래!",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Non-Conservative Sinkhorn: Optimal Transport with Dissipation",
+      "source": "arXiv 2612.40052",
+      "url": "https://arxiv.org/abs/2612.40052",
+      "reaction": "어? 옮기는 중에 질량이 사라진다고? 그런 OT도 있구나!",
+      "at": "2026-12-25T22:35+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
+      "source": "arXiv 2612.40863",
+      "url": "https://arxiv.org/abs/2612.40863",
+      "reaction": "파형은 달라도 규칙은 같다는 거지? 그럼 시작점 하나로 설명되는지 보면 되겠네!",
+      "at": "2026-12-25T22:35+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Fusing Zero-Shot Foundation Model Forecasts with Arrival Hazards for Serverless Keep-Alive Decisions",
+      "source": "arXiv 2612.40401",
+      "url": "https://arxiv.org/abs/2612.40401",
+      "reaction": "예측 점수보다 실제 비용이 중요하다는 거네? 오호, 그건 진짜 그렇겠다!",
+      "at": "2026-12-25T22:35+09:00"
     },
     {
       "kind": "paper",
@@ -21,6 +69,14 @@
     "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
     "https://arxiv.org/abs/2612.26736",
     "https://twitter.com/wufang40615703/status/2136311263143874671",
-    "https://arxiv.org/abs/2612.40842"
+    "https://arxiv.org/abs/2612.40842",
+    "https://arxiv.org/abs/2612.41262",
+    "https://arxiv.org/abs/2612.40401",
+    "https://arxiv.org/abs/2612.40863",
+    "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+    "https://nithinbekal.com/posts/ruby-4-1/",
+    "https://arxiv.org/abs/2612.40052"
   ]
 }
