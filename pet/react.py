@@ -9,6 +9,8 @@ import html
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -17,8 +19,15 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 KST = timezone(timedelta(hours=9))
-NEWS_FEED = os.environ.get("NEWS_FEED") or "https://news.ycombinator.com/rss"
-PAPER_API = os.environ.get("PAPER_API") or (
+
+
+def env(name: str, default: str = "") -> str:
+    """설정 값. 붙여 넣을 때 딸려 온 앞뒤 공백은 버린다."""
+    return (os.environ.get(name) or "").strip() or default
+
+
+NEWS_FEED = env("NEWS_FEED") or "https://news.ycombinator.com/rss"
+PAPER_API = env("PAPER_API") or (
     "https://export.arxiv.org/api/query?search_query=cat:q-fin.ST+OR+cat:q-fin.CP+OR+%28cat:cs.LG+AND+abs:%22time+series%22%29"
     "&sortBy=submittedDate&sortOrder=descending&max_results=15"
 )
@@ -37,8 +46,15 @@ def get(url: str, limit: int = 2_000_000) -> bytes:
     if urllib.parse.urlsplit(url).scheme not in ("http", "https"):
         raise ValueError("http(s) 주소가 아닙니다")
     req = urllib.request.Request(url, headers={"User-Agent": "profile-pet/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as res:
-        return res.read(limit)
+    for wait in (5, 20, None):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as res:
+                return res.read(limit)
+        except urllib.error.HTTPError as e:  # 잠깐 바쁜 것이면 기다렸다 다시 묻는다
+            if e.code not in (429, 500, 502, 503, 504) or wait is None:
+                raise
+            time.sleep(wait)
+    raise AssertionError
 
 
 def clean(text: str | None, limit: int) -> str:
@@ -73,12 +89,15 @@ def paper_items(data: bytes) -> list[dict]:
 
 
 def ask(system: str, user: str) -> dict:
-    base = (os.environ.get("AI_BASE_URL") or "https://api.openai.com/v1").rstrip("/")
-    body = {"model": os.environ["AI_MODEL"], "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+    base = env("AI_BASE_URL", "https://api.openai.com/v1").rstrip("/")
+    body = {"model": env("AI_MODEL"), "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
     req = urllib.request.Request(f"{base}/chat/completions", json.dumps(body).encode(), {
-        "Content-Type": "application/json", "Authorization": f"Bearer {os.environ['AI_API_KEY']}"})
-    with urllib.request.urlopen(req, timeout=120) as res:
-        text = json.load(res)["choices"][0]["message"]["content"]
+        "Content-Type": "application/json", "Authorization": f"Bearer {env('AI_API_KEY')}"})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as res:
+            text = json.load(res)["choices"][0]["message"]["content"]
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"AI 요청 실패 {e.code}: {e.read(500).decode('utf-8', 'replace')}") from None
     found = re.search(r"\{.*\}", text, re.S)
     if not found:
         raise ValueError("AI 답이 JSON이 아닙니다")
