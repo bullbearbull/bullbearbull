@@ -2,131 +2,19 @@
   "lines": [
     {
       "kind": "news",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "source": "jeffgeerling.com",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "reaction": "헐, 맥에 CPU 코어가 128개나 돌아간다고? 나도 한번 돌려보고 싶다!",
-      "at": "2026-12-25T22:41+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "CollectWise (YC F24) Is Hiring",
-      "source": "ycombinator.com",
-      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-      "reaction": "1억 2천만 통 넘게 전화를 했다고? 헐, 그 숫자 실화냐!",
-      "at": "2026-12-25T22:41+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "Getting Started with Open Models",
-      "source": "gist.github.com",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "reaction": "오~ 코드 도구랑 모델도 부품처럼 갈아 끼울 수 있대! 신기하다~",
-      "at": "2026-12-25T22:35+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "Ruby 4.1.0 Released",
-      "source": "ruby-lang.org",
-      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-      "reaction": "어우~ Ractor마다 GC 따로 돈다고? 병렬 돌릴 때 멈춤이 줄어드는 거면 좋겠다!",
-      "at": "2026-12-25T22:35+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "What's New in Ruby 4.1",
-      "source": "nithinbekal.com",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "reaction": "어우~ Ruby 부팅이 3.8배나 빨라졌대! 나도 겨울잠에서 이렇게 빨리 깨고 싶다!",
-      "at": "2026-12-25T22:35+09:00"
-    },
-    {
-      "kind": "news",
       "title": "DuckDB Advent calendar: a daily Christmas scene from a single SQL query",
       "source": "MotherDuck",
       "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
-      "reaction": "어우~ 쿼리 하나로 크리스마스 그림을 그린다고? 나도 해 볼래!",
+      "reaction": "Wait, 쿼리 하나로 Christmas scene을 그린다고? 나도 해 볼래!",
       "at": "2026-12-25T22:00+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "ReMaTS: Residual Learning with History-Matched Difference Supervision for Text-Enhanced Time Series Forecasting",
-      "source": "arXiv 2612.40551",
-      "url": "https://arxiv.org/abs/2612.40551",
-      "reaction": "숫자 예측이 틀린 부분만 뉴스 글로 고친다는 거지? 똑똑하네!",
-      "at": "2026-12-25T22:41+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological Features",
-      "source": "arXiv 2612.39945",
-      "url": "https://arxiv.org/abs/2612.39945",
-      "reaction": "오, topological features 더하니까 탐지가 좀 좋아졌대!",
-      "at": "2026-12-25T22:41+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "CPformer: A Multi-Scale Cross-Patch Transformer for Time Series Forecasting",
-      "source": "arXiv 2612.40413",
-      "url": "https://arxiv.org/abs/2612.40413",
-      "reaction": "패치 크기 여러 개를 한 Transformer에 같이 넣는다고? 오호!",
-      "at": "2026-12-25T22:41+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Non-Conservative Sinkhorn: Optimal Transport with Dissipation",
-      "source": "arXiv 2612.40052",
-      "url": "https://arxiv.org/abs/2612.40052",
-      "reaction": "어? 옮기는 중에 질량이 사라진다고? 그런 OT도 있구나!",
-      "at": "2026-12-25T22:35+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
-      "source": "arXiv 2612.40863",
-      "url": "https://arxiv.org/abs/2612.40863",
-      "reaction": "파형은 달라도 규칙은 같다는 거지? 그럼 시작점 하나로 설명되는지 보면 되겠네!",
-      "at": "2026-12-25T22:35+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Fusing Zero-Shot Foundation Model Forecasts with Arrival Hazards for Serverless Keep-Alive Decisions",
-      "source": "arXiv 2612.40401",
-      "url": "https://arxiv.org/abs/2612.40401",
-      "reaction": "예측 점수보다 실제 비용이 중요하다는 거네? 오호, 그건 진짜 그렇겠다!",
-      "at": "2026-12-25T22:35+09:00"
     },
     {
       "kind": "paper",
       "title": "Learning to forecast time series independently of the observer",
       "source": "arXiv 2612.26736",
       "url": "https://arxiv.org/abs/2612.26736",
-      "reaction": "오… 처음 보는 변수도 재학습 없이 예측한다고? 이건 끝까지 읽어야겠다.",
+      "reaction": "처음 보는 변수도 retraining 없이 예측한다고? Okay, this is wild.",
       "at": "2026-12-25T22:00+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Roblox Build: Describe a game and Roblox builds it, right on your phone",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/roblox",
-      "reaction": "어우~ 말로 게임 설명하면 그대로 만들어 준다고? 폰으로도 된다니 신기하다!",
-      "at": "2026-12-25T22:41+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Sound Generation in ChatGPT and Codex: Generate realistic sound for games, videos and animations",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/chatgpt",
-      "reaction": "오, 게임이나 영상에 들어갈 소리도 AI가 만들어준다고? 신기하다!",
-      "at": "2026-12-25T22:41+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Apps in ElevenCreative: Turn the creative work you repeat into a one-click tool",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
-      "reaction": "어우~ 자주 하는 작업을 원클릭 툴로 만든다고? 나도 반복 작업 하나 앱으로 만들어 볼래!",
-      "at": "2026-12-25T22:41+09:00"
     }
   ],
   "seen": [
@@ -134,21 +22,6 @@
     "https://arxiv.org/abs/2612.26736",
     "https://twitter.com/wufang40615703/status/2136311263143874671",
     "https://arxiv.org/abs/2612.40842",
-    "https://arxiv.org/abs/2612.41262",
-    "https://arxiv.org/abs/2612.40401",
-    "https://arxiv.org/abs/2612.40863",
-    "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-    "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-    "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-    "https://nithinbekal.com/posts/ruby-4-1/",
-    "https://arxiv.org/abs/2612.40052",
-    "https://www.producthunt.com/products/roblox",
-    "https://arxiv.org/abs/2612.39945",
-    "https://www.producthunt.com/products/chatgpt",
-    "https://arxiv.org/abs/2612.40413",
-    "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
-    "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-    "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-    "https://arxiv.org/abs/2612.40551"
+    "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure"
   ]
 }
