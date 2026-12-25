@@ -2,91 +2,51 @@
   "lines": [
     {
       "kind": "news",
-      "title": "Getting Started with Open Models",
-      "source": "gist.github.com",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "reaction": "Oh, open-weight가 다운로드만 된다는 뜻이래? 내 PC선 안 돌아가네!",
-      "at": "2026-12-25T22:45+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "Evenlab, a new color space",
-      "source": "meetevenlab.vercel.app",
-      "url": "https://meetevenlab.vercel.app/",
-      "reaction": "Wait, hue만 바꿔도 contrast는 same이래? 신기하다!",
-      "at": "2026-12-25T22:45+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "source": "jeffgeerling.com",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "reaction": "Whoa, 라즈베리 파이에 AMD GPU 꽂고 macOS 돌린다고? Crazy!",
-      "at": "2026-12-25T22:45+09:00"
+      "title": "What's New in Ruby 4.1",
+      "source": "nithinbekal.com",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "reaction": "어우~ Ruby 부팅이 3.8배나 빨라졌대! 나도 겨울잠에서 이렇게 빨리 깨고 싶다!",
+      "at": "2026-12-25T22:35+09:00"
     },
     {
       "kind": "news",
       "title": "DuckDB Advent calendar: a daily Christmas scene from a single SQL query",
       "source": "MotherDuck",
       "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
-      "reaction": "Wait, 쿼리 하나로 Christmas scene을 그린다고? 나도 해 볼래!",
+      "reaction": "어우~ 쿼리 하나로 크리스마스 그림을 그린다고? 나도 해 볼래!",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Non-Conservative Sinkhorn: Optimal Transport with Dissipation",
+      "source": "arXiv 2612.40052",
+      "url": "https://arxiv.org/abs/2612.40052",
+      "reaction": "어? 옮기는 중에 질량이 사라진다고? 그런 OT도 있구나!",
+      "at": "2026-12-25T22:35+09:00"
     },
     {
       "kind": "paper",
       "title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
       "source": "arXiv 2612.40863",
       "url": "https://arxiv.org/abs/2612.40863",
-      "reaction": "Oh, 파형은 달라도 shared dynamics는 같대! 법칙 어기면 이상이라는 거지?",
-      "at": "2026-12-25T22:45+09:00"
+      "reaction": "파형은 달라도 규칙은 같다는 거지? 그럼 시작점 하나로 설명되는지 보면 되겠네!",
+      "at": "2026-12-25T22:35+09:00"
     },
     {
       "kind": "paper",
       "title": "Fusing Zero-Shot Foundation Model Forecasts with Arrival Hazards for Serverless Keep-Alive Decisions",
       "source": "arXiv 2612.40401",
       "url": "https://arxiv.org/abs/2612.40401",
-      "reaction": "Oh, 예측 정확도 말고 실제 비용으로 평가했대. Makes sense!",
-      "at": "2026-12-25T22:45+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction",
-      "source": "arXiv 2612.40368",
-      "url": "https://arxiv.org/abs/2612.40368",
-      "reaction": "Oh, 특정 조건에선 covariance 오차가 residual에만 달린대? 흥미롭다!",
-      "at": "2026-12-25T22:45+09:00"
+      "reaction": "예측 점수보다 실제 비용이 중요하다는 거네? 오호, 그건 진짜 그렇겠다!",
+      "at": "2026-12-25T22:35+09:00"
     },
     {
       "kind": "paper",
       "title": "Learning to forecast time series independently of the observer",
       "source": "arXiv 2612.26736",
       "url": "https://arxiv.org/abs/2612.26736",
-      "reaction": "처음 보는 변수도 retraining 없이 예측한다고? Okay, this is wild.",
+      "reaction": "No retraining, even for variables it's never seen? Okay, that's wild.",
       "at": "2026-12-25T22:00+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Roblox Build: Describe a game and Roblox builds it, right on your phone",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/roblox",
-      "reaction": "Oh, 게임을 말로 설명하면 폰에서 바로 만들어준다고? Crazy, 나도 해 볼래!",
-      "at": "2026-12-25T22:45+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Sound Generation in ChatGPT and Codex: Generate realistic sound for games, videos and animations",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/chatgpt",
-      "reaction": "Oh, 게임이랑 애니메이션 효과음도 ChatGPT가 만들어준대? Wild!",
-      "at": "2026-12-25T22:45+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Introducing OpenAI Voyager",
-      "source": "openai.com",
-      "url": "https://openai.com/index/voyager",
-      "reaction": "Wait, 프롬프트 하나로 영상 전체를 만들었다고? 완전 wild하다!",
-      "at": "2026-12-25T22:45+09:00"
     }
   ],
   "seen": [
@@ -94,18 +54,18 @@
     "https://arxiv.org/abs/2612.26736",
     "https://twitter.com/wufang40615703/status/2136311263143874671",
     "https://arxiv.org/abs/2612.40842",
-    "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-    "https://arxiv.org/abs/2612.40863",
-    "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
     "https://arxiv.org/abs/2612.41262",
-    "https://meetevenlab.vercel.app/",
-    "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-    "https://arxiv.org/abs/2612.40368",
     "https://arxiv.org/abs/2612.40401",
-    "https://www.producthunt.com/products/roblox",
-    "https://www.producthunt.com/products/chatgpt",
-    "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-    "https://arxiv.org/abs/2612.41379",
-    "https://openai.com/index/voyager"
+    "https://arxiv.org/abs/2612.40863",
+    "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+    "https://nithinbekal.com/posts/ruby-4-1/",
+    "https://arxiv.org/abs/2612.40052",
+    "https://arxiv.org/abs/2612.39945",
+    "https://arxiv.org/abs/2612.40413",
+    "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+    "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+    "https://arxiv.org/abs/2612.40551",
+    "https://arxiv.org/abs/2612.41379"
   ]
 }
