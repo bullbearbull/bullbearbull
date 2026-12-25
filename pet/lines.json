@@ -1,0 +1,26 @@
+{
+  "lines": [
+    {
+      "kind": "news",
+      "title": "DuckDB Advent calendar: a daily Christmas scene from a single SQL query",
+      "source": "MotherDuck",
+      "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
+      "reaction": "어우~ 쿼리 하나로 크리스마스 그림을 그린다고? 나도 해 볼래!",
+      "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Learning to forecast time series independently of the observer",
+      "source": "arXiv 2612.26736",
+      "url": "https://arxiv.org/abs/2612.26736",
+      "reaction": "오… 처음 보는 변수도 재학습 없이 예측한다고? 이건 끝까지 읽어야겠다.",
+      "at": "2026-12-25T22:00+09:00"
+    }
+  ],
+  "seen": [
+    "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
+    "https://arxiv.org/abs/2612.26736",
+    "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "https://arxiv.org/abs/2612.40842"
+  ]
+}

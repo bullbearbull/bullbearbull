@@ -1,9 +1,11 @@
-"""3D 장면(scene.webp)에 오늘의 말풍선을 얹어 움직이는 그림을 만든다. 필요한 것은 Pillow 하나."""
+"""3D 장면(scene.webp)에 모아 둔 대사 중 무작위로 고른 말풍선을 얹어 움직이는 그림을 만든다. 필요한 것은 Pillow 하나."""
 from __future__ import annotations
 
 import json
+import random
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont, ImageSequence
@@ -114,5 +116,10 @@ def build(today: dict, out: Path) -> None:
         frames[0].save(out / f"pet-{name}.webp", save_all=True, append_images=frames[1:], duration=1000 // FPS, loop=0, quality=78, method=4)
 
 
+def pick(lines: list[dict]) -> dict:
+    chosen = {kind: random.choice([x for x in lines if x["kind"] == kind]) for kind in ("news", "paper")}
+    return chosen | {"date": datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")}
+
+
 if __name__ == "__main__":
-    build(json.loads((HERE / "today.json").read_text("utf-8")), Path(sys.argv[1] if len(sys.argv) > 1 else "out"))
+    build(pick(json.loads((HERE / "lines.json").read_text("utf-8"))["lines"]), Path(sys.argv[1] if len(sys.argv) > 1 else "out"))
