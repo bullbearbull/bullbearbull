@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.33984">
+<a href="https://arxiv.org/abs/2612.40380">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/">How Google builds a data center supply chain AI platform wi…</a> · <a href="https://arxiv.org/abs/2612.33984">When Does Text Help? Learning Predictive Utility for Text-A…</a></sub>
+<sub><a href="https://www.producthunt.com/products/railway-2">Railway Express&#58; Give every coding agent its own copy of yo…</a> · <a href="https://arxiv.org/abs/2612.40380">Do Embeddings Know the Physical States? A Benchmark for Rep…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
