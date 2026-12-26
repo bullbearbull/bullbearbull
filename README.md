@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.40380">
+<a href="https://arxiv.org/abs/2612.40052">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/railway-2">Railway Express&#58; Give every coding agent its own copy of yo…</a> · <a href="https://arxiv.org/abs/2612.40380">Do Embeddings Know the Physical States? A Benchmark for Rep…</a></sub>
+<sub><a href="https://duckdb.org/2026/12/16/dux-preview.html">The dux Local User Interface for DuckDB (Preview)</a> · <a href="https://arxiv.org/abs/2612.40052">Non-Conservative Sinkhorn&#58; Optimal Transport with Dissipati…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
