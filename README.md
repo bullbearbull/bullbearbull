@@ -13,7 +13,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/hey-mint">HeyMint&#58; Open-source voice assistant that lives in your Mac…</a> · <a href="https://arxiv.org/abs/2612.40052">Non-Conservative Sinkhorn&#58; Optimal Transport with Dissipati…</a></sub>
+<sub><a href="https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0">Getting Started with Open Models</a> · <a href="https://arxiv.org/abs/2612.40052">Non-Conservative Sinkhorn&#58; Optimal Transport with Dissipati…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
