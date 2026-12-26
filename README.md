@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.33984">
+<a href="https://arxiv.org/abs/2612.40368">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">Up to 4.5x faster LFM3 on laptops and phones with DFlash2 d…</a> · <a href="https://arxiv.org/abs/2612.33984">When Does Text Help? Learning Predictive Utility for Text-A…</a></sub>
+<sub><a href="https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/">DuckDB Advent calendar&#58; a daily Christmas scene from a sing…</a> · <a href="https://arxiv.org/abs/2612.40368">Which Covariance Errors Matter for Interest Rate Hedging? E…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
