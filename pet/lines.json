@@ -2,6 +2,30 @@
   "lines": [
     {
       "kind": "news",
+      "title": "Evil Attractor States in LLMs",
+      "source": "lesswrong.com",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "reaction": "Wait, AI끼리 그냥 놔뒀더니 attractor state로 빠진다고? 신기하네!",
+      "at": "2026-12-26T13:29+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "source": "mindstalk.net",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html",
+      "reaction": "Superhuman intelligence in thirty years, from 1993? Bold prediction!",
+      "at": "2026-12-26T13:29+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "Hardening Neural Networks for Space",
+      "source": "bair.berkeley.edu",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "reaction": "Wait, 우주에서 bit flip 하나로 모델이 조용히 망가진다고? 무서워!",
+      "at": "2026-12-26T13:29+09:00"
+    },
+    {
+      "kind": "news",
       "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
       "source": "github.com",
       "url": "https://github.com/italianconcerto/roguelm",
@@ -162,6 +186,22 @@
     },
     {
       "kind": "service",
+      "title": "Devin for iPhone and iPad: Start, steer and merge coding agent work from your phone",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/devin-by-cognition",
+      "reaction": "Wait, 폰으로 코딩 agent를 시키고 merge까지 한다고? 신기하네!",
+      "at": "2026-12-26T13:29+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "21st: Teach your coding agent your design taste",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "reaction": "Wait, my coding agent can learn my design taste? Neat idea!",
+      "at": "2026-12-26T13:29+09:00"
+    },
+    {
+      "kind": "service",
       "title": "Neutrino-2: Frontier 26B reasoning in 4.8GB",
       "source": "producthunt.com",
       "url": "https://www.producthunt.com/products/neutrino-2",
@@ -303,6 +343,11 @@
     "https://github.com/italianconcerto/roguelm",
     "https://www.producthunt.com/products/neutrino-2",
     "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://www.producthunt.com/products/devin-by-cognition",
+    "https://mindstalk.net/vinge/vinge-sing.html",
+    "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+    "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
   ]
 }
