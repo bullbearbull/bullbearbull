@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.40219">
+<a href="https://arxiv.org/abs/2612.40863">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/">How Google builds a data center supply chain AI platform wi…</a> · <a href="https://arxiv.org/abs/2612.40219">Maximum-Likelihood Value&#58; A Currency-Independent Standard o…</a></sub>
+<sub><a href="https://www.producthunt.com/products/fastdive">Fastdive&#58; Talk to your Mac&#58; it sees your screen and does th…</a> · <a href="https://arxiv.org/abs/2612.40863">CISE&#58; Time Series Anomaly Detection as Constrained Initial…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
