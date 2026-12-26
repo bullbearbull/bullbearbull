@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.40368">
+<a href="https://arxiv.org/abs/2612.26736">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/">How Google builds a data center supply chain AI platform wi…</a> · <a href="https://arxiv.org/abs/2612.40368">Which Covariance Errors Matter for Interest Rate Hedging? E…</a></sub>
+<sub><a href="https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/">Hardening Neural Networks for Space</a> · <a href="https://arxiv.org/abs/2612.26736">Learning to forecast time series independently of the obser…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
