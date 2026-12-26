@@ -2,6 +2,30 @@
   "lines": [
     {
       "kind": "news",
+      "title": "Third-Party Extension Repositories for DuckDB",
+      "source": "duckdb.org",
+      "url": "https://duckdb.org/2026/12/08/create-extension-repository.html",
+      "reaction": "Signatures get checked on every LOAD too? Extra paranoid, I like it.",
+      "at": "2026-12-27T07:27+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "\"LLM-unassisted development for PostgreSQL is no longer viable\"",
+      "source": "postgresql.org",
+      "url": "https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20",
+      "reaction": "LLM한테 bug 찾으라고 다시 시키면 진짜 찾아낸다니, 신기하네!",
+      "at": "2026-12-27T07:27+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "Making Healthcare Pricing Data Accessible in the Browser",
+      "source": "duckdb.org",
+      "url": "https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html",
+      "reaction": "Queries run on your device? Then the server bill stays tiny.",
+      "at": "2026-12-27T07:27+09:00"
+    },
+    {
+      "kind": "news",
       "title": "From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB",
       "source": "duckdb.org",
       "url": "https://duckdb.org/2026/12/22/ziran-adi-duckdb.html",
@@ -103,6 +127,30 @@
       "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
       "reaction": "쿼리 하나로 Christmas scene을 그린다고? 나도 해 볼래!",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting",
+      "source": "arXiv 2612.37399",
+      "url": "https://arxiv.org/abs/2612.37399",
+      "reaction": "Forecast the hidden state, not the full map each time? Less work.",
+      "at": "2026-12-27T07:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "From Which to When: Multiple Instance Learning for Temporal Localization in Time Series",
+      "source": "arXiv 2612.34242",
+      "url": "https://arxiv.org/abs/2612.34242",
+      "reaction": "이름만 있고 시각은 없는 label이라니, 언제 뭐 했는지 모르는 일기장 같잖아!",
+      "at": "2026-12-27T07:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Concealed instability in an extended Ornstein-Uhlenbeck process",
+      "source": "arXiv 2612.37585",
+      "url": "https://arxiv.org/abs/2612.37585",
+      "reaction": "Calm on the surface, yet secretly unstable? Sneaky little process.",
+      "at": "2026-12-27T07:27+09:00"
     },
     {
       "kind": "paper",
@@ -239,6 +287,14 @@
       "url": "https://arxiv.org/abs/2612.26736",
       "reaction": "No retraining, even for variables it's never seen? Okay, that's wild.",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Animating worlds",
+      "source": "openai.com",
+      "url": "https://openai.com/index/animating-worlds",
+      "reaction": "Lighting이랑 camera를 따로 고칠 수 있대? 나도 숲속 scene 하나 만들어봐야지!",
+      "at": "2026-12-27T07:27+09:00"
     },
     {
       "kind": "service",
@@ -459,7 +515,14 @@
     "https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html",
     "https://arxiv.org/abs/2612.38801",
     "https://www.producthunt.com/products/google-flow",
-    "https://arxiv.org/abs/2612.37692"
+    "https://arxiv.org/abs/2612.37692",
+    "https://arxiv.org/abs/2612.37585",
+    "https://arxiv.org/abs/2612.34242",
+    "https://openai.com/index/animating-worlds",
+    "https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20",
+    "https://duckdb.org/2026/12/08/create-extension-repository.html",
+    "https://arxiv.org/abs/2612.37399",
+    "https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html"
   ],
   "shelf": [
     {
@@ -523,16 +586,16 @@
       "text": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero."
     },
     {
-      "title": "Concealed instability in an extended Ornstein-Uhlenbeck process",
-      "url": "https://arxiv.org/abs/2612.37585",
-      "source": "arXiv 2612.37585",
-      "text": "Mean-reverting diffusions, and the Ornstein-Uhlenbeck process in particular, are widely used to model interest rates and other financial quantities. In their standard formulation, the mean-reversion rate is positive, so deviations from a long-run equilibrium are damped over time. We remove this sign restriction and consider an extended Ornstein-Uhlenbeck process in which the reversion parameter may also be negative. A negative parameter changes the qualitative behaviour of the process: deviations from equilibrium are amplified rather than damped, producing an unstable regime. We show that this instability need not be immediately visible in commonly used moment-based indicators. In particular, for suitable parameter values, an unstable process can have a smaller absolute mean displacement than a stable process over an arbitrarily long finite period. Variance behaves differently when the two processes have the same volatility: in that case, the variance of the unstable process is always larger. However, if the unstable process has sufficiently lower volatility, its variance can remain below that of the stable process for an arbitrarily long finite period. We establish these properties analytically in three theorems and illustrate them numerically. The results show that the absence of large fluctuations over a finite observation window does not, by itself, imply dynamic stability. They also highlight a limitation of assessing instability solely through marginal moments such as mean displacement and variance. The analysis provides a simple theoretical mechanism through which an unstable process can temporarily resemble relatively secure dynamics and motivates extensions with time-varying or regime-switching reversion parameters."
-    },
-    {
       "title": "Additive Mixtures for Fast S&P 500/VIX Joint Calibration",
       "url": "https://arxiv.org/abs/2612.37581",
       "source": "arXiv 2612.37581",
       "text": "We propose a new approach to the joint calibration of S\\&P~500 and VIX options based on time-inhomogeneous mixtures of Lévy increments. The log-price is modeled as an additive process whose increments, defined on the S\\&P~500 and VIX maturity dates, are mixtures of infinitely divisible random variables. The framework is general, and we show results for mixtures of normal inverse Gaussian (NIG) and Carr--Geman--Madan--Yor (CGMY) random variables. Both S\\&P~500 and VIX options are priced in closed form, so the model calibrates very quickly. On market data, the additive NIG and CGMY mixtures fit both smiles better than comparable benchmarks (Heston, Bates and the quintic Ornstein--Uhlenbeck model) and are also faster: compared with the quintic model, they reduce the overall calibration error by 25--50\\% and the VIX error by about 60\\%, while calibrating more than ten times faster. The model performs well even when the mixture acts on a single parameter, and the calibrated law of the mixed parameter remains stable across consecutive trading days."
+    },
+    {
+      "title": "Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process",
+      "url": "https://arxiv.org/abs/2612.37253",
+      "source": "arXiv 2612.37253",
+      "text": "How often must we observe the driving Brownian motion to estimate the variance at maturity $T$ in a rough volatility model? One might expect integrated variance to be easier to estimate because integration averages out short-term fluctuations. We show that the observation counts for the two tasks grow at the same exponential rate. We study a class of Markovian approximations of the Volterra square-root process in which positive sums of exponentials replace the singular kernel. We write $C_n$ for the value of the approximating kernel at zero. As $C_n$ grows to infinity and the target mean-square error $ε_n$ tends to zero, the minimum number of observations $N_n$ for either quantity satisfies $\\log N_n\\sim c(T) C_n\\log(1/ε_n)$. We determine the constant $c(T)$ explicitly and show that it is independent of the mean reversion rate. Choosing each observation time adaptively from past observations does not improve this leading term, even under a bound on the expected number of observations. Two Euler schemes attain it on uniform grids. By contrast, two CIR schemes reproduce the limiting probability that terminal variance lies in an exponentially shrinking interval near zero using only polynomially many time steps in $C_n$. In the limiting model, even the entire Brownian path fails to determine either quantity at any fixed positive maturity."
     }
   ]
 }
