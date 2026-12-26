@@ -2,6 +2,30 @@
   "lines": [
     {
       "kind": "news",
+      "title": "The dux Local User Interface for DuckDB (Preview)",
+      "source": "duckdb.org",
+      "url": "https://duckdb.org/2026/12/16/dux-preview.html",
+      "reaction": "Data never leaving the laptop? Good, my honey stash stays private too.",
+      "at": "2026-12-26T19:27+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "From SQL Bridge to Agent Infrastructure: DuckDB at Hex",
+      "source": "duckdb.org",
+      "url": "https://duckdb.org/2026/12/23/hex-agent-infrastructure.html",
+      "reaction": "DuckDB를 라이브러리로 붙였더니 이틀 만에 돌았대. 작은 시작이 이렇게 커졌네!",
+      "at": "2026-12-26T19:27+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "One Postgres branch after another",
+      "source": "boringsql.com",
+      "url": "https://boringsql.com/posts/how-postgresql-branching/",
+      "reaction": "Copy a busy database and the clone can show rows nobody wrote.",
+      "at": "2026-12-26T19:27+09:00"
+    },
+    {
+      "kind": "news",
       "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
       "source": "causisresearch.com",
       "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
@@ -55,6 +79,30 @@
       "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
       "reaction": "쿼리 하나로 Christmas scene을 그린다고? 나도 해 볼래!",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "When Does Text Help? Learning Predictive Utility for Text-Augmented Time-Series Forecasting",
+      "source": "arXiv 2612.33984",
+      "url": "https://arxiv.org/abs/2612.33984",
+      "reaction": "Text that just repeats the numbers? Skipping it sounds smart to me.",
+      "at": "2026-12-26T19:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "source": "arXiv 2612.37911",
+      "url": "https://arxiv.org/abs/2612.37911",
+      "reaction": "학습 cutoff 이후 거래로 테스트했대. 외운 거 말고 진짜 실력 보려는 거지!",
+      "at": "2026-12-26T19:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Deconstructing Time-Series Foundation Model: From Architecture to Attribution",
+      "source": "arXiv 2612.35789",
+      "url": "https://arxiv.org/abs/2612.35789",
+      "reaction": "Better at classifying, worse at forecasting? Depends on the job.",
+      "at": "2026-12-26T19:27+09:00"
     },
     {
       "kind": "paper",
@@ -143,6 +191,30 @@
       "url": "https://arxiv.org/abs/2612.26736",
       "reaction": "No retraining, even for variables it's never seen? Okay, that's wild.",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Google Flow Agent: Make a 60-second video with voice and music in one chat",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/google",
+      "reaction": "One chat for a minute of video with sound? My tiny paws are lost.",
+      "at": "2026-12-26T19:27+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Second Brain for AI 4.2: One open-source memory for Claude, ChatGPT and Cursor",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "reaction": "Claude랑 ChatGPT랑 Cursor가 같은 기억을 공유한다고? 셋이 한 머리로 노는 거네!",
+      "at": "2026-12-26T19:27+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Loglane: Free Open Source observability for you and your agents",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/polylane",
+      "reaction": "A peephole for my agents? I'd lose track of them without one.",
+      "at": "2026-12-26T19:27+09:00"
     },
     {
       "kind": "service",
@@ -323,7 +395,16 @@
     "https://arxiv.org/abs/2612.33863",
     "https://arxiv.org/abs/2612.39630",
     "https://www.producthunt.com/products/bob-6",
-    "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/"
+    "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+    "https://arxiv.org/abs/2612.33984",
+    "https://arxiv.org/abs/2612.37911",
+    "https://www.producthunt.com/products/polylane",
+    "https://boringsql.com/posts/how-postgresql-branching/",
+    "https://duckdb.org/2026/12/23/hex-agent-infrastructure.html",
+    "https://duckdb.org/2026/12/16/dux-preview.html",
+    "https://www.producthunt.com/products/google",
+    "https://arxiv.org/abs/2612.35789",
+    "https://www.producthunt.com/products/second-brain-cloudflare"
   ],
   "shelf": [
     {
@@ -387,16 +468,16 @@
       "text": "Industrial sensor networks rarely produce synchronized, regularly sampled data. Channels report at different rates, on events or with delays, so at any moment only some sensors hold a current reading. Most forecasting models, however, expect a fully observed input on a regular grid. Mapping the readings onto a grid requires choices that change what a downstream model sees, and interpolation reads values that arrive later, which rules it out online. We propose to treat causal state estimation as an explicit intermediate task: at every event time, estimate the current value of every channel from the readings available up to that time only. Our framework is a causal estimator that embeds each reading by its value, summarizes each channel's recent readings and lets the channels exchange information through attention. Pre-trained once on a synthetic corpus of controlled and autonomous dynamical systems, it is applied to real systems without further training. To compare it with Time-Series Foundation Models (TSFMs), we recast state estimation as a forecasting problem with covariates; our estimator attains a lower mean squared error (MSE) and continuous ranked probability score (CRPS) than these models on all four public benchmark systems we evaluate, although they are orders of magnitude larger. Filling the missing history of four TSFMs with our causal estimates lowers their CRPS in 14 of 16 model-system pairs without retraining them, and a small read-out trained on the frozen estimator forecasts more accurately than every zero-shot TSFM on three of the four systems."
     },
     {
-      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-      "url": "https://arxiv.org/abs/2612.37911",
-      "source": "arXiv 2612.37911",
-      "text": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process."
-    },
-    {
       "title": "Neural De-Americanisation for Implied Volatility",
       "url": "https://arxiv.org/abs/2612.37692",
       "source": "arXiv 2612.37692",
       "text": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding, and ill-conditioned inverse problem. We propose a neural approach that directly learns the map from an American option chain to pseudo-European implied volatilities and residual carry under this local volatility assumption. We formulate a prior for American option chains by combining a generative volatility surface model learned from historical market data with samplers for interest rate and carry curves, discrete dividends, and bid-ask quotes. A transformer trained on this prior approximates marginal posterior quantiles of implied volatility and carry. After training, the transformer de-Americanises a real option chain in a single forward pass. On out-of-sample 2025 chains across nineteen US equities, over 99% of contracts reprice inside the quoted spread. On near-the-money Puts beyond three months, where assuming constant volatility introduces the largest bias, this share is 98%, compared with 88% under the classical procedure. At the same time, inference on CPU is more than an order of magnitude faster, by moving numerical American pricing to offline training data generation."
+    },
+    {
+      "title": "Automatic Continuity and Reference Measures for Law-Invariant Functionals on C_b",
+      "url": "https://arxiv.org/abs/2612.37664",
+      "source": "arXiv 2612.37664",
+      "text": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero."
     }
   ]
 }

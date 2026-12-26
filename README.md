@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.40401">
+<a href="https://arxiv.org/abs/2612.35789">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/">Wikipedia pageviews in R&#58; statistics articles lost &#62;50% of…</a> · <a href="https://arxiv.org/abs/2612.40401">Fusing Zero-Shot Foundation Model Forecasts with Arrival Ha…</a></sub>
+<sub><a href="https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html">Tracing PostgreSQL Production Builds with eBPF and Dwarf</a> · <a href="https://arxiv.org/abs/2612.35789">Deconstructing Time-Series Foundation Model&#58; From Architect…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
