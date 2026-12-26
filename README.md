@@ -46,13 +46,13 @@ Interactive tools I build for my own work. The 3D model viewer is in active deve
 <a href="https://bullbearbull.github.io/tools/open-model/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/main/assets/open-model-dark.webp">
-    <img src="https://raw.githubusercontent.com/bullbearbull/bullbearbull/main/assets/open-model-light.webp" alt="3D view of GLM 5.4: a token passes through 78 layers, and the 28 in the middle run twice." width="100%">
+    <img src="https://raw.githubusercontent.com/bullbearbull/bullbearbull/main/assets/open-model-light.webp" alt="3D views of open-weight models as a token passes through their layers: GLM 5.4, DeepSeek V4.1 Flash, Jamba, Mixtral 8x7B and GPT-2." width="100%">
   </picture>
 </a>
 
 | Tool | What it does |
 | --- | --- |
-| [Open-Weight Model Architecture 3D Visualization](https://bullbearbull.github.io/tools/open-model/) | Layers, experts and tokenizer of GLM 5.4 |
+| [Open-Weight Model Architecture 3D Visualization](https://bullbearbull.github.io/tools/open-model/) | Layers, MoE and tokenizers, compared across models |
 | [Options Payoff Simulator](https://bullbearbull.github.io/tools/options-payoff/) | Expiration P&L and break-even points |
 | [Bond Cash-Flow & Duration Simulator](https://bullbearbull.github.io/tools/bond-simulator/) | Price, duration, DV01 and convexity |
 | [TLS vs OLS Regression Explorer](https://bullbearbull.github.io/tools/tls-ols-explorer/) | Attenuation bias and orthogonal residuals |
