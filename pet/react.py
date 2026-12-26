@@ -169,7 +169,7 @@ def service_items(now: datetime) -> list[dict]:
 
 def plain_math(title: str) -> str:
     """논문 제목의 $O(d \\log T)$ 같은 수식 표시를 읽을 수 있는 글자로 바꾼다."""
-    return re.sub(r"\$([^$]*)\$", lambda m: re.sub(r"\s+", " ", re.sub(r"\\(?:mathcal|mathbb|mathrm|text|tilde|widetilde)\b|[{}\\]", "", m[1])).strip(), title)
+    return re.sub(r"\$([^$]*)\$", lambda m: re.sub(r"\s+", " ", re.sub(r"\\(?:mathcal|mathbb|mathrm|text|tilde|widetilde)\b|[{}\\]", "", m[1].replace("\\sqrt", "√"))).strip(), title)
 
 
 def paper_items(data: bytes) -> list[dict]:
