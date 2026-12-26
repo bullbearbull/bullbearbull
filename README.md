@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.38058">
+<a href="https://arxiv.org/abs/2612.40368">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html">Building Dynamic Analytical Queries in Java with jOOQ and D…</a> · <a href="https://arxiv.org/abs/2612.38058">Online portfolio selection with regret O(d log T) in memory…</a></sub>
+<sub><a href="https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/">How Google builds a data center supply chain AI platform wi…</a> · <a href="https://arxiv.org/abs/2612.40368">Which Covariance Errors Matter for Interest Rate Hedging? E…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
