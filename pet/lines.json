@@ -74,7 +74,7 @@
     },
     {
       "kind": "paper",
-      "title": "Online portfolio selection with regret $O(d \\log T)$ in memory and time per round independent of $T$",
+      "title": "Online portfolio selection with regret O(d log T) in memory and time per round independent of T",
       "source": "arXiv 2612.38058",
       "url": "https://arxiv.org/abs/2612.38058",
       "reaction": "라운드가 늘어도 메모리가 안 불어난대! Lean 4로 증명까지 했다니 Not bad at all!",

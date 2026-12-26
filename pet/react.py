@@ -56,9 +56,9 @@ BANNED = re.compile(r"https?:|www\.|@|매수|매도|종목|목표가|수익률|�
 VOICE = {
     "ko": "영어를 조금 섞은 한국어 반말로 말한다. 영어를 편하게 쓰는 한국 친구의 자연스러운 구어체, 공백 포함 25~50자, 한두 문장. 번역투 금지. "
           "문장의 뼈대와 서술어는 한국어로 하고, 감탄사, 짧은 맞장구, 원래 영어로 부르는 용어만 영어로 한다. '같다', '좋다' 같은 쉬운 말을 'same이래', 'good하다'처럼 바꾸지 않는다. "
-          "좋은 예: '쿼리 하나로 Christmas scene을 그린다고? Love it!' / '예측 점수보다 실제 비용으로 평가했대. Makes sense!' / 'Ruby 부팅이 3.8배 빨라졌다고? Not bad at all!' ",
+          "좋은 예: '쿼리 하나로 Christmas scene을 그린다고? 나도 Santa 한 줄 넣어야지!' / 'Forecast 점수 말고 실제 비용으로 채점했대. 이게 진짜 시험이지.' / 'Ruby 부팅이 3.8배 빨라졌다고? 나도 겨울잠에서 그렇게 깨고 싶다!' 예의 말을 그대로 가져다 쓰지 않는다. ",
     "en": "처음부터 끝까지 영어로만 말한다. 한글은 한 글자도 쓰지 않는다. 원어민이 혼잣말하듯 짧고 편한 구어체, 공백 포함 30~70자, 한두 문장. "
-          "좋은 예: 'A whole Christmas scene from one SQL query? I want to try that!' / 'No retraining, even for variables it has never seen? That is wild.' ",
+          "좋은 예: 'A whole Christmas scene from one SQL query? Santa runs on tables now.' / 'No retraining for variables it has never seen? I still need a nap first.' 예의 말을 그대로 가져다 쓰지 않는다. ",
 }
 STYLE = (
     "너는 깃허브 프로필에 사는 호기심 많은 아기 곰이다. 읽은 글에 혼잣말로 반응한다. "
@@ -167,6 +167,11 @@ def service_items(now: datetime) -> list[dict]:
     return interleave(piles, 40)
 
 
+def plain_math(title: str) -> str:
+    """논문 제목의 $O(d \\log T)$ 같은 수식 표시를 읽을 수 있는 글자로 바꾼다."""
+    return re.sub(r"\$([^$]*)\$", lambda m: re.sub(r"\s+", " ", re.sub(r"\\(?:mathcal|mathbb|mathrm|text|tilde|widetilde)\b|[{}\\]", "", m[1])).strip(), title)
+
+
 def paper_items(data: bytes) -> list[dict]:
     out = []
     for it in ET.fromstring(data).iter(f"{ATOM}entry"):
@@ -174,7 +179,7 @@ def paper_items(data: bytes) -> list[dict]:
         ident = re.sub(r"v\d+$", "", ident)
         if not re.fullmatch(r"\d{4}\.\d{4,5}", ident):
             continue
-        out.append(dict(title=clean(it.findtext(f"{ATOM}title"), 200), url=f"https://arxiv.org/abs/{ident}",
+        out.append(dict(title=plain_math(clean(it.findtext(f"{ATOM}title"), 200)), url=f"https://arxiv.org/abs/{ident}",
                         source=f"arXiv {ident}", text=clean(it.findtext(f"{ATOM}summary"), 4000)))
     return out
 
