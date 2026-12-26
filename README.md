@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.40052">
+<a href="https://arxiv.org/abs/2612.33984">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://duckdb.org/2026/12/16/dux-preview.html">The dux Local User Interface for DuckDB (Preview)</a> · <a href="https://arxiv.org/abs/2612.40052">Non-Conservative Sinkhorn&#58; Optimal Transport with Dissipati…</a></sub>
+<sub><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">Up to 4.5x faster LFM3 on laptops and phones with DFlash2 d…</a> · <a href="https://arxiv.org/abs/2612.33984">When Does Text Help? Learning Predictive Utility for Text-A…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
