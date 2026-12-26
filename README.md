@@ -39,6 +39,24 @@ Data ingestion, ETL, storage and agent automation. In active development.
 <a href="https://github.com/bullbearbull/AutomaticETL"><img src="assets/automaticetl.png" alt="AutomaticETL web UI showing tables extracted from a PDF report" width="60%"></a>
 </p>
 
+## Tools
+
+Interactive tools I build for my own work. The 3D model viewer is in active development.
+
+<a href="https://bullbearbull.github.io/tools/open-model/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/main/assets/open-model-dark.webp">
+    <img src="https://raw.githubusercontent.com/bullbearbull/bullbearbull/main/assets/open-model-light.webp" alt="3D view of GLM 5.4: a token passes through 78 layers, and the 28 in the middle run twice." width="100%">
+  </picture>
+</a>
+
+| Tool | What it does |
+| --- | --- |
+| [Open-Weight Model Architecture 3D Visualization](https://bullbearbull.github.io/tools/open-model/) | Layers, experts and tokenizer of GLM 5.4 |
+| [Options Payoff Simulator](https://bullbearbull.github.io/tools/options-payoff/) | Expiration P&L and break-even points |
+| [Bond Cash-Flow & Duration Simulator](https://bullbearbull.github.io/tools/bond-simulator/) | Price, duration, DV01 and convexity |
+| [TLS vs OLS Regression Explorer](https://bullbearbull.github.io/tools/tls-ols-explorer/) | Attenuation bias and orthogonal residuals |
+
 ## Stack
 
 Python · PyTorch · PyTorch Lightning · Hugging Face · DuckDB · PostgreSQL · SQLite · TypeScript · GitHub Actions
