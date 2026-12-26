@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers">21st&#58; Teach your coding agent your design taste</a> · <a href="https://arxiv.org/abs/2612.40401">Fusing Zero-Shot Foundation Model Forecasts with Arrival Ha…</a></sub>
+<sub><a href="https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/">Wikipedia pageviews in R&#58; statistics articles lost &#62;50% of…</a> · <a href="https://arxiv.org/abs/2612.40401">Fusing Zero-Shot Foundation Model Forecasts with Arrival Ha…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
