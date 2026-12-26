@@ -2,6 +2,30 @@
   "lines": [
     {
       "kind": "news",
+      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+      "source": "causisresearch.com",
+      "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
+      "reaction": "Push x by hand and see if y follows? Clever way to spot fake links.",
+      "at": "2026-12-26T14:33+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+      "source": "datascienceplus.com",
+      "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+      "reaction": "Bots get left out with one setting? Then my counts stay honest.",
+      "at": "2026-12-26T14:33+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "source": "jnidzwetzki.github.io",
+      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "reaction": "Debug build 없이 production build도 추적할 수 있다고? Wow, 대단하다!",
+      "at": "2026-12-26T14:33+09:00"
+    },
+    {
+      "kind": "news",
       "title": "Hardening Neural Networks for Space",
       "source": "bair.berkeley.edu",
       "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
@@ -31,6 +55,30 @@
       "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
       "reaction": "쿼리 하나로 Christmas scene을 그린다고? 나도 해 볼래!",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Finding the Zeitgeist in Time Series Foundation Models",
+      "source": "arXiv 2612.39630",
+      "url": "https://arxiv.org/abs/2612.39630",
+      "reaction": "시계열 모델 속은 아직 잘 모른대! 그걸 SAE로 열어본다니 궁금하다, Love it!",
+      "at": "2026-12-26T14:33+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "NEIN-TSF: Not Every Irregularity Is Noise in Time-Series Forecasting",
+      "source": "arXiv 2612.33863",
+      "url": "https://arxiv.org/abs/2612.33863",
+      "reaction": "Wait, not every weird blip should get copied forward? Makes sense.",
+      "at": "2026-12-26T14:33+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Online portfolio selection with regret $O(d \\log T)$ in memory and time per round independent of $T$",
+      "source": "arXiv 2612.38058",
+      "url": "https://arxiv.org/abs/2612.38058",
+      "reaction": "라운드가 늘어도 메모리가 안 불어난대! Lean 4로 증명까지 했다니 Not bad at all!",
+      "at": "2026-12-26T14:33+09:00"
     },
     {
       "kind": "paper",
@@ -95,6 +143,14 @@
       "url": "https://arxiv.org/abs/2612.26736",
       "reaction": "No retraining, even for variables it's never seen? Okay, that's wild.",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Bob: Open-source 3D engine your AI agent can drive",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/bob-6",
+      "reaction": "AI agent가 3D 엔진을 직접 운전한다고? Wow, 오픈소스라 뜯어볼 수 있겠다!",
+      "at": "2026-12-26T14:33+09:00"
     },
     {
       "kind": "service",
@@ -260,6 +316,87 @@
     "https://mindstalk.net/vinge/vinge-sing.html",
     "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
     "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-    "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+    "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "https://causisresearch.com/notes/odes-in-constant-memory/",
+    "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+    "https://arxiv.org/abs/2612.38058",
+    "https://arxiv.org/abs/2612.33863",
+    "https://arxiv.org/abs/2612.39630",
+    "https://www.producthunt.com/products/bob-6",
+    "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/"
+  ],
+  "shelf": [
+    {
+      "title": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency",
+      "url": "https://arxiv.org/abs/2612.40434",
+      "source": "arXiv 2612.40434",
+      "text": "If prices cannot be fully informative when information is costly, how inefficient must they be? This monograph establishes conditional equilibrium lower bounds across stated classes of economies, casting remaining inefficiency as a budget paid to information, trading capacity, and verification. Four laws quantify this budget. (I) In price-taking economies under the instrumental-value hypothesis (IV), aggregate risk tolerance times the squared Sharpe ratio of the price error is at least twice information expenditure; IV is derived from preferences where possible, its failures are documented, the sharp finite-state log-utility constant is proved under public-covariance normalization, and optimality holds by a verification theorem. (II) Free information still leaves a positive error floor when a moving fundamental is observed through finite-capacity channels. (III) With Gaussian values, observable entry in the monopoly window, and affine Markov continuation play, every pure-strategy Nash and sequential SPE has one strategic insider, leaving 1/3 of prior variance unresolved at an exponential announcement date in the continuous-trading limit; outside Gaussianity this ratio is at least 1/3 with equality only for the normal law. (IV) With stationary Gaussian trading and fixed charges, price discovery ends discontinuously at a maximal sustainable charge. Committed capacity gives a 2k floor; on-demand capacity alters this floor, breaks linear-in-charge bounds via randomized decoy profiles, and leaves the uniform equilibrium floor open. Extensions cover a joint budget theorem (proving no round trips for N >= 2 on a moving fundamental), nonlinear and non-Gaussian strategic laws, dynamic capacity, jumps, identification, and an empirical protocol. Algebraic and finite-state cores are checked in Lean 4; selected bounds use outward-rounded interval arithmetic."
+    },
+    {
+      "title": "Optimal contract design without martingale representation",
+      "url": "https://arxiv.org/abs/2612.40115",
+      "source": "arXiv 2612.40115",
+      "text": "This paper describes a new methodology for reducing the dynamic optimal contracting problems of the second-best type to the associated single-entity control problems. Such a reduction allows one to study the resulting problems via the dynamic programming principle (DPP). The proposed approach is based on the general idea of extending the state and control spaces of the principal by including the continuation value of the agent. One of the advantages of the proposed method, as compared to other methodologies in the existing mathematical literature, is that it does not require analysis of any globally defined forward and/or backward stochastic differential equations. In particular, it does not rely on the martingale representation property of the state process, which makes it applicable in discrete-time models. We implement this approach in a general (finite-horizon) discrete-time dynamic contracting problem of the second-best type, thus, making the aforementioned idea mathematically precise and highlighting the mechanism that leads to the desired reduction. Then, we use the resulting DPP representation of the solutions to investigate their behavior in the families of discrete-time models that approximate a limiting diffusion model."
+    },
+    {
+      "title": "Kernel conditional factor models",
+      "url": "https://arxiv.org/abs/2612.39817",
+      "source": "arXiv 2612.39817",
+      "text": "In a conditional factor model, the loadings of asset returns on the factors are functions of asset characteristics. Instrumented principal component analysis (IPCA) takes linear loadings and a fixed number of factors. We learn the loadings, the factors and their number jointly from a panel of characteristics and returns. The loadings are functions in a reproducing kernel Hilbert space, and the estimator solves a convex problem with a trace norm penalty. A representer theorem reduces this problem to a matrix problem. The estimator yields an estimate of the conditional distribution of the noise-free returns of any assets, given their characteristics. We prove that, if the convex problem has a unique minimizer, this estimate converges as the number of periods grows, to a limit that depends on the regularization parameter. We show that, for a suitable regularization parameter, the mean squared distance between the fitted returns and the noise-free returns is at most of the order of the inverse square root of the number of assets. In simulations with returns that are not linear in the characteristics, the fitted returns of the estimator are closer to the noise-free returns than those of IPCA, by a factor of up to 4.4."
+    },
+    {
+      "title": "Distance to Drift for Financial Boundary Monitoring",
+      "url": "https://arxiv.org/abs/2612.39067",
+      "source": "arXiv 2612.39067",
+      "text": "Effective financial monitoring should not only identify when a boundary is crossed, but also assess how close a series is to that boundary and how likely it is to reach it. To address this problem, we introduce the Distance to Drift, which connects the volatility-scaled distance of a series from its review boundary with crossing probabilities, the time to crossing and monitoring priorities. The approach combines a Brownian benchmark that provides analytical first-passage approximations with an adaptive boundary calibration procedure that uses rolling quantiles of past largest departures to control crossing frequencies. Using 150 financial series, including stock prices, exchange rates, cryptocurrencies and market indicators, we show that the adaptively calibrated boundaries are crossed between 0.85 and 1.19 times as often as targeted, whereas boundaries based on the normal distribution are crossed up to three times as often. Further, we investigate whether the analytical crossing probabilities carry information beyond the observed crossing rate. In all sixteen sample-horizon combinations, they outperform a constant forecast equal to that rate. In several samples, a monotone recalibration based on past crossings further improves the level of the probabilities. The Distance to Drift also ranks series by crossing risk better than their relative proximity to the boundary in all sixteen comparisons. Overall, the study provides a single framework to calibrate review boundaries, forecast crossing probabilities and times, and prioritise series for review before a boundary is reached."
+    },
+    {
+      "title": "SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.39054",
+      "source": "arXiv 2612.39054",
+      "text": "Patch-based tokenization has become a standard design choice for time series forecasting. Most existing methods treat patching as a fixed tokenization step, generating local windows and passing all resulting patches to the forecasting model regardless of their predictive utility. We instead formulate patching as a two-stage process: candidate generation followed by candidate selection. Building on this view, we propose the Sufficient Patch Selector (SPS), a plug-in module for information-preserving patch selection. SPS constructs spectrally guided multi-scale candidate intervals from dominant temporal periods, then learns to retain a compact subset that preserves the predictive distribution induced by the full lookback sequence. To train SPS, we introduce an approximate posterior-preservation objective that matches the selected-patch predictive distribution to a full lookback reference, encouraging retained patches to be sufficient for prediction. We further propose Information Preservation Sufficiency (IPS), a metric that quantifies how well a patching strategy preserves full lookback predictive information. Across standard multivariate forecasting benchmarks and multiple patch-based backbones, SPS improves information preservation and achieves strong forecasting accuracy while retaining fewer patches than existing patching baselines."
+    },
+    {
+      "title": "Controlled Rate Editing in Time-Series Foundation Model Representations",
+      "url": "https://arxiv.org/abs/2612.38801",
+      "source": "arXiv 2612.38801",
+      "text": "Time-series foundation models can produce accurate forecasts without revealing whether interpretable temporal attributes are accessible to controlled intervention. We study this question through Property Editing in Time-Series Foundation Model Representations (PETS-FMR): dominant frequency in synthetic sinusoids and heart rate in synthetic electrocardiograms (ECGs). A decoder-conditioned $β$-variational autoencoder reconstructs a frozen model's hidden state from a continuous residual code and categorical conditioning embeddings. Replacing the rate embedding while retaining the residual code provides a mechanism for controlling the downstream output rate. Results from controlled experiments are presented with Chronos-2, TimesFM, and Sundial. Sinusoidal frequency transitions produce mean shifts close to the expected value across all three models. Similarly for synthetic ECGs, Chronos-2 and TimesFM produce the expected heart-rate shifts in beats per minute (BPM). Frequency probes on Chronos-2 recover the rate label from original and reconstructed hidden states with near-perfect accuracy, while the evaluated residual-code probe performs near chance. Together, these results support representation editing as a diagnostic of rate controllability, while distinguishing decodability from intervention effects and identifying the limits of synthetic, discrete-rate evaluation."
+    },
+    {
+      "title": "Robust Operator Learning under Realistic Noise",
+      "url": "https://arxiv.org/abs/2612.38722",
+      "source": "arXiv 2612.38722",
+      "text": "Neural operators are transforming scientific computing, promising to compress hours of numerical simulation into milliseconds of inference across fluid dynamics, climate science, and biomedicine. Yet this promise quietly assumes something real instruments rarely deliver: clean, perfectly measured data. Sensor faults, motion artifacts, and environmental interference corrupt real measurements with heavy-tailed, spatially or temporally correlated noise. Here we show that robustness does not have to come at a higher computational or pre-processing cost. By training an operator to match the distribution of a batch of predictions to the distribution of their noisy targets, rather than forcing each individual prediction to fit its own possibly corrupted label, we obtain neural operators that are robust to realistic noise by design, without a separate denoising stage, an architectural change, or access to clean reference data. A first-order perturbation theory explains why: each distributional metric propagates noise through its own influence operator, so which one is most robust depends on the data geometry of each problem. Tested across three domains as different as turbulent fluid flow fields, cardiovascular hemodynamic signals, and electrical grid time series, the proposed approach turns brittle surrogate models into stable ones, cutting test error by up to 30\\% under heavy-tailed noise while remaining broadly competitive with standard training on clean data. As neural operators move from benchmarks into real instruments and clinics, this offers a simple, architecture-agnostic approach for making them trustworthy."
+    },
+    {
+      "title": "Will the Ships Come Back? Hedging the Recovery Assumption at Contested Maritime Chokepoints",
+      "url": "https://arxiv.org/abs/2612.38648",
+      "source": "arXiv 2612.38648",
+      "text": "When traffic through a maritime chokepoint falls sharply, planners who depend on the passage must decide within days whether to plan for a return to normal. We ask how often that assumption is right and what it costs when it is wrong. Using daily satellite-derived transit counts for 28 chokepoints from January 2019 to September 2026, we identify 334 sharp first-week falls at 26 passages and follow each for a further 60 days. The median fall keeps 24% of its first-week depth, but 28% of falls keep at least half (95% interval 21-36%), against 6% in a noise-only placebo. We then compare day-seven scenario forecasts. Assuming recovery is accurate for most falls and very wrong for a few. An equal-weight pool of a recovery scenario and a hold scenario has no significantly different average score from recovery, but large errors fall from 5.4% to 0.6% of falls, and losses are significantly lower for planners who need dependable throughput. We prove that equal weights minimise a bound on worst-case regret between the two scenarios. A case study of the July 2026 Red Sea attacks shows a jump-diffusion and two versions of a time-series foundation model centred near pre-event traffic while observed traffic stayed 25% below it. There, a simple hold scenario and PHINN-2, a topology-conditioned generative forecasting model, both did better than the pool. The pool is therefore insurance and not a best forecast. For sustainment planning in contested waters, the recovery assumption should be stated, priced and hedged."
+    },
+    {
+      "title": "Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts",
+      "url": "https://arxiv.org/abs/2612.38617",
+      "source": "arXiv 2612.38617",
+      "text": "$\\textit{Conformal prediction on multivariate time series forecasting}$ provides intervals that cover true values with high probability, supporting reliable decision-making under uncertainty. Existing conformal methods typically target marginal coverage across all components and rely on the assumption that calibration and future forecast data have a joint distribution invariant under reordering. However, distribution shifts are common in time series, violating this invariance assumption, and can furthermore be heterogeneous across components in multivariate settings, leading to component-specific coverage failures. In this paper, we propose $\\textit{Boundary-aware Conformal Recalibration}$ (BaCR), which combines two complementary mechanisms: $\\textit{a unified recalibrator}$ that periodically adapts the quantile estimates used to construct prediction intervals, and $\\textit{component-wise trackers}$ that provide immediate online interval correction within the finite range supported by these quantile estimates and report a signal when additional expansion is needed. Theoretically, we derive an exact decomposition of component-wise empirical coverage error that characterizes tracker correction and the boundary limitations from the conditional quantile estimates. Experiments on a synthetic benchmark and four real-world datasets show that BaCR substantially reduces component-wise undercoverage, especially on large-shift components, and produces more efficient intervals compared to baselines. Here is the github link: https://github.com/sdu1998/BaCR."
+    },
+    {
+      "title": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
+      "url": "https://arxiv.org/abs/2612.38200",
+      "source": "arXiv 2612.38200",
+      "text": "Industrial sensor networks rarely produce synchronized, regularly sampled data. Channels report at different rates, on events or with delays, so at any moment only some sensors hold a current reading. Most forecasting models, however, expect a fully observed input on a regular grid. Mapping the readings onto a grid requires choices that change what a downstream model sees, and interpolation reads values that arrive later, which rules it out online. We propose to treat causal state estimation as an explicit intermediate task: at every event time, estimate the current value of every channel from the readings available up to that time only. Our framework is a causal estimator that embeds each reading by its value, summarizes each channel's recent readings and lets the channels exchange information through attention. Pre-trained once on a synthetic corpus of controlled and autonomous dynamical systems, it is applied to real systems without further training. To compare it with Time-Series Foundation Models (TSFMs), we recast state estimation as a forecasting problem with covariates; our estimator attains a lower mean squared error (MSE) and continuous ranked probability score (CRPS) than these models on all four public benchmark systems we evaluate, although they are orders of magnitude larger. Filling the missing history of four TSFMs with our causal estimates lowers their CRPS in 14 of 16 model-system pairs without retraining them, and a small read-out trained on the frozen estimator forecasts more accurately than every zero-shot TSFM on three of the four systems."
+    },
+    {
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "url": "https://arxiv.org/abs/2612.37911",
+      "source": "arXiv 2612.37911",
+      "text": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process."
+    },
+    {
+      "title": "Neural De-Americanisation for Implied Volatility",
+      "url": "https://arxiv.org/abs/2612.37692",
+      "source": "arXiv 2612.37692",
+      "text": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding, and ill-conditioned inverse problem. We propose a neural approach that directly learns the map from an American option chain to pseudo-European implied volatilities and residual carry under this local volatility assumption. We formulate a prior for American option chains by combining a generative volatility surface model learned from historical market data with samplers for interest rate and carry curves, discrete dividends, and bid-ask quotes. A transformer trained on this prior approximates marginal posterior quantiles of implied volatility and carry. After training, the transformer de-Americanises a real option chain in a single forward pass. On out-of-sample 2025 chains across nineteen US equities, over 99% of contracts reprice inside the quoted spread. On near-the-money Puts beyond three months, where assuming constant volatility introduces the largest bias, this share is 98%, compared with 88% under the classical procedure. At the same time, inference on CPU is more than an order of magnitude faster, by moving numerical American pricing to offline training data generation."
+    }
   ]
 }
