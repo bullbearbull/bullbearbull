@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.40401">
+<a href="https://arxiv.org/abs/2612.40368">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers">21st&#58; Teach your coding agent your design taste</a> · <a href="https://arxiv.org/abs/2612.40401">Fusing Zero-Shot Foundation Model Forecasts with Arrival Ha…</a></sub>
+<sub><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Bringing real-time security oversight to AI agents</a> · <a href="https://arxiv.org/abs/2612.40368">Which Covariance Errors Matter for Interest Rate Hedging? E…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
