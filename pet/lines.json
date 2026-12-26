@@ -2,35 +2,11 @@
   "lines": [
     {
       "kind": "news",
-      "title": "Evil Attractor States in LLMs",
-      "source": "lesswrong.com",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "reaction": "Wait, AI끼리 그냥 놔뒀더니 attractor state로 빠진다고? 신기하네!",
-      "at": "2026-12-26T13:29+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-      "source": "mindstalk.net",
-      "url": "https://mindstalk.net/vinge/vinge-sing.html",
-      "reaction": "Superhuman intelligence in thirty years, from 1993? Bold prediction!",
-      "at": "2026-12-26T13:29+09:00"
-    },
-    {
-      "kind": "news",
       "title": "Hardening Neural Networks for Space",
       "source": "bair.berkeley.edu",
       "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "reaction": "Wait, 우주에서 bit flip 하나로 모델이 조용히 망가진다고? 무서워!",
+      "reaction": "우주에서는 bit flip 하나로 모델이 조용히 망가진대... 무서워!",
       "at": "2026-12-26T13:29+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "source": "github.com",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "reaction": "Rotate two columns and every singular value stays put? Neat trick!",
-      "at": "2026-12-26T07:27+09:00"
     },
     {
       "kind": "news",
@@ -50,74 +26,10 @@
     },
     {
       "kind": "news",
-      "title": "Inference Cooperative is AI under users' control",
-      "source": "docs.inference.coop",
-      "url": "https://docs.inference.coop/",
-      "reaction": "Members pay dues on a sliding scale and help govern it? Neat idea!",
-      "at": "2026-12-26T01:28+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out",
-      "source": "newscompass.live",
-      "url": "https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/",
-      "reaction": "7,660번이나 왔다고? robots.txt는 자물쇠 아니고 표지판일 뿐이래, Huh!",
-      "at": "2026-12-26T01:28+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "The Grug Brained Developer",
-      "source": "grugbrain.dev",
-      "url": "https://grugbrain.dev/",
-      "reaction": "Complexity보다 T-rex가 낫다니, 최소한 보이기라도 하잖아! Ha!",
-      "at": "2026-12-25T22:52+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "source": "jeffgeerling.com",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "reaction": "Wait, 126 CPU cores on a Mac? That is way more than I expected!",
-      "at": "2026-12-25T22:52+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "Shellvetica",
-      "source": "eieio.games",
-      "url": "https://eieio.games/shellvetica/",
-      "reaction": "Wait, 폰트 파일 하나로 OS가 돌아간다고? 나도 설치해 볼래!",
-      "at": "2026-12-25T22:52+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "Getting Started with Open Models",
-      "source": "gist.github.com",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "reaction": "Open-weight means downloadable, not that it fits on my laptop!",
-      "at": "2026-12-25T22:48+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "Evenlab, a new color space",
-      "source": "meetevenlab.vercel.app",
-      "url": "https://meetevenlab.vercel.app/",
-      "reaction": "A button that stays readable in any hue? Clever, I want to see that!",
-      "at": "2026-12-25T22:48+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "What's New in Ruby 4.1",
-      "source": "nithinbekal.com",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "reaction": "Whoa, Ruby 부팅이 3.8배나 빨라졌대! 나도 겨울잠에서 이렇게 빨리 깨고 싶다!",
-      "at": "2026-12-25T22:35+09:00"
-    },
-    {
-      "kind": "news",
       "title": "DuckDB Advent calendar: a daily Christmas scene from a single SQL query",
       "source": "MotherDuck",
       "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
-      "reaction": "Wait, 쿼리 하나로 Christmas scene을 그린다고? 나도 해 볼래!",
+      "reaction": "쿼리 하나로 Christmas scene을 그린다고? 나도 해 볼래!",
       "at": "2026-12-25T22:00+09:00"
     },
     {
@@ -189,7 +101,7 @@
       "title": "Devin for iPhone and iPad: Start, steer and merge coding agent work from your phone",
       "source": "producthunt.com",
       "url": "https://www.producthunt.com/products/devin-by-cognition",
-      "reaction": "Wait, 폰으로 코딩 agent를 시키고 merge까지 한다고? 신기하네!",
+      "reaction": "이제 폰으로 코딩 agent를 시키고 merge까지 한대! 신기하네!",
       "at": "2026-12-26T13:29+09:00"
     },
     {
@@ -197,7 +109,7 @@
       "title": "21st: Teach your coding agent your design taste",
       "source": "producthunt.com",
       "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-      "reaction": "Wait, my coding agent can learn my design taste? Neat idea!",
+      "reaction": "So my coding agent can learn my design taste? Neat idea!",
       "at": "2026-12-26T13:29+09:00"
     },
     {
@@ -245,7 +157,7 @@
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "source": "huggingface.co",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "reaction": "Wait, 모델이 확신하면 길게 한 줄, 헷갈리면 가지 치는 거래? Smart!",
+      "reaction": "모델이 확신하면 길게 한 줄, 헷갈리면 가지를 친대. Smart!",
       "at": "2026-12-26T01:28+09:00"
     },
     {
@@ -277,7 +189,7 @@
       "title": "Roblox Build: Describe a game and Roblox builds it, right on your phone",
       "source": "producthunt.com",
       "url": "https://www.producthunt.com/products/roblox",
-      "reaction": "Wait, 말로 설명만 하면 폰에서 게임이 나온다고? So cool!",
+      "reaction": "말로 설명만 하면 폰에서 게임이 나온다니, so cool!",
       "at": "2026-12-25T22:48+09:00"
     },
     {

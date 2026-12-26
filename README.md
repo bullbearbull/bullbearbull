@@ -1,6 +1,8 @@
 <div align="center">
 
 <picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/main/assets/banner-dark-mobile.svg">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/main/assets/banner-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/main/assets/banner-dark.svg">
   <img src="https://raw.githubusercontent.com/bullbearbull/bullbearbull/main/assets/banner-light.svg" alt="정민우 Jeong Minwoo. 금융/시계열 데이터 분석, DX/AX, Quant" width="100%">
 </picture>
@@ -8,6 +10,8 @@
 <!-- pet:start -->
 <a href="https://arxiv.org/abs/2612.40219">
   <picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark.webp">
     <img src="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light.webp" alt="신문과 논문을 읽고 반응하는 아기 곰. 대사는 AI가 씁니다." width="100%">
   </picture>

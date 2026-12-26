@@ -13,8 +13,12 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageSequence
 
 HERE = Path(__file__).parent
-W, H, FPS = 1200, 460, 12
-BOX = (500, 26, 1152, 254)
+FPS = 12
+# 화면별 배치: 그림 크기, 장면을 놓을 자리, 말풍선 칸, 꼬리, 글자 크기(이름표, 제목, 대사), 대사 줄 수
+LAYOUTS = {
+    "": dict(size=(1200, 460), scene=(0, 0), box=(500, 26, 1152, 254), tail=((502, 166), (480, 197), (502, 197)), type=(19, 23, 28), rows=2),
+    "-mobile": dict(size=(620, 750), scene=(0, 310), box=(20, 20, 600, 316), tail=((300, 314), (326, 342), (340, 314)), type=(21, 25, 32), rows=3),
+}
 THEMES = {
     "light": dict(bg="#EEF2F9", box="#FFFFFF", line="#D9E0EC", ink="#2B3240", sub="#7A8496", key="#4A78BE", desk=1.0),
     "dark": dict(bg="#161B24", box="#222936", line="#354052", ink="#E6EAF2", sub="#95A0B4", key="#8FB4EC", desk=0.80),
@@ -50,43 +54,48 @@ def wrap(text: str, f: ImageFont.FreeTypeFont, width: int, lines: int) -> list[s
     return out
 
 
-def bubble(img: Image.Image, t: float, item: dict, label: str, beat: tuple, c: dict) -> None:
+def bubble(img: Image.Image, t: float, item: dict, label: str, beat: tuple, c: dict, spot: dict) -> None:
     start, react, end = beat
     if not start <= t < end:
         return
     alpha = min(1.0, (t - start) / 0.25, (end - t) / 0.25)
     s = 2
-    layer = Image.new("RGBA", (W * s, H * s), (0, 0, 0, 0))
+    layer = Image.new("RGBA", (img.width * s, img.height * s), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    x0, y0, x1, y1 = (v * s for v in BOX)
-    d.polygon([(x0 + 4, y0 + 280), (x0 - 40, y0 + 342), (x0 + 4, y0 + 342)], fill=c["box"], outline=c["line"], width=2 * s)
+    x0, y0, x1, y1 = (v * s for v in spot["box"])
+    tail = [(x * s, y * s) for x, y in spot["tail"]]
+    d.polygon(tail, fill=c["box"], outline=c["line"], width=2 * s)
     d.rounded_rectangle([x0, y0, x1, y1], 22 * s, fill=c["box"], outline=c["line"], width=2 * s)
-    d.polygon([(x0 + 8, y0 + 284), (x0 - 32, y0 + 339), (x0 + 8, y0 + 339)], fill=c["box"])
-    px, width = x0 + 34 * s, x1 - x0 - 68 * s
-    small, mid, big = font("Regular", 19 * s), font("Regular", 23 * s), font("Regular", 28 * s)
+    mid_x, mid_y = sum(x for x, _ in tail) / 3, sum(y for _, y in tail) / 3
+    near = (min(max(mid_x, x0 + 8 * s), x1 - 8 * s), min(max(mid_y, y0 + 8 * s), y1 - 8 * s))
+    inner = [(x + (near[0] - x) * 0.16, y + (near[1] - y) * 0.16) for x, y in tail]
+    d.polygon(inner, fill=c["box"])  # 꼬리와 말풍선 사이의 선을 지운다
+    one, two, three = spot["type"]
+    pad = 34 * s if img.width > 700 else 28 * s
+    px, width = x0 + pad, x1 - x0 - 2 * pad
+    small, mid, big = font("Regular", one * s), font("Regular", two * s), font("Regular", three * s)
     dots = "." * (int(t * 3) % 4) if t < react else ""
     d.text((px, y0 + 24 * s), label + dots, font=small, fill=c["key"])
     src = item["source"]
-    d.text((x1 - 34 * s - small.getlength(src), y0 + 24 * s), src, font=small, fill=c["sub"])
-    y = y0 + 56 * s
+    d.text((x1 - pad - small.getlength(src), y0 + 24 * s), src, font=small, fill=c["sub"])
+    y = y0 + (37 + one) * s
     for line in wrap(item["title"], mid, width, 2):
         d.text((px, y), line, font=mid, fill=c["sub"])
-        y += 32 * s
-    y = y0 + 134 * s
+        y += (two + 9) * s
+    y = y0 + (one + 2 * two + 69) * s
     if t >= react:
-        n = int((t - react) * 26)
-        left = n
+        left = int((t - react) * 26)
         parts = re.split(r"(?<=[.?!…])\s+", item["reaction"])  # 두 문장이면 문장마다 한 줄
-        rows = parts if len(parts) == 2 and all(big.getlength(p) <= width for p in parts) else wrap(item["reaction"], big, width, 2)
+        rows = parts if len(parts) == 2 and all(big.getlength(p) <= width for p in parts) else wrap(item["reaction"], big, width, spot["rows"])
         for line in rows:
             part = line[: max(0, left)]
             d.text((px, y), part, font=big, fill=c["ink"])
             if 0 <= left < len(line):
                 cx = px + big.getlength(part) + 4 * s
-                d.rectangle([cx, y + 5 * s, cx + 2 * s, y + 33 * s], fill=c["key"])
+                d.rectangle([cx, y + 5 * s, cx + 2 * s, y + (three + 5) * s], fill=c["key"])
             left -= len(line)
-            y += 40 * s
-    layer = layer.resize((W, H), Image.LANCZOS)
+            y += (three + 12) * s
+    layer = layer.resize(img.size, Image.LANCZOS)
     if alpha < 1:
         layer.putalpha(layer.getchannel("A").point(lambda v: int(v * alpha)))
     img.alpha_composite(layer)
@@ -95,27 +104,32 @@ def bubble(img: Image.Image, t: float, item: dict, label: str, beat: tuple, c: d
 def build(today: dict, out: Path) -> None:
     scene = [f.convert("RGBA") for f in ImageSequence.Iterator(Image.open(HERE / "scene.webp"))]
     out.mkdir(parents=True, exist_ok=True)
-    mask = Image.new("L", (W * 2, H * 2), 0)
-    ImageDraw.Draw(mask).rounded_rectangle([0, 0, W * 2 - 1, H * 2 - 1], 40, fill=255)
-    mask = mask.resize((W, H), Image.LANCZOS)
     note = font("Regular", 16)
     stamp = f"AI-generated · {today['date']}"
-    for name, c in THEMES.items():
-        frames = []
-        for i, fg in enumerate(scene):
-            img = Image.new("RGBA", (W, H), c["bg"])
-            if c["desk"] < 1:
-                r, g, b, a = fg.split()
-                k = c["desk"]
-                fg = Image.merge("RGBA", [ch.point(lambda v: int(v * k)) for ch in (r, g, b)] + [a])
-            img.alpha_composite(fg)
-            for key, label, *beat in BEATS:
-                bubble(img, i / FPS, today[key], "Reading AI launches" if today[key]["kind"] == "service" else label, tuple(beat), c)
-            d = ImageDraw.Draw(img)
-            d.text((W - 24 - note.getlength(stamp), H - 28), stamp, font=note, fill="#8A7F72" if name == "light" else "#4A443C")
-            img.putalpha(mask)
-            frames.append(img)
-        frames[0].save(out / f"pet-{name}.webp", save_all=True, append_images=frames[1:], duration=1000 // FPS, loop=0, quality=78, method=4)
+    for theme, c in THEMES.items():
+        shade = lambda f: f
+        if c["desk"] < 1:
+            def shade(f: Image.Image) -> Image.Image:
+                *rgb, a = f.split()
+                return Image.merge("RGBA", [ch.point(lambda v: int(v * c["desk"])) for ch in rgb] + [a])
+        shaded = [shade(f) for f in scene]
+        for suffix, spot in LAYOUTS.items():
+            w, h = spot["size"]
+            mask = Image.new("L", (w * 2, h * 2), 0)
+            ImageDraw.Draw(mask).rounded_rectangle([0, 0, w * 2 - 1, h * 2 - 1], 40, fill=255)
+            mask = mask.resize((w, h), Image.LANCZOS)
+            frames = []
+            for i, fg in enumerate(shaded):
+                img = Image.new("RGBA", (w, h), c["bg"])
+                sx, sy = spot["scene"]
+                img.alpha_composite(fg.crop((0, 0, min(fg.width, w - sx), min(fg.height, h - sy))), (sx, sy))
+                for key, label, *beat in BEATS:
+                    bubble(img, i / FPS, today[key], "Reading AI launches" if today[key]["kind"] == "service" else label, tuple(beat), c, spot)
+                d = ImageDraw.Draw(img)
+                d.text((w - 24 - note.getlength(stamp), h - 28), stamp, font=note, fill="#8A7F72" if theme == "light" else "#4A443C")
+                img.putalpha(mask)
+                frames.append(img)
+            frames[0].save(out / f"pet-{theme}{suffix}.webp", save_all=True, append_images=frames[1:], duration=1000 // FPS, loop=0, quality=78, method=4)
 
 
 def pick(lines: list[dict]) -> dict:
