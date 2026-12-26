@@ -2,6 +2,30 @@
   "lines": [
     {
       "kind": "news",
+      "title": "From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB",
+      "source": "duckdb.org",
+      "url": "https://duckdb.org/2026/12/22/ziran-adi-duckdb.html",
+      "reaction": "Python으로 몇 분 걸리던 게 몇 초로 줄었대? 이 정도면 나도 겨울잠 빨리 깨겠다!",
+      "at": "2026-12-27T01:28+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "Building Dynamic Analytical Queries in Java with jOOQ and DuckDB",
+      "source": "duckdb.org",
+      "url": "https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html",
+      "reaction": "Column typos fail at build time? Fewer 3am crying sessions for me.",
+      "at": "2026-12-27T01:28+09:00"
+    },
+    {
+      "kind": "news",
+      "title": "Show HN: LionSQL, SQL Server and PostgreSQL compatible single binary server",
+      "source": "lionsql.com",
+      "url": "https://lionsql.com/",
+      "reaction": "DB 서버가 Single Static Binary 하나로 끝이라니, 설치가 확 줄겠다.",
+      "at": "2026-12-27T01:28+09:00"
+    },
+    {
+      "kind": "news",
       "title": "The dux Local User Interface for DuckDB (Preview)",
       "source": "duckdb.org",
       "url": "https://duckdb.org/2026/12/16/dux-preview.html",
@@ -79,6 +103,30 @@
       "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
       "reaction": "쿼리 하나로 Christmas scene을 그린다고? 나도 해 볼래!",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Unlocking Prefix Sharing in Time Series Foundation Models",
+      "source": "arXiv 2612.34053",
+      "url": "https://arxiv.org/abs/2612.34053",
+      "reaction": "같은 history를 forecast마다 계산한다고? 한 번만 하고 나눠 쓰면 되잖아!",
+      "at": "2026-12-27T01:28+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Neural De-Americanisation for Implied Volatility",
+      "source": "arXiv 2612.37692",
+      "url": "https://arxiv.org/abs/2612.37692",
+      "reaction": "Skip the slow pricing at runtime? Do it offline and the chain flies.",
+      "at": "2026-12-27T01:28+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Controlled Rate Editing in Time-Series Foundation Model Representations",
+      "source": "arXiv 2612.38801",
+      "url": "https://arxiv.org/abs/2612.38801",
+      "reaction": "Rate 임베딩만 바꿔도 출력 BPM이 움직인대! 나도 꿀단지만 바꾸면 기분이 바뀌려나?",
+      "at": "2026-12-27T01:28+09:00"
     },
     {
       "kind": "paper",
@@ -404,7 +452,14 @@
     "https://duckdb.org/2026/12/16/dux-preview.html",
     "https://www.producthunt.com/products/google",
     "https://arxiv.org/abs/2612.35789",
-    "https://www.producthunt.com/products/second-brain-cloudflare"
+    "https://www.producthunt.com/products/second-brain-cloudflare",
+    "https://duckdb.org/2026/12/22/ziran-adi-duckdb.html",
+    "https://arxiv.org/abs/2612.34053",
+    "https://lionsql.com/",
+    "https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html",
+    "https://arxiv.org/abs/2612.38801",
+    "https://www.producthunt.com/products/google-flow",
+    "https://arxiv.org/abs/2612.37692"
   ],
   "shelf": [
     {
@@ -438,12 +493,6 @@
       "text": "Patch-based tokenization has become a standard design choice for time series forecasting. Most existing methods treat patching as a fixed tokenization step, generating local windows and passing all resulting patches to the forecasting model regardless of their predictive utility. We instead formulate patching as a two-stage process: candidate generation followed by candidate selection. Building on this view, we propose the Sufficient Patch Selector (SPS), a plug-in module for information-preserving patch selection. SPS constructs spectrally guided multi-scale candidate intervals from dominant temporal periods, then learns to retain a compact subset that preserves the predictive distribution induced by the full lookback sequence. To train SPS, we introduce an approximate posterior-preservation objective that matches the selected-patch predictive distribution to a full lookback reference, encouraging retained patches to be sufficient for prediction. We further propose Information Preservation Sufficiency (IPS), a metric that quantifies how well a patching strategy preserves full lookback predictive information. Across standard multivariate forecasting benchmarks and multiple patch-based backbones, SPS improves information preservation and achieves strong forecasting accuracy while retaining fewer patches than existing patching baselines."
     },
     {
-      "title": "Controlled Rate Editing in Time-Series Foundation Model Representations",
-      "url": "https://arxiv.org/abs/2612.38801",
-      "source": "arXiv 2612.38801",
-      "text": "Time-series foundation models can produce accurate forecasts without revealing whether interpretable temporal attributes are accessible to controlled intervention. We study this question through Property Editing in Time-Series Foundation Model Representations (PETS-FMR): dominant frequency in synthetic sinusoids and heart rate in synthetic electrocardiograms (ECGs). A decoder-conditioned $β$-variational autoencoder reconstructs a frozen model's hidden state from a continuous residual code and categorical conditioning embeddings. Replacing the rate embedding while retaining the residual code provides a mechanism for controlling the downstream output rate. Results from controlled experiments are presented with Chronos-2, TimesFM, and Sundial. Sinusoidal frequency transitions produce mean shifts close to the expected value across all three models. Similarly for synthetic ECGs, Chronos-2 and TimesFM produce the expected heart-rate shifts in beats per minute (BPM). Frequency probes on Chronos-2 recover the rate label from original and reconstructed hidden states with near-perfect accuracy, while the evaluated residual-code probe performs near chance. Together, these results support representation editing as a diagnostic of rate controllability, while distinguishing decodability from intervention effects and identifying the limits of synthetic, discrete-rate evaluation."
-    },
-    {
       "title": "Robust Operator Learning under Realistic Noise",
       "url": "https://arxiv.org/abs/2612.38722",
       "source": "arXiv 2612.38722",
@@ -468,16 +517,22 @@
       "text": "Industrial sensor networks rarely produce synchronized, regularly sampled data. Channels report at different rates, on events or with delays, so at any moment only some sensors hold a current reading. Most forecasting models, however, expect a fully observed input on a regular grid. Mapping the readings onto a grid requires choices that change what a downstream model sees, and interpolation reads values that arrive later, which rules it out online. We propose to treat causal state estimation as an explicit intermediate task: at every event time, estimate the current value of every channel from the readings available up to that time only. Our framework is a causal estimator that embeds each reading by its value, summarizes each channel's recent readings and lets the channels exchange information through attention. Pre-trained once on a synthetic corpus of controlled and autonomous dynamical systems, it is applied to real systems without further training. To compare it with Time-Series Foundation Models (TSFMs), we recast state estimation as a forecasting problem with covariates; our estimator attains a lower mean squared error (MSE) and continuous ranked probability score (CRPS) than these models on all four public benchmark systems we evaluate, although they are orders of magnitude larger. Filling the missing history of four TSFMs with our causal estimates lowers their CRPS in 14 of 16 model-system pairs without retraining them, and a small read-out trained on the frozen estimator forecasts more accurately than every zero-shot TSFM on three of the four systems."
     },
     {
-      "title": "Neural De-Americanisation for Implied Volatility",
-      "url": "https://arxiv.org/abs/2612.37692",
-      "source": "arXiv 2612.37692",
-      "text": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding, and ill-conditioned inverse problem. We propose a neural approach that directly learns the map from an American option chain to pseudo-European implied volatilities and residual carry under this local volatility assumption. We formulate a prior for American option chains by combining a generative volatility surface model learned from historical market data with samplers for interest rate and carry curves, discrete dividends, and bid-ask quotes. A transformer trained on this prior approximates marginal posterior quantiles of implied volatility and carry. After training, the transformer de-Americanises a real option chain in a single forward pass. On out-of-sample 2025 chains across nineteen US equities, over 99% of contracts reprice inside the quoted spread. On near-the-money Puts beyond three months, where assuming constant volatility introduces the largest bias, this share is 98%, compared with 88% under the classical procedure. At the same time, inference on CPU is more than an order of magnitude faster, by moving numerical American pricing to offline training data generation."
-    },
-    {
       "title": "Automatic Continuity and Reference Measures for Law-Invariant Functionals on C_b",
       "url": "https://arxiv.org/abs/2612.37664",
       "source": "arXiv 2612.37664",
       "text": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero."
+    },
+    {
+      "title": "Concealed instability in an extended Ornstein-Uhlenbeck process",
+      "url": "https://arxiv.org/abs/2612.37585",
+      "source": "arXiv 2612.37585",
+      "text": "Mean-reverting diffusions, and the Ornstein-Uhlenbeck process in particular, are widely used to model interest rates and other financial quantities. In their standard formulation, the mean-reversion rate is positive, so deviations from a long-run equilibrium are damped over time. We remove this sign restriction and consider an extended Ornstein-Uhlenbeck process in which the reversion parameter may also be negative. A negative parameter changes the qualitative behaviour of the process: deviations from equilibrium are amplified rather than damped, producing an unstable regime. We show that this instability need not be immediately visible in commonly used moment-based indicators. In particular, for suitable parameter values, an unstable process can have a smaller absolute mean displacement than a stable process over an arbitrarily long finite period. Variance behaves differently when the two processes have the same volatility: in that case, the variance of the unstable process is always larger. However, if the unstable process has sufficiently lower volatility, its variance can remain below that of the stable process for an arbitrarily long finite period. We establish these properties analytically in three theorems and illustrate them numerically. The results show that the absence of large fluctuations over a finite observation window does not, by itself, imply dynamic stability. They also highlight a limitation of assessing instability solely through marginal moments such as mean displacement and variance. The analysis provides a simple theoretical mechanism through which an unstable process can temporarily resemble relatively secure dynamics and motivates extensions with time-varying or regime-switching reversion parameters."
+    },
+    {
+      "title": "Additive Mixtures for Fast S&P 500/VIX Joint Calibration",
+      "url": "https://arxiv.org/abs/2612.37581",
+      "source": "arXiv 2612.37581",
+      "text": "We propose a new approach to the joint calibration of S\\&P~500 and VIX options based on time-inhomogeneous mixtures of Lévy increments. The log-price is modeled as an additive process whose increments, defined on the S\\&P~500 and VIX maturity dates, are mixtures of infinitely divisible random variables. The framework is general, and we show results for mixtures of normal inverse Gaussian (NIG) and Carr--Geman--Madan--Yor (CGMY) random variables. Both S\\&P~500 and VIX options are priced in closed form, so the model calibrates very quickly. On market data, the additive NIG and CGMY mixtures fit both smiles better than comparable benchmarks (Heston, Bates and the quintic Ornstein--Uhlenbeck model) and are also faster: compared with the quintic model, they reduce the overall calibration error by 25--50\\% and the VIX error by about 60\\%, while calibrating more than ten times faster. The model performs well even when the mixture acts on a single parameter, and the calibrated law of the mixed parameter remains stable across consecutive trading days."
     }
   ]
 }
