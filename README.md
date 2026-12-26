@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.34053">
+<a href="https://arxiv.org/abs/2612.40380">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html">Making Healthcare Pricing Data Accessible in the Browser</a> · <a href="https://arxiv.org/abs/2612.34053">Unlocking Prefix Sharing in Time Series Foundation Models</a></sub>
+<sub><a href="https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html">Building Dynamic Analytical Queries in Java with jOOQ and D…</a> · <a href="https://arxiv.org/abs/2612.40380">Do Embeddings Know the Physical States? A Benchmark for Rep…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
