@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.39630">
+<a href="https://arxiv.org/abs/2612.37692">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/hey-mint">HeyMint&#58; Open-source voice assistant that lives in your Mac…</a> · <a href="https://arxiv.org/abs/2612.39630">Finding the Zeitgeist in Time Series Foundation Models</a></sub>
+<sub><a href="https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html">Tracing PostgreSQL Production Builds with eBPF and Dwarf</a> · <a href="https://arxiv.org/abs/2612.37692">Neural De-Americanisation for Implied Volatility</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
