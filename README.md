@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.38058">
+<a href="https://arxiv.org/abs/2612.40052">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/hey-mint">HeyMint&#58; Open-source voice assistant that lives in your Mac…</a> · <a href="https://arxiv.org/abs/2612.38058">Online portfolio selection with regret O(d log T) in memory…</a></sub>
+<sub><a href="https://www.producthunt.com/products/hey-mint">HeyMint&#58; Open-source voice assistant that lives in your Mac…</a> · <a href="https://arxiv.org/abs/2612.40052">Non-Conservative Sinkhorn&#58; Optimal Transport with Dissipati…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
