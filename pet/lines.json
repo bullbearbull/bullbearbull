@@ -130,6 +130,30 @@
     },
     {
       "kind": "paper",
+      "title": "Conformal Prediction for Multivariate Time Series over Graphs",
+      "source": "arXiv 2612.36762",
+      "url": "https://arxiv.org/abs/2612.36762",
+      "reaction": "Nearby nodes lending info when data's short? Sneaky good trick.",
+      "at": "2026-12-27T19:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Learning Self-Supervised Multimodal Health Time Series Representations by Selecting from a Library of Shared Dynamical Systems",
+      "source": "arXiv 2612.35302",
+      "url": "https://arxiv.org/abs/2612.35302",
+      "reaction": "여러 사람한테 반복되는 패턴을 배운다니, 그게 바로 shared dynamics구나!",
+      "at": "2026-12-27T19:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Robust Operator Learning under Realistic Noise",
+      "source": "arXiv 2612.38722",
+      "url": "https://arxiv.org/abs/2612.38722",
+      "reaction": "Match the batch, not each noisy label? A bad reading counts for less.",
+      "at": "2026-12-27T19:27+09:00"
+    },
+    {
+      "kind": "paper",
       "title": "Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts",
       "source": "arXiv 2612.38617",
       "url": "https://arxiv.org/abs/2612.38617",
@@ -311,6 +335,30 @@
       "url": "https://arxiv.org/abs/2612.26736",
       "reaction": "No retraining, even for variables it's never seen? Okay, that's wild.",
       "at": "2026-12-25T22:00+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "ElevenLabs Voice Design v4: Create realistic AI voices from a simple text description",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/elevenlabs-academy",
+      "reaction": "Describe a voice in plain text and it just makes one? Wait, really?",
+      "at": "2026-12-27T19:27+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Reverse API Engineer: Turn websites into typed API clients",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/reverse-api-engineer",
+      "reaction": "웹사이트를 typed API client로? 숨은 API를 거꾸로 파는 거네!",
+      "at": "2026-12-27T19:27+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "T3 Code v0.1.18: Run all your coding agents from one open source app",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/t3-code",
+      "reaction": "One app for every coding agent? My terminal tabs would finally rest.",
+      "at": "2026-12-27T19:27+09:00"
     },
     {
       "kind": "service",
@@ -549,7 +597,15 @@
     "https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html",
     "https://arxiv.org/abs/2612.38200",
     "https://arxiv.org/abs/2612.39054",
-    "https://arxiv.org/abs/2612.38617"
+    "https://arxiv.org/abs/2612.38617",
+    "https://arxiv.org/abs/2612.36762",
+    "https://www.producthunt.com/products/kineforge-walker",
+    "https://www.producthunt.com/products/elevenlabs-academy",
+    "https://www.producthunt.com/products/t3-code",
+    "https://arxiv.org/abs/2612.38722",
+    "https://www.producthunt.com/products/learning-loop-lab",
+    "https://www.producthunt.com/products/reverse-api-engineer",
+    "https://arxiv.org/abs/2612.35302"
   ],
   "shelf": [
     {
@@ -577,12 +633,6 @@
       "text": "Effective financial monitoring should not only identify when a boundary is crossed, but also assess how close a series is to that boundary and how likely it is to reach it. To address this problem, we introduce the Distance to Drift, which connects the volatility-scaled distance of a series from its review boundary with crossing probabilities, the time to crossing and monitoring priorities. The approach combines a Brownian benchmark that provides analytical first-passage approximations with an adaptive boundary calibration procedure that uses rolling quantiles of past largest departures to control crossing frequencies. Using 150 financial series, including stock prices, exchange rates, cryptocurrencies and market indicators, we show that the adaptively calibrated boundaries are crossed between 0.85 and 1.19 times as often as targeted, whereas boundaries based on the normal distribution are crossed up to three times as often. Further, we investigate whether the analytical crossing probabilities carry information beyond the observed crossing rate. In all sixteen sample-horizon combinations, they outperform a constant forecast equal to that rate. In several samples, a monotone recalibration based on past crossings further improves the level of the probabilities. The Distance to Drift also ranks series by crossing risk better than their relative proximity to the boundary in all sixteen comparisons. Overall, the study provides a single framework to calibrate review boundaries, forecast crossing probabilities and times, and prioritise series for review before a boundary is reached."
     },
     {
-      "title": "Robust Operator Learning under Realistic Noise",
-      "url": "https://arxiv.org/abs/2612.38722",
-      "source": "arXiv 2612.38722",
-      "text": "Neural operators are transforming scientific computing, promising to compress hours of numerical simulation into milliseconds of inference across fluid dynamics, climate science, and biomedicine. Yet this promise quietly assumes something real instruments rarely deliver: clean, perfectly measured data. Sensor faults, motion artifacts, and environmental interference corrupt real measurements with heavy-tailed, spatially or temporally correlated noise. Here we show that robustness does not have to come at a higher computational or pre-processing cost. By training an operator to match the distribution of a batch of predictions to the distribution of their noisy targets, rather than forcing each individual prediction to fit its own possibly corrupted label, we obtain neural operators that are robust to realistic noise by design, without a separate denoising stage, an architectural change, or access to clean reference data. A first-order perturbation theory explains why: each distributional metric propagates noise through its own influence operator, so which one is most robust depends on the data geometry of each problem. Tested across three domains as different as turbulent fluid flow fields, cardiovascular hemodynamic signals, and electrical grid time series, the proposed approach turns brittle surrogate models into stable ones, cutting test error by up to 30\\% under heavy-tailed noise while remaining broadly competitive with standard training on clean data. As neural operators move from benchmarks into real instruments and clinics, this offers a simple, architecture-agnostic approach for making them trustworthy."
-    },
-    {
       "title": "Will the Ships Come Back? Hedging the Recovery Assumption at Contested Maritime Chokepoints",
       "url": "https://arxiv.org/abs/2612.38648",
       "source": "arXiv 2612.38648",
@@ -605,6 +655,30 @@
       "url": "https://arxiv.org/abs/2612.37253",
       "source": "arXiv 2612.37253",
       "text": "How often must we observe the driving Brownian motion to estimate the variance at maturity $T$ in a rough volatility model? One might expect integrated variance to be easier to estimate because integration averages out short-term fluctuations. We show that the observation counts for the two tasks grow at the same exponential rate. We study a class of Markovian approximations of the Volterra square-root process in which positive sums of exponentials replace the singular kernel. We write $C_n$ for the value of the approximating kernel at zero. As $C_n$ grows to infinity and the target mean-square error $ε_n$ tends to zero, the minimum number of observations $N_n$ for either quantity satisfies $\\log N_n\\sim c(T) C_n\\log(1/ε_n)$. We determine the constant $c(T)$ explicitly and show that it is independent of the mean reversion rate. Choosing each observation time adaptively from past observations does not improve this leading term, even under a bound on the expected number of observations. Two Euler schemes attain it on uniform grids. By contrast, two CIR schemes reproduce the limiting probability that terminal variance lies in an exponentially shrinking interval near zero using only polynomially many time steps in $C_n$. In the limiting model, even the entire Brownian path fails to determine either quantity at any fixed positive maturity."
+    },
+    {
+      "title": "Spread Comparative Statics in Finite-Horizon Portfolio Choice with Constant Relative Risk Aversion and Consumption",
+      "url": "https://arxiv.org/abs/2612.37101",
+      "source": "arXiv 2612.37101",
+      "text": "We study how proportional transaction costs shape dynamic portfolio choice, intermediate consumption, and investor welfare over a finite horizon under constant relative risk aversion (CRRA). Marking stock at the bid price for sales and at the ask price for purchases reduces all trading frictions to the round-trip spread ratio (ask price divided by bid price), while intermediate consumption ties rebalancing incentives to continuation welfare. Unit relative risk aversion (unit elasticity of intertemporal substitution) splits the global comparative statics. As the spread ratio widens, investors with risk aversion above one tolerate a higher bid-valued risky share before selling, and their proportional welfare losses in bid units peak at an all-cash portfolio. Investors with risk aversion below one instead wait for a lower ask-valued risky share before buying, and their proportional losses in ask units fall most heavily on equity-heavy portfolios. Near logarithmic utility, where both orderings hold, any integrated departure from marginal-value monotonicity on the complementary side vanishes linearly in the distance to unit risk aversion, uniformly across spread ratios. Over a finite horizon, all-cash welfare falls strictly up to the last-buy cutoff, at and above which every portfolio attains its no-purchase value in bid units. Under leverage, however, the bid-adjusted sell trigger freezes strictly earlier while the ask-adjusted buy trigger remains finite and diverges in proportion to the reciprocal of the gap to the cutoff."
+    },
+    {
+      "title": "Taming SANOS: Calibration by Discrete Local Volatility",
+      "url": "https://arxiv.org/abs/2612.36993",
+      "source": "arXiv 2612.36993",
+      "text": "SANOS represents the risk-neutral distribution at each expiry as a mixture of lognormal kernels centred at fixed nodes. Calibrating its weights by a linear program under convex-order constraints produces sparse solutions whose density develops holes wherever active nodes are further apart than the kernel width, causing Dupire local volatility to explode beyond the quotes while remaining slow to solve. Generating the discrete weights instead via one implicit Fokker-Planck step per expiry with the lognormal kernel inside the calibration loop guarantees absence of static arbitrage by construction and reduces calibration to a small unconstrained least-squares problem. Making DLV reliable in practice requires a narrow kernel ($η=0.05$), a single fixed graded grid common to all expiries, cancellation-free out-of-the-money wing evaluation, and Andreasen-Huge time interpolation with a delayed start on the first interval to avoid both the wing blowup of SANOS linear price blending and the near-zero Dirac comb. Across 151 SPX surfaces of 2025, DLV achieves 0.72 bp median RMSE in 0.06 second per surface, matching a repaired linear program at 64 times the speed, with smooth Dupire local volatilities and well-behaved PDE spot gammas."
+    },
+    {
+      "title": "Entropy and Randomness of Financial Time Series: Models, Tests, Applications",
+      "url": "https://arxiv.org/abs/2612.36754",
+      "source": "arXiv 2612.36754",
+      "text": "Entropy offers a quantitative way to study the uncertainty and temporal organization of financial time series. From the historical connection between information and capital growth, we introduce the principal entropy and complexity measures used in finance and examine what they reveal about price predictability, market efficiency and liquidity. Standard stochastic models illustrate how dependence, volatility and sampling affect the entropy of return signs. We then survey empirical evidence from daily to transaction-level data, with particular emphasis on microstructure and the emergence of randomness under temporal aggregation. Entropy-based statistical tests and methods developed for random-number generators provide complementary ways to detect regularities. Finally, we discuss the use of financial markets as sources of public randomness, where statistical uncertainty, the rate at which entropy is produced and resistance to adversarial manipulation become essential. The resulting perspective connects information theory, financial econometrics and cryptography through the study of randomness across time scales."
+    },
+    {
+      "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+      "url": "https://arxiv.org/abs/2612.39317",
+      "source": "arXiv 2612.39317",
+      "text": "Corporate credit assessment informs lending and investment decisions. Strong performance on individual financial tasks does not establish whether models can form and justify credit judgments across business environments. We introduce DeepCreditBench, a benchmark grounded in corporate credit practice. Its TriCredit framework organizes three complementary tiers: multi-horizon default prediction, cross-environment evaluation, and analytical credit report generation. The benchmark contains 84,305 training and test instances across 30 economies, 11 industries, and three macroeconomic regimes. Industry-appropriate features and explicit transfer scenarios connect the tasks to credit practice. We assess default judgments against observed events and compare probability of default (PD) estimates and ratings with model-based references from the Credit Research Initiative at the National University of Singapore (NUS-CRI). We evaluate five supervised machine learning baselines and ten large language models (LLMs), with zero-shot prompting for the main LLM evaluation. Zero-shot LLMs achieve ROC-AUCs of 0.755-0.804 on balanced default prediction tests, yet seven of ten detect fewer than a quarter of defaults at a 0.5 threshold. Transfer performance varies with the target environment and the availability of local training labels. In credit reports, the best exact agreement with NUS-CRI letter grades is 35.71%, compared with 27.00% for a constant BBB prediction. For rating migration, no model beats a constant downgrade prediction on this default-enriched sample. Predicted PDs often diverge from the reference values. These findings motivate evaluating quantitative credit judgments and their supporting explanations through complementary tasks. The data and code will be made publicly available."
     }
   ]
 }
