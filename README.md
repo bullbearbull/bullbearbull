@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.37911">
+<a href="https://arxiv.org/abs/2612.39630">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">Hy4.1 Flash</a> · <a href="https://arxiv.org/abs/2612.37911">SHARP&#58; Structured Hierarchical Agentic Reasoning for Corpor…</a></sub>
+<sub><a href="https://www.producthunt.com/products/fastdive">Fastdive&#58; Talk to your Mac&#58; it sees your screen and does th…</a> · <a href="https://arxiv.org/abs/2612.39630">Finding the Zeitgeist in Time Series Foundation Models</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)

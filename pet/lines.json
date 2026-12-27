@@ -130,6 +130,30 @@
     },
     {
       "kind": "paper",
+      "title": "Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts",
+      "source": "arXiv 2612.38617",
+      "url": "https://arxiv.org/abs/2612.38617",
+      "reaction": "변수마다 shift가 다르니까 trackers를 따로 붙였대! 이거 꽤 똑똑한데?",
+      "at": "2026-12-27T13:29+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting",
+      "source": "arXiv 2612.39054",
+      "url": "https://arxiv.org/abs/2612.39054",
+      "reaction": "Fewer patches, same answer? Packing light is my kind of trick.",
+      "at": "2026-12-27T13:29+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
+      "source": "arXiv 2612.38200",
+      "url": "https://arxiv.org/abs/2612.38200",
+      "reaction": "미래 값 안 보고 그 시점까지 값만으로 맞힌다고? Online에서 바로 쓰기 딱이네!",
+      "at": "2026-12-27T13:29+09:00"
+    },
+    {
+      "kind": "paper",
       "title": "PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting",
       "source": "arXiv 2612.37399",
       "url": "https://arxiv.org/abs/2612.37399",
@@ -522,7 +546,10 @@
     "https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20",
     "https://duckdb.org/2026/12/08/create-extension-repository.html",
     "https://arxiv.org/abs/2612.37399",
-    "https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html"
+    "https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html",
+    "https://arxiv.org/abs/2612.38200",
+    "https://arxiv.org/abs/2612.39054",
+    "https://arxiv.org/abs/2612.38617"
   ],
   "shelf": [
     {
@@ -550,12 +577,6 @@
       "text": "Effective financial monitoring should not only identify when a boundary is crossed, but also assess how close a series is to that boundary and how likely it is to reach it. To address this problem, we introduce the Distance to Drift, which connects the volatility-scaled distance of a series from its review boundary with crossing probabilities, the time to crossing and monitoring priorities. The approach combines a Brownian benchmark that provides analytical first-passage approximations with an adaptive boundary calibration procedure that uses rolling quantiles of past largest departures to control crossing frequencies. Using 150 financial series, including stock prices, exchange rates, cryptocurrencies and market indicators, we show that the adaptively calibrated boundaries are crossed between 0.85 and 1.19 times as often as targeted, whereas boundaries based on the normal distribution are crossed up to three times as often. Further, we investigate whether the analytical crossing probabilities carry information beyond the observed crossing rate. In all sixteen sample-horizon combinations, they outperform a constant forecast equal to that rate. In several samples, a monotone recalibration based on past crossings further improves the level of the probabilities. The Distance to Drift also ranks series by crossing risk better than their relative proximity to the boundary in all sixteen comparisons. Overall, the study provides a single framework to calibrate review boundaries, forecast crossing probabilities and times, and prioritise series for review before a boundary is reached."
     },
     {
-      "title": "SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting",
-      "url": "https://arxiv.org/abs/2612.39054",
-      "source": "arXiv 2612.39054",
-      "text": "Patch-based tokenization has become a standard design choice for time series forecasting. Most existing methods treat patching as a fixed tokenization step, generating local windows and passing all resulting patches to the forecasting model regardless of their predictive utility. We instead formulate patching as a two-stage process: candidate generation followed by candidate selection. Building on this view, we propose the Sufficient Patch Selector (SPS), a plug-in module for information-preserving patch selection. SPS constructs spectrally guided multi-scale candidate intervals from dominant temporal periods, then learns to retain a compact subset that preserves the predictive distribution induced by the full lookback sequence. To train SPS, we introduce an approximate posterior-preservation objective that matches the selected-patch predictive distribution to a full lookback reference, encouraging retained patches to be sufficient for prediction. We further propose Information Preservation Sufficiency (IPS), a metric that quantifies how well a patching strategy preserves full lookback predictive information. Across standard multivariate forecasting benchmarks and multiple patch-based backbones, SPS improves information preservation and achieves strong forecasting accuracy while retaining fewer patches than existing patching baselines."
-    },
-    {
       "title": "Robust Operator Learning under Realistic Noise",
       "url": "https://arxiv.org/abs/2612.38722",
       "source": "arXiv 2612.38722",
@@ -566,18 +587,6 @@
       "url": "https://arxiv.org/abs/2612.38648",
       "source": "arXiv 2612.38648",
       "text": "When traffic through a maritime chokepoint falls sharply, planners who depend on the passage must decide within days whether to plan for a return to normal. We ask how often that assumption is right and what it costs when it is wrong. Using daily satellite-derived transit counts for 28 chokepoints from January 2019 to September 2026, we identify 334 sharp first-week falls at 26 passages and follow each for a further 60 days. The median fall keeps 24% of its first-week depth, but 28% of falls keep at least half (95% interval 21-36%), against 6% in a noise-only placebo. We then compare day-seven scenario forecasts. Assuming recovery is accurate for most falls and very wrong for a few. An equal-weight pool of a recovery scenario and a hold scenario has no significantly different average score from recovery, but large errors fall from 5.4% to 0.6% of falls, and losses are significantly lower for planners who need dependable throughput. We prove that equal weights minimise a bound on worst-case regret between the two scenarios. A case study of the July 2026 Red Sea attacks shows a jump-diffusion and two versions of a time-series foundation model centred near pre-event traffic while observed traffic stayed 25% below it. There, a simple hold scenario and PHINN-2, a topology-conditioned generative forecasting model, both did better than the pool. The pool is therefore insurance and not a best forecast. For sustainment planning in contested waters, the recovery assumption should be stated, priced and hedged."
-    },
-    {
-      "title": "Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts",
-      "url": "https://arxiv.org/abs/2612.38617",
-      "source": "arXiv 2612.38617",
-      "text": "$\\textit{Conformal prediction on multivariate time series forecasting}$ provides intervals that cover true values with high probability, supporting reliable decision-making under uncertainty. Existing conformal methods typically target marginal coverage across all components and rely on the assumption that calibration and future forecast data have a joint distribution invariant under reordering. However, distribution shifts are common in time series, violating this invariance assumption, and can furthermore be heterogeneous across components in multivariate settings, leading to component-specific coverage failures. In this paper, we propose $\\textit{Boundary-aware Conformal Recalibration}$ (BaCR), which combines two complementary mechanisms: $\\textit{a unified recalibrator}$ that periodically adapts the quantile estimates used to construct prediction intervals, and $\\textit{component-wise trackers}$ that provide immediate online interval correction within the finite range supported by these quantile estimates and report a signal when additional expansion is needed. Theoretically, we derive an exact decomposition of component-wise empirical coverage error that characterizes tracker correction and the boundary limitations from the conditional quantile estimates. Experiments on a synthetic benchmark and four real-world datasets show that BaCR substantially reduces component-wise undercoverage, especially on large-shift components, and produces more efficient intervals compared to baselines. Here is the github link: https://github.com/sdu1998/BaCR."
-    },
-    {
-      "title": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
-      "url": "https://arxiv.org/abs/2612.38200",
-      "source": "arXiv 2612.38200",
-      "text": "Industrial sensor networks rarely produce synchronized, regularly sampled data. Channels report at different rates, on events or with delays, so at any moment only some sensors hold a current reading. Most forecasting models, however, expect a fully observed input on a regular grid. Mapping the readings onto a grid requires choices that change what a downstream model sees, and interpolation reads values that arrive later, which rules it out online. We propose to treat causal state estimation as an explicit intermediate task: at every event time, estimate the current value of every channel from the readings available up to that time only. Our framework is a causal estimator that embeds each reading by its value, summarizes each channel's recent readings and lets the channels exchange information through attention. Pre-trained once on a synthetic corpus of controlled and autonomous dynamical systems, it is applied to real systems without further training. To compare it with Time-Series Foundation Models (TSFMs), we recast state estimation as a forecasting problem with covariates; our estimator attains a lower mean squared error (MSE) and continuous ranked probability score (CRPS) than these models on all four public benchmark systems we evaluate, although they are orders of magnitude larger. Filling the missing history of four TSFMs with our causal estimates lowers their CRPS in 14 of 16 model-system pairs without retraining them, and a small read-out trained on the frozen estimator forecasts more accurately than every zero-shot TSFM on three of the four systems."
     },
     {
       "title": "Automatic Continuity and Reference Measures for Law-Invariant Functionals on C_b",
