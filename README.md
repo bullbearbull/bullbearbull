@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.39317">
+<a href="https://arxiv.org/abs/2612.35302">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://duckdb.org/2026/12/16/dux-preview.html">The dux Local User Interface for DuckDB (Preview)</a> · <a href="https://arxiv.org/abs/2612.39317">DeepCreditBench&#58; A Benchmark for Corporate Credit Risk Asse…</a></sub>
+<sub><a href="https://www.producthunt.com/products/google">Google Flow Agent&#58; Make a 60-second video with voice and mu…</a> · <a href="https://arxiv.org/abs/2612.35302">Learning Self-Supervised Multimodal Health Time Series Repr…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
