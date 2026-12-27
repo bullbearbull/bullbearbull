@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.39630">
+<a href="https://arxiv.org/abs/2612.38058">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/fastdive">Fastdive&#58; Talk to your Mac&#58; it sees your screen and does th…</a> · <a href="https://arxiv.org/abs/2612.39630">Finding the Zeitgeist in Time Series Foundation Models</a></sub>
+<sub><a href="https://www.producthunt.com/products/polylane">Loglane&#58; Free Open Source observability for you and your ag…</a> · <a href="https://arxiv.org/abs/2612.38058">Online portfolio selection with regret O(d log T) in memory…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
