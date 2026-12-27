@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.35302">
+<a href="https://arxiv.org/abs/2612.36762">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/google">Google Flow Agent&#58; Make a 60-second video with voice and mu…</a> · <a href="https://arxiv.org/abs/2612.35302">Learning Self-Supervised Multimodal Health Time Series Repr…</a></sub>
+<sub><a href="https://duckdb.org/2026/12/22/ziran-adi-duckdb.html">From Spreadsheets to Decision Intelligence&#58; Building Ziran…</a> · <a href="https://arxiv.org/abs/2612.36762">Conformal Prediction for Multivariate Time Series over Grap…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
