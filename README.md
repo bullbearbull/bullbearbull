@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.40052">
+<a href="https://arxiv.org/abs/2612.36762">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://duckdb.org/2026/12/08/create-extension-repository.html">Third-Party Extension Repositories for DuckDB</a> · <a href="https://arxiv.org/abs/2612.40052">Non-Conservative Sinkhorn&#58; Optimal Transport with Dissipati…</a></sub>
+<sub><a href="https://openai.com/index/animating-worlds">Animating worlds</a> · <a href="https://arxiv.org/abs/2612.36762">Conformal Prediction for Multivariate Time Series over Grap…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)

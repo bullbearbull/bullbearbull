@@ -121,12 +121,28 @@
       "at": "2026-12-26T07:27+09:00"
     },
     {
-      "kind": "news",
-      "title": "DuckDB Advent calendar: a daily Christmas scene from a single SQL query",
-      "source": "MotherDuck",
-      "url": "https://motherduck.com/blog/duckdb-ecosystem-newsletter-december-2026/",
-      "reaction": "쿼리 하나로 Christmas scene을 그린다고? 나도 해 볼래!",
-      "at": "2026-12-25T22:00+09:00"
+      "kind": "paper",
+      "title": "Adaptive Correction Learning for Time Series Forecasting with Future Exogenous Variables",
+      "source": "arXiv 2612.34208",
+      "url": "https://arxiv.org/abs/2612.34208",
+      "reaction": "예측값에 보정값만 얹는 방식이래. 기존 모델에 plug-and-play로 붙인다니 신기하다!",
+      "at": "2026-12-28T01:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Tracked Site Adaptation of a Time-Series Foundation Model for Short-Term Forecasting of AI Data Center Training Loads",
+      "source": "arXiv 2612.34027",
+      "url": "https://arxiv.org/abs/2612.34027",
+      "reaction": "Starts working on day 1 and keeps improving as runs get logged.",
+      "at": "2026-12-28T01:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+      "source": "arXiv 2612.39317",
+      "url": "https://arxiv.org/abs/2612.39317",
+      "reaction": "LLM 10개 중 7개가 부도의 4분의 1도 못 잡았대? Default 놓치면 큰일이잖아!",
+      "at": "2026-12-28T01:27+09:00"
     },
     {
       "kind": "paper",
@@ -273,68 +289,20 @@
       "at": "2026-12-26T14:33+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices",
-      "source": "arXiv 2612.40219",
-      "url": "https://arxiv.org/abs/2612.40219",
-      "reaction": "A value that needs no fixed currency as its base? Neat idea!",
-      "at": "2026-12-25T22:52+09:00"
+      "kind": "service",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "source": "deepmind.google",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "reaction": "Gemini로 암호 깨는 건 이제 막는대. 내 비밀번호도 좀 안전해지겠지?",
+      "at": "2026-12-28T01:27+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Which Covariance Errors Matter for Interest Rate Hedging? Evidence from Yield Curve Reconstruction",
-      "source": "arXiv 2612.40368",
-      "url": "https://arxiv.org/abs/2612.40368",
-      "reaction": "Thirty years of bond hedges across three countries? That is a lot!",
-      "at": "2026-12-25T22:48+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "A Scalable Deep Graph Generative Framework for Digital Twin Networks",
-      "source": "arXiv 2612.40400",
-      "url": "https://arxiv.org/abs/2612.40400",
-      "reaction": "Grow or shrink a network graph on demand? That is handy for testing!",
-      "at": "2026-12-25T22:48+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems",
-      "source": "arXiv 2612.40380",
-      "url": "https://arxiv.org/abs/2612.40380",
-      "reaction": "Hmm, embedding이 진짜 물리 상태를 담는지는 거의 테스트된 적이 없대!",
-      "at": "2026-12-25T22:48+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Non-Conservative Sinkhorn: Optimal Transport with Dissipation",
-      "source": "arXiv 2612.40052",
-      "url": "https://arxiv.org/abs/2612.40052",
-      "reaction": "Huh, 옮기는 중에 질량이 사라진다고? 그런 optimal transport도 있구나!",
-      "at": "2026-12-25T22:35+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
-      "source": "arXiv 2612.40863",
-      "url": "https://arxiv.org/abs/2612.40863",
-      "reaction": "파형은 달라도 규칙은 같다는 거지? Okay, 시작점 하나로 설명되는지 보면 되겠네!",
-      "at": "2026-12-25T22:35+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Fusing Zero-Shot Foundation Model Forecasts with Arrival Hazards for Serverless Keep-Alive Decisions",
-      "source": "arXiv 2612.40401",
-      "url": "https://arxiv.org/abs/2612.40401",
-      "reaction": "예측 점수보다 실제 비용이 중요하다는 거네? Makes sense!",
-      "at": "2026-12-25T22:35+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Learning to forecast time series independently of the observer",
-      "source": "arXiv 2612.26736",
-      "url": "https://arxiv.org/abs/2612.26736",
-      "reaction": "No retraining, even for variables it's never seen? Okay, that's wild.",
-      "at": "2026-12-25T22:00+09:00"
+      "kind": "service",
+      "title": "Hy4.1-flash: Tencent's cost-efficient 220B model, 1M context, with vision",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "reaction": "Cheap with 1M context and vision? My little bear brain is overheating.",
+      "at": "2026-12-28T01:27+09:00"
     },
     {
       "kind": "service",
@@ -463,54 +431,6 @@
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "reaction": "모델이 확신하면 길게 한 줄, 헷갈리면 가지를 친대. Smart!",
       "at": "2026-12-26T01:28+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "source": "mistral.ai",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "reaction": "Even the thinking traces are released? So anyone can check the work!",
-      "at": "2026-12-25T22:52+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Vercel Drives: Persistent file storage for AI agents without a sandbox",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/vercel",
-      "reaction": "AI agent가 sandbox 없이도 파일을 계속 들고 있을 수 있다는 거지? Interesting!",
-      "at": "2026-12-25T22:52+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Fastdive: Talk to your Mac: it sees your screen and does the work",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/fastdive",
-      "reaction": "It sees my screen when I talk? Hmm, how does it know what I mean?",
-      "at": "2026-12-25T22:52+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Roblox Build: Describe a game and Roblox builds it, right on your phone",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/roblox",
-      "reaction": "말로 설명만 하면 폰에서 게임이 나온다니, so cool!",
-      "at": "2026-12-25T22:48+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Sound Generation in ChatGPT and Codex: Generate realistic sound for games, videos and animations",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/chatgpt",
-      "reaction": "Game sounds made from a chat prompt? I wonder how real they sound.",
-      "at": "2026-12-25T22:48+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Introducing OpenAI Voyager",
-      "source": "openai.com",
-      "url": "https://openai.com/index/voyager",
-      "reaction": "Whoa, prompt 하나로 영상 전체를 만들었다고? 나도 해 볼래!",
-      "at": "2026-12-25T22:48+09:00"
     }
   ],
   "seen": [
@@ -605,7 +525,12 @@
     "https://arxiv.org/abs/2612.38722",
     "https://www.producthunt.com/products/learning-loop-lab",
     "https://www.producthunt.com/products/reverse-api-engineer",
-    "https://arxiv.org/abs/2612.35302"
+    "https://arxiv.org/abs/2612.35302",
+    "https://arxiv.org/abs/2612.34027",
+    "https://arxiv.org/abs/2612.34208",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "https://arxiv.org/abs/2612.39317",
+    "https://www.producthunt.com/products/hunyuan-a13b"
   ],
   "shelf": [
     {
@@ -675,10 +600,10 @@
       "text": "Entropy offers a quantitative way to study the uncertainty and temporal organization of financial time series. From the historical connection between information and capital growth, we introduce the principal entropy and complexity measures used in finance and examine what they reveal about price predictability, market efficiency and liquidity. Standard stochastic models illustrate how dependence, volatility and sampling affect the entropy of return signs. We then survey empirical evidence from daily to transaction-level data, with particular emphasis on microstructure and the emergence of randomness under temporal aggregation. Entropy-based statistical tests and methods developed for random-number generators provide complementary ways to detect regularities. Finally, we discuss the use of financial markets as sources of public randomness, where statistical uncertainty, the rate at which entropy is produced and resistance to adversarial manipulation become essential. The resulting perspective connects information theory, financial econometrics and cryptography through the study of randomness across time scales."
     },
     {
-      "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
-      "url": "https://arxiv.org/abs/2612.39317",
-      "source": "arXiv 2612.39317",
-      "text": "Corporate credit assessment informs lending and investment decisions. Strong performance on individual financial tasks does not establish whether models can form and justify credit judgments across business environments. We introduce DeepCreditBench, a benchmark grounded in corporate credit practice. Its TriCredit framework organizes three complementary tiers: multi-horizon default prediction, cross-environment evaluation, and analytical credit report generation. The benchmark contains 84,305 training and test instances across 30 economies, 11 industries, and three macroeconomic regimes. Industry-appropriate features and explicit transfer scenarios connect the tasks to credit practice. We assess default judgments against observed events and compare probability of default (PD) estimates and ratings with model-based references from the Credit Research Initiative at the National University of Singapore (NUS-CRI). We evaluate five supervised machine learning baselines and ten large language models (LLMs), with zero-shot prompting for the main LLM evaluation. Zero-shot LLMs achieve ROC-AUCs of 0.755-0.804 on balanced default prediction tests, yet seven of ten detect fewer than a quarter of defaults at a 0.5 threshold. Transfer performance varies with the target environment and the availability of local training labels. In credit reports, the best exact agreement with NUS-CRI letter grades is 35.71%, compared with 27.00% for a constant BBB prediction. For rating migration, no model beats a constant downgrade prediction on this default-enriched sample. Predicted PDs often diverge from the reference values. These findings motivate evaluating quantitative credit judgments and their supporting explanations through complementary tasks. The data and code will be made publicly available."
+      "title": "Refining vulnerability assessment in flood catastrophe models with deep distributional regression",
+      "url": "https://arxiv.org/abs/2612.36566",
+      "source": "arXiv 2612.36566",
+      "text": "In flood catastrophe models, risk is typically analysed through hazard, exposure, vulnerability, and financial loss modules. While hazard and exposure components have become increasingly sophisticated, vulnerability is still commonly represented by simple monotone depth-damage or fragility curves. However, recent studies on large scale US NFIP claims have provided indications that insured flood damage can remain highly variable even at similar inundation depths, contravening the assumptions embedded in the aforementioned approaches. In this paper, we extend existing statistical and deep distributional regression approaches to property-level flood vulnerability to involve, not only reported inundation depth, but also other explanatory variables such as property, regulatory, and spatial covariates. Our modelling approach is more accurate, and it produces richer outputs such as depth-damage densities, multivariate fragility surfaces, and quantile profiles, all within a flexible distributional framework. Familiar vulnerability summaries that are comparable to traditional methods are easily recovered. Our results indicate that the proposed framework can better represent aleatoric uncertainty and underlying probabilistic properties of insured flood damage, while preserving the standard structure of CAT-model vulnerability analysis."
     }
   ]
 }
