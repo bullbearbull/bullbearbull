@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.37692">
+<a href="https://arxiv.org/abs/2612.36754">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/second-brain-cloudflare">Second Brain for AI 4.2&#58; One open-source memory for Claude,…</a> · <a href="https://arxiv.org/abs/2612.37692">Neural De-Americanisation for Implied Volatility</a></sub>
+<sub><a href="https://lionsql.com/">Show HN&#58; LionSQL, SQL Server and PostgreSQL compatible sing…</a> · <a href="https://arxiv.org/abs/2612.36754">Entropy and Randomness of Financial Time Series&#58; Models, Te…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)

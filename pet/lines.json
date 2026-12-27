@@ -105,20 +105,28 @@
       "at": "2026-12-26T13:29+09:00"
     },
     {
-      "kind": "news",
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "source": "developers.googleblog.com",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "reaction": "개념부터 찾고 SQL 짠대! 그래서 join 안 틀리는구나, Makes sense!",
-      "at": "2026-12-26T07:27+09:00"
+      "kind": "paper",
+      "title": "Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision",
+      "source": "arXiv 2612.36065",
+      "url": "https://arxiv.org/abs/2612.36065",
+      "reaction": "Can't see the queue in Level-2 data? So they guess from order sizes.",
+      "at": "2026-12-28T07:28+09:00"
     },
     {
-      "kind": "news",
-      "title": "Hy4.1 Flash",
-      "source": "github.com",
-      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-      "reaction": "Only 12B active per token out of 220B total? How does that even work?",
-      "at": "2026-12-26T07:27+09:00"
+      "kind": "paper",
+      "title": "Kernel conditional factor models",
+      "source": "arXiv 2612.39817",
+      "url": "https://arxiv.org/abs/2612.39817",
+      "reaction": "IPCA보다 최대 4.4배나 가깝게 맞혔대! 특성이 선형이 아닐 때 얘기래.",
+      "at": "2026-12-28T07:28+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Entropy and Randomness of Financial Time Series: Models, Tests, Applications",
+      "source": "arXiv 2612.36754",
+      "url": "https://arxiv.org/abs/2612.36754",
+      "reaction": "Entropy as a messiness ruler for prices? Neat. Now where's my honey?",
+      "at": "2026-12-28T07:28+09:00"
     },
     {
       "kind": "paper",
@@ -383,54 +391,6 @@
       "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
       "reaction": "So my coding agent can learn my design taste? Neat idea!",
       "at": "2026-12-26T13:29+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Neutrino-2: Frontier 26B reasoning in 4.8GB",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/neutrino-2",
-      "reaction": "26B reasoning in 4.8GB? How does that even fit? I want to know how!",
-      "at": "2026-12-26T07:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Bringing real-time security oversight to AI agents",
-      "source": "deepmind.google",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "reaction": "행동 전에 먼저 검사한다고? Nice, 그럼 웹페이지에 숨은 나쁜 명령도 걸러지는 거지?",
-      "at": "2026-12-26T07:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "HeyMint: Open-source voice assistant that lives in your Mac's notch",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/hey-mint",
-      "reaction": "A voice assistant hiding in the notch? I want to see that!",
-      "at": "2026-12-26T07:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "n8n Werk: Run coding agents and bots in one open-source workspace",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/n8n-io",
-      "reaction": "코딩 에이전트랑 bot을 한 workspace에서 돌린다고? 오픈소스라니 궁금해!",
-      "at": "2026-12-26T01:28+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Railway Express: Give every coding agent its own copy of your cloud stack",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/railway-2",
-      "reaction": "Every agent gets its own copy of the cloud stack? So many copies!",
-      "at": "2026-12-26T01:28+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "source": "huggingface.co",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "reaction": "모델이 확신하면 길게 한 줄, 헷갈리면 가지를 친대. Smart!",
-      "at": "2026-12-26T01:28+09:00"
     }
   ],
   "seen": [
@@ -530,7 +490,11 @@
     "https://arxiv.org/abs/2612.34208",
     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "https://arxiv.org/abs/2612.39317",
-    "https://www.producthunt.com/products/hunyuan-a13b"
+    "https://www.producthunt.com/products/hunyuan-a13b",
+    "https://www.producthunt.com/products/elevenlabs",
+    "https://arxiv.org/abs/2612.36754",
+    "https://arxiv.org/abs/2612.36065",
+    "https://arxiv.org/abs/2612.39817"
   ],
   "shelf": [
     {
@@ -544,12 +508,6 @@
       "url": "https://arxiv.org/abs/2612.40115",
       "source": "arXiv 2612.40115",
       "text": "This paper describes a new methodology for reducing the dynamic optimal contracting problems of the second-best type to the associated single-entity control problems. Such a reduction allows one to study the resulting problems via the dynamic programming principle (DPP). The proposed approach is based on the general idea of extending the state and control spaces of the principal by including the continuation value of the agent. One of the advantages of the proposed method, as compared to other methodologies in the existing mathematical literature, is that it does not require analysis of any globally defined forward and/or backward stochastic differential equations. In particular, it does not rely on the martingale representation property of the state process, which makes it applicable in discrete-time models. We implement this approach in a general (finite-horizon) discrete-time dynamic contracting problem of the second-best type, thus, making the aforementioned idea mathematically precise and highlighting the mechanism that leads to the desired reduction. Then, we use the resulting DPP representation of the solutions to investigate their behavior in the families of discrete-time models that approximate a limiting diffusion model."
-    },
-    {
-      "title": "Kernel conditional factor models",
-      "url": "https://arxiv.org/abs/2612.39817",
-      "source": "arXiv 2612.39817",
-      "text": "In a conditional factor model, the loadings of asset returns on the factors are functions of asset characteristics. Instrumented principal component analysis (IPCA) takes linear loadings and a fixed number of factors. We learn the loadings, the factors and their number jointly from a panel of characteristics and returns. The loadings are functions in a reproducing kernel Hilbert space, and the estimator solves a convex problem with a trace norm penalty. A representer theorem reduces this problem to a matrix problem. The estimator yields an estimate of the conditional distribution of the noise-free returns of any assets, given their characteristics. We prove that, if the convex problem has a unique minimizer, this estimate converges as the number of periods grows, to a limit that depends on the regularization parameter. We show that, for a suitable regularization parameter, the mean squared distance between the fitted returns and the noise-free returns is at most of the order of the inverse square root of the number of assets. In simulations with returns that are not linear in the characteristics, the fitted returns of the estimator are closer to the noise-free returns than those of IPCA, by a factor of up to 4.4."
     },
     {
       "title": "Distance to Drift for Financial Boundary Monitoring",
@@ -594,16 +552,22 @@
       "text": "SANOS represents the risk-neutral distribution at each expiry as a mixture of lognormal kernels centred at fixed nodes. Calibrating its weights by a linear program under convex-order constraints produces sparse solutions whose density develops holes wherever active nodes are further apart than the kernel width, causing Dupire local volatility to explode beyond the quotes while remaining slow to solve. Generating the discrete weights instead via one implicit Fokker-Planck step per expiry with the lognormal kernel inside the calibration loop guarantees absence of static arbitrage by construction and reduces calibration to a small unconstrained least-squares problem. Making DLV reliable in practice requires a narrow kernel ($η=0.05$), a single fixed graded grid common to all expiries, cancellation-free out-of-the-money wing evaluation, and Andreasen-Huge time interpolation with a delayed start on the first interval to avoid both the wing blowup of SANOS linear price blending and the near-zero Dirac comb. Across 151 SPX surfaces of 2025, DLV achieves 0.72 bp median RMSE in 0.06 second per surface, matching a repaired linear program at 64 times the speed, with smooth Dupire local volatilities and well-behaved PDE spot gammas."
     },
     {
-      "title": "Entropy and Randomness of Financial Time Series: Models, Tests, Applications",
-      "url": "https://arxiv.org/abs/2612.36754",
-      "source": "arXiv 2612.36754",
-      "text": "Entropy offers a quantitative way to study the uncertainty and temporal organization of financial time series. From the historical connection between information and capital growth, we introduce the principal entropy and complexity measures used in finance and examine what they reveal about price predictability, market efficiency and liquidity. Standard stochastic models illustrate how dependence, volatility and sampling affect the entropy of return signs. We then survey empirical evidence from daily to transaction-level data, with particular emphasis on microstructure and the emergence of randomness under temporal aggregation. Entropy-based statistical tests and methods developed for random-number generators provide complementary ways to detect regularities. Finally, we discuss the use of financial markets as sources of public randomness, where statistical uncertainty, the rate at which entropy is produced and resistance to adversarial manipulation become essential. The resulting perspective connects information theory, financial econometrics and cryptography through the study of randomness across time scales."
-    },
-    {
       "title": "Refining vulnerability assessment in flood catastrophe models with deep distributional regression",
       "url": "https://arxiv.org/abs/2612.36566",
       "source": "arXiv 2612.36566",
       "text": "In flood catastrophe models, risk is typically analysed through hazard, exposure, vulnerability, and financial loss modules. While hazard and exposure components have become increasingly sophisticated, vulnerability is still commonly represented by simple monotone depth-damage or fragility curves. However, recent studies on large scale US NFIP claims have provided indications that insured flood damage can remain highly variable even at similar inundation depths, contravening the assumptions embedded in the aforementioned approaches. In this paper, we extend existing statistical and deep distributional regression approaches to property-level flood vulnerability to involve, not only reported inundation depth, but also other explanatory variables such as property, regulatory, and spatial covariates. Our modelling approach is more accurate, and it produces richer outputs such as depth-damage densities, multivariate fragility surfaces, and quantile profiles, all within a flexible distributional framework. Familiar vulnerability summaries that are comparable to traditional methods are easily recovered. Our results indicate that the proposed framework can better represent aleatoric uncertainty and underlying probabilistic properties of insured flood damage, while preserving the standard structure of CAT-model vulnerability analysis."
+    },
+    {
+      "title": "What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method",
+      "url": "https://arxiv.org/abs/2612.36323",
+      "source": "arXiv 2612.36323",
+      "text": "A stochastic-volatility model that is estimated under the physical measure must support the changes of measure for valuation of derivative securities under pricing measures. The standard price of volatility risk is proportional to volatility, so the Girsanov kernel is unbounded and the martingale property of the asset price can differ between pricing measures. We classify kernels as proportional, deterministic and inverse, and we reduce the closure of a polynomial drift family to one exponent for each type. We call a specification robust when its drift family is closed with valid densities and its asset price is a true martingale under each pricing measure, also when the return--volatility dependence is positive. We also require a positive volatility state and a stationary variance with a finite second moment under the pricing measure. Among seven one-factor specifications of stochastic volatility, only lognormal volatility with the quadratic drift $A+Bσ-Cσ^2$ and return loading $β$ is closed under all three kernel types. Its asset price is a true martingale under a pricing measure if and only if $C\\geqβ$, and only the proportional part of a kernel moves $C$. We develop a spectral semi-analytic method that prices European options in all seven specifications. We calibrate the seven specifications under the robustness conditions on 38 option surfaces of four asset classes. Among the six specifications with a positive volatility state, quadratic-drift lognormal volatility has the lowest root-mean-square implied-volatility error on 24 surfaces. The choice among one-factor specifications can therefore rest on admissibility, because one method prices them all."
+    },
+    {
+      "title": "A Model-Free Hansen-Scheinkman Decomposition for Sublinear Sub-Markov Semigroups",
+      "url": "https://arxiv.org/abs/2612.36160",
+      "source": "arXiv 2612.36160",
+      "text": "This paper develops a model-free Hansen--Scheinkman decomposition for sublinear sub-Markov semigroups. Starting from an axiomatically specified semigroup, we derive the decomposition without specifying a probabilistic setting or a stochastic discount factor in advance. The decomposition factors the semigroup into three components representing long-term discounting, transitory state dependence, and the long forward valuation of future payoffs. Under suitable conditions, we also characterize these components through an elliptic PDE. The main challenge is to establish the convergence of long forward valuations as the time horizon tends to infinity, particularly when the state space is noncompact or the long forward valuation semigroup fails to preserve constants. To overcome these difficulties, we develop a spectral theory for sublinear sub-Markov semigroups on noncompact state spaces by combining local Hölder estimates with Lyapunov bounds. As an application of these model-free results, we derive a robust Hansen--Scheinkman decomposition of a stochastic discount factor under a family of probability measures."
     }
   ]
 }
