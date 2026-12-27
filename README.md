@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://causisresearch.com/notes/odes-in-constant-memory/">Learning differential equations from noisy time series on C…</a> · <a href="https://arxiv.org/abs/2612.40052">Non-Conservative Sinkhorn&#58; Optimal Transport with Dissipati…</a></sub>
+<sub><a href="https://www.producthunt.com/products/hey-mint">HeyMint&#58; Open-source voice assistant that lives in your Mac…</a> · <a href="https://arxiv.org/abs/2612.40052">Non-Conservative Sinkhorn&#58; Optimal Transport with Dissipati…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
