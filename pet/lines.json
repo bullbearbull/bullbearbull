@@ -9,20 +9,28 @@
       "at": "2026-12-27T07:27+09:00"
     },
     {
-      "kind": "news",
-      "title": "\"LLM-unassisted development for PostgreSQL is no longer viable\"",
-      "source": "postgresql.org",
-      "url": "https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20",
-      "reaction": "LLM한테 bug 찾으라고 다시 시키면 진짜 찾아낸다니, 신기하네!",
-      "at": "2026-12-27T07:27+09:00"
+      "kind": "paper",
+      "title": "A Model-Free Hansen-Scheinkman Decomposition for Sublinear Sub-Markov Semigroups",
+      "source": "arXiv 2612.36160",
+      "url": "https://arxiv.org/abs/2612.36160",
+      "reaction": "Three parts from one semigroup? Discount, state, payoffs. Neat.",
+      "at": "2026-12-29T07:27+09:00"
     },
     {
-      "kind": "news",
-      "title": "Making Healthcare Pricing Data Accessible in the Browser",
-      "source": "duckdb.org",
-      "url": "https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html",
-      "reaction": "Queries run on your device? Then the server bill stays tiny.",
-      "at": "2026-12-27T07:27+09:00"
+      "kind": "paper",
+      "title": "Optimal contract design without martingale representation",
+      "source": "arXiv 2612.40115",
+      "url": "https://arxiv.org/abs/2612.40115",
+      "reaction": "Agent 값을 state에 넣으면 DP로 풀린다고? 신기하다, 나도 해봐야지!",
+      "at": "2026-12-29T07:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Choquet quantiles: minimal axioms, worst-case representations and risk sharing",
+      "source": "arXiv 2612.33680",
+      "url": "https://arxiv.org/abs/2612.33680",
+      "reaction": "Just shifts and clamps, no monotonicity? Okay, my brain needs a nap.",
+      "at": "2026-12-29T07:27+09:00"
     },
     {
       "kind": "paper",
@@ -193,30 +201,6 @@
       "at": "2026-12-27T13:29+09:00"
     },
     {
-      "kind": "paper",
-      "title": "PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting",
-      "source": "arXiv 2612.37399",
-      "url": "https://arxiv.org/abs/2612.37399",
-      "reaction": "Forecast the hidden state, not the full map each time? Less work.",
-      "at": "2026-12-27T07:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "From Which to When: Multiple Instance Learning for Temporal Localization in Time Series",
-      "source": "arXiv 2612.34242",
-      "url": "https://arxiv.org/abs/2612.34242",
-      "reaction": "이름만 있고 시각은 없는 label이라니, 언제 뭐 했는지 모르는 일기장 같잖아!",
-      "at": "2026-12-27T07:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Concealed instability in an extended Ornstein-Uhlenbeck process",
-      "source": "arXiv 2612.37585",
-      "url": "https://arxiv.org/abs/2612.37585",
-      "reaction": "Calm on the surface, yet secretly unstable? Sneaky little process.",
-      "at": "2026-12-27T07:27+09:00"
-    },
-    {
       "kind": "service",
       "title": "Claude Saved Logins: Let Claude sign in to websites and keep working for you",
       "source": "producthunt.com",
@@ -263,14 +247,6 @@
       "url": "https://www.producthunt.com/products/t3-code",
       "reaction": "One app for every coding agent? My terminal tabs would finally rest.",
       "at": "2026-12-27T19:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Animating worlds",
-      "source": "openai.com",
-      "url": "https://openai.com/index/animating-worlds",
-      "reaction": "Lighting이랑 camera를 따로 고칠 수 있대? 나도 숲속 scene 하나 만들어봐야지!",
-      "at": "2026-12-27T07:27+09:00"
     }
   ],
   "seen": [
@@ -388,15 +364,14 @@
     "https://arxiv.org/abs/2612.36993",
     "https://arxiv.org/abs/2612.34317",
     "https://arxiv.org/abs/2612.40434",
-    "https://arxiv.org/abs/2612.39067"
+    "https://arxiv.org/abs/2612.39067",
+    "https://arxiv.org/abs/2612.36323",
+    "https://arxiv.org/abs/2612.33680",
+    "https://arxiv.org/abs/2612.40115",
+    "https://arxiv.org/abs/2612.36160",
+    "https://arxiv.org/abs/2612.34895"
   ],
   "shelf": [
-    {
-      "title": "Optimal contract design without martingale representation",
-      "url": "https://arxiv.org/abs/2612.40115",
-      "source": "arXiv 2612.40115",
-      "text": "This paper describes a new methodology for reducing the dynamic optimal contracting problems of the second-best type to the associated single-entity control problems. Such a reduction allows one to study the resulting problems via the dynamic programming principle (DPP). The proposed approach is based on the general idea of extending the state and control spaces of the principal by including the continuation value of the agent. One of the advantages of the proposed method, as compared to other methodologies in the existing mathematical literature, is that it does not require analysis of any globally defined forward and/or backward stochastic differential equations. In particular, it does not rely on the martingale representation property of the state process, which makes it applicable in discrete-time models. We implement this approach in a general (finite-horizon) discrete-time dynamic contracting problem of the second-best type, thus, making the aforementioned idea mathematically precise and highlighting the mechanism that leads to the desired reduction. Then, we use the resulting DPP representation of the solutions to investigate their behavior in the families of discrete-time models that approximate a limiting diffusion model."
-    },
     {
       "title": "Will the Ships Come Back? Hedging the Recovery Assumption at Contested Maritime Chokepoints",
       "url": "https://arxiv.org/abs/2612.38648",
@@ -416,34 +391,10 @@
       "text": "We study how proportional transaction costs shape dynamic portfolio choice, intermediate consumption, and investor welfare over a finite horizon under constant relative risk aversion (CRRA). Marking stock at the bid price for sales and at the ask price for purchases reduces all trading frictions to the round-trip spread ratio (ask price divided by bid price), while intermediate consumption ties rebalancing incentives to continuation welfare. Unit relative risk aversion (unit elasticity of intertemporal substitution) splits the global comparative statics. As the spread ratio widens, investors with risk aversion above one tolerate a higher bid-valued risky share before selling, and their proportional welfare losses in bid units peak at an all-cash portfolio. Investors with risk aversion below one instead wait for a lower ask-valued risky share before buying, and their proportional losses in ask units fall most heavily on equity-heavy portfolios. Near logarithmic utility, where both orderings hold, any integrated departure from marginal-value monotonicity on the complementary side vanishes linearly in the distance to unit risk aversion, uniformly across spread ratios. Over a finite horizon, all-cash welfare falls strictly up to the last-buy cutoff, at and above which every portfolio attains its no-purchase value in bid units. Under leverage, however, the bid-adjusted sell trigger freezes strictly earlier while the ask-adjusted buy trigger remains finite and diverges in proportion to the reciprocal of the gap to the cutoff."
     },
     {
-      "title": "What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method",
-      "url": "https://arxiv.org/abs/2612.36323",
-      "source": "arXiv 2612.36323",
-      "text": "A stochastic-volatility model that is estimated under the physical measure must support the changes of measure for valuation of derivative securities under pricing measures. The standard price of volatility risk is proportional to volatility, so the Girsanov kernel is unbounded and the martingale property of the asset price can differ between pricing measures. We classify kernels as proportional, deterministic and inverse, and we reduce the closure of a polynomial drift family to one exponent for each type. We call a specification robust when its drift family is closed with valid densities and its asset price is a true martingale under each pricing measure, also when the return--volatility dependence is positive. We also require a positive volatility state and a stationary variance with a finite second moment under the pricing measure. Among seven one-factor specifications of stochastic volatility, only lognormal volatility with the quadratic drift $A+Bσ-Cσ^2$ and return loading $β$ is closed under all three kernel types. Its asset price is a true martingale under a pricing measure if and only if $C\\geqβ$, and only the proportional part of a kernel moves $C$. We develop a spectral semi-analytic method that prices European options in all seven specifications. We calibrate the seven specifications under the robustness conditions on 38 option surfaces of four asset classes. Among the six specifications with a positive volatility state, quadratic-drift lognormal volatility has the lowest root-mean-square implied-volatility error on 24 surfaces. The choice among one-factor specifications can therefore rest on admissibility, because one method prices them all."
-    },
-    {
-      "title": "A Model-Free Hansen-Scheinkman Decomposition for Sublinear Sub-Markov Semigroups",
-      "url": "https://arxiv.org/abs/2612.36160",
-      "source": "arXiv 2612.36160",
-      "text": "This paper develops a model-free Hansen--Scheinkman decomposition for sublinear sub-Markov semigroups. Starting from an axiomatically specified semigroup, we derive the decomposition without specifying a probabilistic setting or a stochastic discount factor in advance. The decomposition factors the semigroup into three components representing long-term discounting, transitory state dependence, and the long forward valuation of future payoffs. Under suitable conditions, we also characterize these components through an elliptic PDE. The main challenge is to establish the convergence of long forward valuations as the time horizon tends to infinity, particularly when the state space is noncompact or the long forward valuation semigroup fails to preserve constants. To overcome these difficulties, we develop a spectral theory for sublinear sub-Markov semigroups on noncompact state spaces by combining local Hölder estimates with Lyapunov bounds. As an application of these model-free results, we derive a robust Hansen--Scheinkman decomposition of a stochastic discount factor under a family of probability measures."
-    },
-    {
       "title": "Lenglart domination, Hilbert-valued BDG inequalities, and quantitative truncated variation under instant enforcement",
       "url": "https://arxiv.org/abs/2612.35867",
       "source": "arXiv 2612.35867",
       "text": "We work with the outer expectation of processes and the class $\\cal C$ of nonnegative supermartingales for continuous model-free martingales under instant enforcement. Our main tool is the construction of explicit, regularized martingale gains, which lets probabilistic domination arguments be carried out as genuine superhedges. We obtain: (a) a Lenglart inequality under the pathwise domination $0\\le U\\le A+N$, where $A$ is continuous and increasing,$N$ is a model-free martingale and $xF'(x)\\le bF(x)$ with $b<1$; (b) under the identity $U=A+N$, a matching reverse comparison; (c) BDG inequalities for strongly continuous separable Hilbert-valued martingales;(d) for the truncated variation, a decomposition $c \\cdot TV^c(X)=[X]+ M^c - R^c$, where $M^c$ is a model-free martingale with $[M^c]\\le c^2[X]$ and $0\\le R^c\\le 3c^2/4$."
-    },
-    {
-      "title": "What Maker Rebates Buy: Trading Volume, Inventory Risk, and the Price of Participation",
-      "url": "https://arxiv.org/abs/2612.34895",
-      "source": "arXiv 2612.34895",
-      "text": "We study per-fill rebates for a risk-averse market maker facing both quote and inventory limits. The marginal certainty-equivalent value of a rebate is the expected fill count under a utility-tilted law, whereas the exchange pays for fills under the physical law. When quote limits fix the quotes, whether a fixed stipend or a per-fill rebate secures participation at lower cost depends on which trading paths generate executions. Under passive trading, price risk at full inventory and bounded unloading rates together impose a sharp ceiling on the long-run certainty equivalent attainable under any bounded per-fill rebate schedule. With a common quote cap, as the market maker's reservation value approaches this ceiling, trading volume approaches a finite limit while rebate expenditure diverges logarithmically. In passive credit-index calibrations, a rebate and a stipend that each match the value of a looser quoting contract induce identical quotes and volume at a tighter cap, and the stipend costs 96% less for CDX$.$NA$.$IG and 93% less for CDX$.$NA$.$HY in the long run. Allowing the market maker to unwind inventory through costly market orders raises the ceiling and substantially reduces the exchange's compensation expenditure."
-    },
-    {
-      "title": "Choquet quantiles: minimal axioms, worst-case representations and risk sharing",
-      "url": "https://arxiv.org/abs/2612.33680",
-      "source": "arXiv 2612.33680",
-      "text": "A Choquet quantile is a Choquet integral with respect to a binary capacity. Liu, Mao and Wang characterised them by ordinality, showed that every worst-case Value-at-Risk (VaR) is one, and that an inf-convolution of Choquet quantiles is one or $-\\infty$. We study three questions raised by their results. First, a functional on the bounded measurable functions over any algebra is a Choquet quantile if and only if it commutes with translations and with the clamps $X\\mapsto X\\vee c$ and $X\\mapsto X\\wedge c$; no monotonicity or continuity is assumed. Second, with $α$ the tail probability of the VaR, on a finite space the levels at which a Choquet quantile is a worst-case VaR form an interval $(α^*,1)$ or $[α^*,1)$, with $α^*$ and the endpoint given by linear programmes; the least number of priors need not be monotone in $α$. On general spaces, closedness from below is necessary but not sufficient, and we give a per-set criterion for finitely additive priors. Third, the inf-convolution of worst-case VaRs at levels $α_i$ need not be one at level $\\sum_i α_i$, even with one prior per agent; on finite spaces we give the exact level set, and on infinite spaces it can be a worst-case VaR at no level."
     },
     {
       "title": "Shapley Residual Sharing and Conditional Mean Risk Sharing in Peer-to-Peer Insurance",
