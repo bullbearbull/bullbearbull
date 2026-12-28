@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.37581">
+<a href="https://arxiv.org/abs/2612.38617">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html">Making Healthcare Pricing Data Accessible in the Browser</a> · <a href="https://arxiv.org/abs/2612.37581">Additive Mixtures for Fast S&#38;P 500/VIX Joint Calibration</a></sub>
+<sub><a href="https://duckdb.org/2026/12/08/create-extension-repository.html">Third-Party Extension Repositories for DuckDB</a> · <a href="https://arxiv.org/abs/2612.38617">Conformal Prediction for Multivariate Time Series Forecasti…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
