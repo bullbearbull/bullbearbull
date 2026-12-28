@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.35789">
+<a href="https://arxiv.org/abs/2612.33863">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/reverse-api-engineer">Reverse API Engineer&#58; Turn websites into typed API clients</a> · <a href="https://arxiv.org/abs/2612.35789">Deconstructing Time-Series Foundation Model&#58; From Architect…</a></sub>
+<sub><a href="https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html">Tracing PostgreSQL Production Builds with eBPF and Dwarf</a> · <a href="https://arxiv.org/abs/2612.33863">NEIN-TSF&#58; Not Every Irregularity Is Noise in Time-Series Fo…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
