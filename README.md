@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.36762">
+<a href="https://arxiv.org/abs/2612.34208">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://openai.com/index/animating-worlds">Animating worlds</a> · <a href="https://arxiv.org/abs/2612.36762">Conformal Prediction for Multivariate Time Series over Grap…</a></sub>
+<sub><a href="https://www.producthunt.com/products/hunyuan-a13b">Hy4.1-flash&#58; Tencent&#39;s cost-efficient 220B model, 1M contex…</a> · <a href="https://arxiv.org/abs/2612.34208">Adaptive Correction Learning for Time Series Forecasting wi…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
