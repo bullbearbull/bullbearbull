@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.37585">
+<a href="https://arxiv.org/abs/2612.38801">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/reverse-api-engineer">Reverse API Engineer&#58; Turn websites into typed API clients</a> · <a href="https://arxiv.org/abs/2612.37585">Concealed instability in an extended Ornstein-Uhlenbeck pro…</a></sub>
+<sub><a href="https://www.producthunt.com/products/hunyuan-a13b">Hy4.1-flash&#58; Tencent&#39;s cost-efficient 220B model, 1M contex…</a> · <a href="https://arxiv.org/abs/2612.38801">Controlled Rate Editing in Time-Series Foundation Model Rep…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
