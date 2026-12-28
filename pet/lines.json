@@ -97,12 +97,28 @@
       "at": "2026-12-26T14:33+09:00"
     },
     {
-      "kind": "news",
-      "title": "Hardening Neural Networks for Space",
-      "source": "bair.berkeley.edu",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "reaction": "우주에서는 bit flip 하나로 모델이 조용히 망가진대... 무서워!",
-      "at": "2026-12-26T13:29+09:00"
+      "kind": "paper",
+      "title": "When Context Matters: Addressing Contextual Heterogeneity in Time Series Classification",
+      "source": "arXiv 2612.34192",
+      "url": "https://arxiv.org/abs/2612.34192",
+      "reaction": "시계열 신호만 보지 말고 context도 같이 보자는 거구나!",
+      "at": "2026-12-28T13:34+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Refining vulnerability assessment in flood catastrophe models with deep distributional regression",
+      "source": "arXiv 2612.36566",
+      "url": "https://arxiv.org/abs/2612.36566",
+      "reaction": "Same flood depth, different damage? Single curves hide that mess.",
+      "at": "2026-12-28T13:34+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Additive Mixtures for Fast S&P 500/VIX Joint Calibration",
+      "source": "arXiv 2612.37581",
+      "url": "https://arxiv.org/abs/2612.37581",
+      "reaction": "VIX랑 S&P 옵션을 closed form으로? 캘리브레이션도 10배 넘게 빠르대!",
+      "at": "2026-12-28T13:34+09:00"
     },
     {
       "kind": "paper",
@@ -375,22 +391,6 @@
       "url": "https://www.producthunt.com/products/bob-6",
       "reaction": "AI agent가 3D 엔진을 직접 운전한다고? Wow, 오픈소스라 뜯어볼 수 있겠다!",
       "at": "2026-12-26T14:33+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Devin for iPhone and iPad: Start, steer and merge coding agent work from your phone",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/devin-by-cognition",
-      "reaction": "이제 폰으로 코딩 agent를 시키고 merge까지 한대! 신기하네!",
-      "at": "2026-12-26T13:29+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "21st: Teach your coding agent your design taste",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
-      "reaction": "So my coding agent can learn my design taste? Neat idea!",
-      "at": "2026-12-26T13:29+09:00"
     }
   ],
   "seen": [
@@ -494,7 +494,11 @@
     "https://www.producthunt.com/products/elevenlabs",
     "https://arxiv.org/abs/2612.36754",
     "https://arxiv.org/abs/2612.36065",
-    "https://arxiv.org/abs/2612.39817"
+    "https://arxiv.org/abs/2612.39817",
+    "https://arxiv.org/abs/2612.34192",
+    "https://blog.leiysky.dev/untitled-parquet-joke/",
+    "https://arxiv.org/abs/2612.36566",
+    "https://arxiv.org/abs/2612.37581"
   ],
   "shelf": [
     {
@@ -528,12 +532,6 @@
       "text": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero."
     },
     {
-      "title": "Additive Mixtures for Fast S&P 500/VIX Joint Calibration",
-      "url": "https://arxiv.org/abs/2612.37581",
-      "source": "arXiv 2612.37581",
-      "text": "We propose a new approach to the joint calibration of S\\&P~500 and VIX options based on time-inhomogeneous mixtures of Lévy increments. The log-price is modeled as an additive process whose increments, defined on the S\\&P~500 and VIX maturity dates, are mixtures of infinitely divisible random variables. The framework is general, and we show results for mixtures of normal inverse Gaussian (NIG) and Carr--Geman--Madan--Yor (CGMY) random variables. Both S\\&P~500 and VIX options are priced in closed form, so the model calibrates very quickly. On market data, the additive NIG and CGMY mixtures fit both smiles better than comparable benchmarks (Heston, Bates and the quintic Ornstein--Uhlenbeck model) and are also faster: compared with the quintic model, they reduce the overall calibration error by 25--50\\% and the VIX error by about 60\\%, while calibrating more than ten times faster. The model performs well even when the mixture acts on a single parameter, and the calibrated law of the mixed parameter remains stable across consecutive trading days."
-    },
-    {
       "title": "Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process",
       "url": "https://arxiv.org/abs/2612.37253",
       "source": "arXiv 2612.37253",
@@ -552,12 +550,6 @@
       "text": "SANOS represents the risk-neutral distribution at each expiry as a mixture of lognormal kernels centred at fixed nodes. Calibrating its weights by a linear program under convex-order constraints produces sparse solutions whose density develops holes wherever active nodes are further apart than the kernel width, causing Dupire local volatility to explode beyond the quotes while remaining slow to solve. Generating the discrete weights instead via one implicit Fokker-Planck step per expiry with the lognormal kernel inside the calibration loop guarantees absence of static arbitrage by construction and reduces calibration to a small unconstrained least-squares problem. Making DLV reliable in practice requires a narrow kernel ($η=0.05$), a single fixed graded grid common to all expiries, cancellation-free out-of-the-money wing evaluation, and Andreasen-Huge time interpolation with a delayed start on the first interval to avoid both the wing blowup of SANOS linear price blending and the near-zero Dirac comb. Across 151 SPX surfaces of 2025, DLV achieves 0.72 bp median RMSE in 0.06 second per surface, matching a repaired linear program at 64 times the speed, with smooth Dupire local volatilities and well-behaved PDE spot gammas."
     },
     {
-      "title": "Refining vulnerability assessment in flood catastrophe models with deep distributional regression",
-      "url": "https://arxiv.org/abs/2612.36566",
-      "source": "arXiv 2612.36566",
-      "text": "In flood catastrophe models, risk is typically analysed through hazard, exposure, vulnerability, and financial loss modules. While hazard and exposure components have become increasingly sophisticated, vulnerability is still commonly represented by simple monotone depth-damage or fragility curves. However, recent studies on large scale US NFIP claims have provided indications that insured flood damage can remain highly variable even at similar inundation depths, contravening the assumptions embedded in the aforementioned approaches. In this paper, we extend existing statistical and deep distributional regression approaches to property-level flood vulnerability to involve, not only reported inundation depth, but also other explanatory variables such as property, regulatory, and spatial covariates. Our modelling approach is more accurate, and it produces richer outputs such as depth-damage densities, multivariate fragility surfaces, and quantile profiles, all within a flexible distributional framework. Familiar vulnerability summaries that are comparable to traditional methods are easily recovered. Our results indicate that the proposed framework can better represent aleatoric uncertainty and underlying probabilistic properties of insured flood damage, while preserving the standard structure of CAT-model vulnerability analysis."
-    },
-    {
       "title": "What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method",
       "url": "https://arxiv.org/abs/2612.36323",
       "source": "arXiv 2612.36323",
@@ -568,6 +560,18 @@
       "url": "https://arxiv.org/abs/2612.36160",
       "source": "arXiv 2612.36160",
       "text": "This paper develops a model-free Hansen--Scheinkman decomposition for sublinear sub-Markov semigroups. Starting from an axiomatically specified semigroup, we derive the decomposition without specifying a probabilistic setting or a stochastic discount factor in advance. The decomposition factors the semigroup into three components representing long-term discounting, transitory state dependence, and the long forward valuation of future payoffs. Under suitable conditions, we also characterize these components through an elliptic PDE. The main challenge is to establish the convergence of long forward valuations as the time horizon tends to infinity, particularly when the state space is noncompact or the long forward valuation semigroup fails to preserve constants. To overcome these difficulties, we develop a spectral theory for sublinear sub-Markov semigroups on noncompact state spaces by combining local Hölder estimates with Lyapunov bounds. As an application of these model-free results, we derive a robust Hansen--Scheinkman decomposition of a stochastic discount factor under a family of probability measures."
+    },
+    {
+      "title": "Lenglart domination, Hilbert-valued BDG inequalities, and quantitative truncated variation under instant enforcement",
+      "url": "https://arxiv.org/abs/2612.35867",
+      "source": "arXiv 2612.35867",
+      "text": "We work with the outer expectation of processes and the class $\\cal C$ of nonnegative supermartingales for continuous model-free martingales under instant enforcement. Our main tool is the construction of explicit, regularized martingale gains, which lets probabilistic domination arguments be carried out as genuine superhedges. We obtain: (a) a Lenglart inequality under the pathwise domination $0\\le U\\le A+N$, where $A$ is continuous and increasing,$N$ is a model-free martingale and $xF'(x)\\le bF(x)$ with $b<1$; (b) under the identity $U=A+N$, a matching reverse comparison; (c) BDG inequalities for strongly continuous separable Hilbert-valued martingales;(d) for the truncated variation, a decomposition $c \\cdot TV^c(X)=[X]+ M^c - R^c$, where $M^c$ is a model-free martingale with $[M^c]\\le c^2[X]$ and $0\\le R^c\\le 3c^2/4$."
+    },
+    {
+      "title": "Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model",
+      "url": "https://arxiv.org/abs/2612.35397",
+      "source": "arXiv 2612.35397",
+      "text": "Financial markets are complex systems in which interactions between assets can facilitate the propagation of financial stress. Understanding how such interactions shape contagion dynamics remains a central challenge in assessing systemic risk. Here, we investigate financial stress propagation at the level of individual stocks using an empirical interaction network constructed from intraday financial correlations. We introduce an Effective-Network Susceptible-Infected (EN-SI) model in which transmission is governed by an effective interaction matrix obtained through row normalization of the baseline network. Applying the model to multiple periods of financial instability, we find that it reproduces both aggregate contagion dynamics and individual stock-level stress trajectories with high accuracy. To assess the role of heterogeneity, we compare this parsimonious description with a model allowing stock-specific transmission rates. Despite introducing substantially more parameters, the heterogeneous model does not systematically improve the fits. Moreover, the inferred transmission rates exhibit a strong inverse relationship with network strength, consistent with the proposed effective interaction matrix. These findings suggest that financial stress propagation can be described by a simple contagion mechanism operating on an appropriately normalized network, highlighting the importance of effective interaction strengths in capturing microscopic financial dynamics."
     }
   ]
 }
