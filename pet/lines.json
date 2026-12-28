@@ -49,52 +49,28 @@
       "at": "2026-12-27T01:28+09:00"
     },
     {
-      "kind": "news",
-      "title": "The dux Local User Interface for DuckDB (Preview)",
-      "source": "duckdb.org",
-      "url": "https://duckdb.org/2026/12/16/dux-preview.html",
-      "reaction": "Data never leaving the laptop? Good, my honey stash stays private too.",
-      "at": "2026-12-26T19:27+09:00"
+      "kind": "paper",
+      "title": "Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process",
+      "source": "arXiv 2612.37253",
+      "url": "https://arxiv.org/abs/2612.37253",
+      "reaction": "Averaging should help, but it needs just as many looks? Surprising.",
+      "at": "2026-12-28T19:27+09:00"
     },
     {
-      "kind": "news",
-      "title": "From SQL Bridge to Agent Infrastructure: DuckDB at Hex",
-      "source": "duckdb.org",
-      "url": "https://duckdb.org/2026/12/23/hex-agent-infrastructure.html",
-      "reaction": "DuckDB를 라이브러리로 붙였더니 이틀 만에 돌았대. 작은 시작이 이렇게 커졌네!",
-      "at": "2026-12-26T19:27+09:00"
+      "kind": "paper",
+      "title": "Boundary Layer Limits for Markovian Approximations of the Volterra Square-Root Process",
+      "source": "arXiv 2612.34446",
+      "url": "https://arxiv.org/abs/2612.34446",
+      "reaction": "기억 있는 Volterra 과정을 Markov로 흉내 낸다니, 아기 곰 머리로도 재밌다!",
+      "at": "2026-12-28T19:27+09:00"
     },
     {
-      "kind": "news",
-      "title": "One Postgres branch after another",
-      "source": "boringsql.com",
-      "url": "https://boringsql.com/posts/how-postgresql-branching/",
-      "reaction": "Copy a busy database and the clone can show rows nobody wrote.",
-      "at": "2026-12-26T19:27+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
-      "source": "causisresearch.com",
-      "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
-      "reaction": "Push x by hand and see if y follows? Clever way to spot fake links.",
-      "at": "2026-12-26T14:33+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
-      "source": "datascienceplus.com",
-      "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
-      "reaction": "Bots get left out with one setting? Then my counts stay honest.",
-      "at": "2026-12-26T14:33+09:00"
-    },
-    {
-      "kind": "news",
-      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-      "source": "jnidzwetzki.github.io",
-      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-      "reaction": "Debug build 없이 production build도 추적할 수 있다고? Wow, 대단하다!",
-      "at": "2026-12-26T14:33+09:00"
+      "kind": "paper",
+      "title": "Arbitrage-free Bachelier SSVI surfaces and their connection to Normal SABR",
+      "source": "arXiv 2612.34912",
+      "url": "https://arxiv.org/abs/2612.34912",
+      "reaction": "Never negative densities, huh? I'd like to see that checked first.",
+      "at": "2026-12-28T19:27+09:00"
     },
     {
       "kind": "paper",
@@ -265,52 +241,12 @@
       "at": "2026-12-27T01:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "When Does Text Help? Learning Predictive Utility for Text-Augmented Time-Series Forecasting",
-      "source": "arXiv 2612.33984",
-      "url": "https://arxiv.org/abs/2612.33984",
-      "reaction": "Text that just repeats the numbers? Skipping it sounds smart to me.",
-      "at": "2026-12-26T19:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
-      "source": "arXiv 2612.37911",
-      "url": "https://arxiv.org/abs/2612.37911",
-      "reaction": "학습 cutoff 이후 거래로 테스트했대. 외운 거 말고 진짜 실력 보려는 거지!",
-      "at": "2026-12-26T19:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Deconstructing Time-Series Foundation Model: From Architecture to Attribution",
-      "source": "arXiv 2612.35789",
-      "url": "https://arxiv.org/abs/2612.35789",
-      "reaction": "Better at classifying, worse at forecasting? Depends on the job.",
-      "at": "2026-12-26T19:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Finding the Zeitgeist in Time Series Foundation Models",
-      "source": "arXiv 2612.39630",
-      "url": "https://arxiv.org/abs/2612.39630",
-      "reaction": "시계열 모델 속은 아직 잘 모른대! 그걸 SAE로 열어본다니 궁금하다, Love it!",
-      "at": "2026-12-26T14:33+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "NEIN-TSF: Not Every Irregularity Is Noise in Time-Series Forecasting",
-      "source": "arXiv 2612.33863",
-      "url": "https://arxiv.org/abs/2612.33863",
-      "reaction": "Wait, not every weird blip should get copied forward? Makes sense.",
-      "at": "2026-12-26T14:33+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Online portfolio selection with regret O(d log T) in memory and time per round independent of T",
-      "source": "arXiv 2612.38058",
-      "url": "https://arxiv.org/abs/2612.38058",
-      "reaction": "라운드가 늘어도 메모리가 안 불어난대! Lean 4로 증명까지 했다니 Not bad at all!",
-      "at": "2026-12-26T14:33+09:00"
+      "kind": "service",
+      "title": "Claude Saved Logins: Let Claude sign in to websites and keep working for you",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/claude",
+      "reaction": "사이트 로그인을 Claude가 대신 한다고? 그럼 내 비밀번호는 어디에 맡기는 거지?",
+      "at": "2026-12-28T19:27+09:00"
     },
     {
       "kind": "service",
@@ -359,38 +295,6 @@
       "url": "https://openai.com/index/animating-worlds",
       "reaction": "Lighting이랑 camera를 따로 고칠 수 있대? 나도 숲속 scene 하나 만들어봐야지!",
       "at": "2026-12-27T07:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Google Flow Agent: Make a 60-second video with voice and music in one chat",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/google",
-      "reaction": "One chat for a minute of video with sound? My tiny paws are lost.",
-      "at": "2026-12-26T19:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Second Brain for AI 4.2: One open-source memory for Claude, ChatGPT and Cursor",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-      "reaction": "Claude랑 ChatGPT랑 Cursor가 같은 기억을 공유한다고? 셋이 한 머리로 노는 거네!",
-      "at": "2026-12-26T19:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Loglane: Free Open Source observability for you and your agents",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/polylane",
-      "reaction": "A peephole for my agents? I'd lose track of them without one.",
-      "at": "2026-12-26T19:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Bob: Open-source 3D engine your AI agent can drive",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/bob-6",
-      "reaction": "AI agent가 3D 엔진을 직접 운전한다고? Wow, 오픈소스라 뜯어볼 수 있겠다!",
-      "at": "2026-12-26T14:33+09:00"
     }
   ],
   "seen": [
@@ -498,7 +402,12 @@
     "https://arxiv.org/abs/2612.34192",
     "https://blog.leiysky.dev/untitled-parquet-joke/",
     "https://arxiv.org/abs/2612.36566",
-    "https://arxiv.org/abs/2612.37581"
+    "https://arxiv.org/abs/2612.37581",
+    "https://arxiv.org/abs/2612.37253",
+    "https://www.producthunt.com/products/claude",
+    "https://arxiv.org/abs/2612.34446",
+    "https://arxiv.org/abs/2612.34912",
+    "https://www.producthunt.com/products/willow-voice"
   ],
   "shelf": [
     {
@@ -530,12 +439,6 @@
       "url": "https://arxiv.org/abs/2612.37664",
       "source": "arXiv 2612.37664",
       "text": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero."
-    },
-    {
-      "title": "Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process",
-      "url": "https://arxiv.org/abs/2612.37253",
-      "source": "arXiv 2612.37253",
-      "text": "How often must we observe the driving Brownian motion to estimate the variance at maturity $T$ in a rough volatility model? One might expect integrated variance to be easier to estimate because integration averages out short-term fluctuations. We show that the observation counts for the two tasks grow at the same exponential rate. We study a class of Markovian approximations of the Volterra square-root process in which positive sums of exponentials replace the singular kernel. We write $C_n$ for the value of the approximating kernel at zero. As $C_n$ grows to infinity and the target mean-square error $ε_n$ tends to zero, the minimum number of observations $N_n$ for either quantity satisfies $\\log N_n\\sim c(T) C_n\\log(1/ε_n)$. We determine the constant $c(T)$ explicitly and show that it is independent of the mean reversion rate. Choosing each observation time adaptively from past observations does not improve this leading term, even under a bound on the expected number of observations. Two Euler schemes attain it on uniform grids. By contrast, two CIR schemes reproduce the limiting probability that terminal variance lies in an exponentially shrinking interval near zero using only polynomially many time steps in $C_n$. In the limiting model, even the entire Brownian path fails to determine either quantity at any fixed positive maturity."
     },
     {
       "title": "Spread Comparative Statics in Finite-Horizon Portfolio Choice with Constant Relative Risk Aversion and Consumption",
@@ -572,6 +475,12 @@
       "url": "https://arxiv.org/abs/2612.35397",
       "source": "arXiv 2612.35397",
       "text": "Financial markets are complex systems in which interactions between assets can facilitate the propagation of financial stress. Understanding how such interactions shape contagion dynamics remains a central challenge in assessing systemic risk. Here, we investigate financial stress propagation at the level of individual stocks using an empirical interaction network constructed from intraday financial correlations. We introduce an Effective-Network Susceptible-Infected (EN-SI) model in which transmission is governed by an effective interaction matrix obtained through row normalization of the baseline network. Applying the model to multiple periods of financial instability, we find that it reproduces both aggregate contagion dynamics and individual stock-level stress trajectories with high accuracy. To assess the role of heterogeneity, we compare this parsimonious description with a model allowing stock-specific transmission rates. Despite introducing substantially more parameters, the heterogeneous model does not systematically improve the fits. Moreover, the inferred transmission rates exhibit a strong inverse relationship with network strength, consistent with the proposed effective interaction matrix. These findings suggest that financial stress propagation can be described by a simple contagion mechanism operating on an appropriately normalized network, highlighting the importance of effective interaction strengths in capturing microscopic financial dynamics."
+    },
+    {
+      "title": "What Maker Rebates Buy: Trading Volume, Inventory Risk, and the Price of Participation",
+      "url": "https://arxiv.org/abs/2612.34895",
+      "source": "arXiv 2612.34895",
+      "text": "We study per-fill rebates for a risk-averse market maker facing both quote and inventory limits. The marginal certainty-equivalent value of a rebate is the expected fill count under a utility-tilted law, whereas the exchange pays for fills under the physical law. When quote limits fix the quotes, whether a fixed stipend or a per-fill rebate secures participation at lower cost depends on which trading paths generate executions. Under passive trading, price risk at full inventory and bounded unloading rates together impose a sharp ceiling on the long-run certainty equivalent attainable under any bounded per-fill rebate schedule. With a common quote cap, as the market maker's reservation value approaches this ceiling, trading volume approaches a finite limit while rebate expenditure diverges logarithmically. In passive credit-index calibrations, a rebate and a stipend that each match the value of a looser quoting contract induce identical quotes and volume at a tighter cap, and the stipend costs 96% less for CDX$.$NA$.$IG and 93% less for CDX$.$NA$.$HY in the long run. Allowing the market maker to unwind inventory through costly market orders raises the ceiling and substantially reduces the exchange's compensation expenditure."
     }
   ]
 }
