@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.38200">
+<a href="https://arxiv.org/abs/2612.37399">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html">Making Healthcare Pricing Data Accessible in the Browser</a> · <a href="https://arxiv.org/abs/2612.38200">Causal Zero-Shot State Estimation for Irregular Multivariat…</a></sub>
+<sub><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Dedicated cryptanalysis safeguards for Gemini</a> · <a href="https://arxiv.org/abs/2612.37399">PINT-JEPA&#58; Spatiotemporal Physics-Informed Joint-Embedding…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
