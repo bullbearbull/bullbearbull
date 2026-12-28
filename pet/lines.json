@@ -25,28 +25,28 @@
       "at": "2026-12-27T07:27+09:00"
     },
     {
-      "kind": "news",
-      "title": "From Spreadsheets to Decision Intelligence: Building Ziran ADI with DuckDB",
-      "source": "duckdb.org",
-      "url": "https://duckdb.org/2026/12/22/ziran-adi-duckdb.html",
-      "reaction": "Python으로 몇 분 걸리던 게 몇 초로 줄었대? 이 정도면 나도 겨울잠 빨리 깨겠다!",
-      "at": "2026-12-27T01:28+09:00"
+      "kind": "paper",
+      "title": "Distance to Drift for Financial Boundary Monitoring",
+      "source": "arXiv 2612.39067",
+      "url": "https://arxiv.org/abs/2612.39067",
+      "reaction": "Distance to Drift가 가까운지만 보는 게 아니라 넘을 확률까지 본대!",
+      "at": "2026-12-29T01:28+09:00"
     },
     {
-      "kind": "news",
-      "title": "Building Dynamic Analytical Queries in Java with jOOQ and DuckDB",
-      "source": "duckdb.org",
-      "url": "https://duckdb.org/2026/12/09/jooq-duckdb-dynamic-analytical-queries.html",
-      "reaction": "Column typos fail at build time? Fewer 3am crying sessions for me.",
-      "at": "2026-12-27T01:28+09:00"
+      "kind": "paper",
+      "title": "Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model",
+      "source": "arXiv 2612.35397",
+      "url": "https://arxiv.org/abs/2612.35397",
+      "reaction": "주식도 감염병처럼 옮는대? 파라미터 늘려도 안 나아지면 simple이 답이지.",
+      "at": "2026-12-29T01:28+09:00"
     },
     {
-      "kind": "news",
-      "title": "Show HN: LionSQL, SQL Server and PostgreSQL compatible single binary server",
-      "source": "lionsql.com",
-      "url": "https://lionsql.com/",
-      "reaction": "DB 서버가 Single Static Binary 하나로 끝이라니, 설치가 확 줄겠다.",
-      "at": "2026-12-27T01:28+09:00"
+      "kind": "paper",
+      "title": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency",
+      "source": "arXiv 2612.40434",
+      "url": "https://arxiv.org/abs/2612.40434",
+      "reaction": "Even free info leaves some error behind? Being right has a floor.",
+      "at": "2026-12-29T01:28+09:00"
     },
     {
       "kind": "paper",
@@ -217,30 +217,6 @@
       "at": "2026-12-27T07:27+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Unlocking Prefix Sharing in Time Series Foundation Models",
-      "source": "arXiv 2612.34053",
-      "url": "https://arxiv.org/abs/2612.34053",
-      "reaction": "같은 history를 forecast마다 계산한다고? 한 번만 하고 나눠 쓰면 되잖아!",
-      "at": "2026-12-27T01:28+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Neural De-Americanisation for Implied Volatility",
-      "source": "arXiv 2612.37692",
-      "url": "https://arxiv.org/abs/2612.37692",
-      "reaction": "Skip the slow pricing at runtime? Do it offline and the chain flies.",
-      "at": "2026-12-27T01:28+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Controlled Rate Editing in Time-Series Foundation Model Representations",
-      "source": "arXiv 2612.38801",
-      "url": "https://arxiv.org/abs/2612.38801",
-      "reaction": "Rate 임베딩만 바꿔도 출력 BPM이 움직인대! 나도 꿀단지만 바꾸면 기분이 바뀌려나?",
-      "at": "2026-12-27T01:28+09:00"
-    },
-    {
       "kind": "service",
       "title": "Claude Saved Logins: Let Claude sign in to websites and keep working for you",
       "source": "producthunt.com",
@@ -407,26 +383,19 @@
     "https://www.producthunt.com/products/claude",
     "https://arxiv.org/abs/2612.34446",
     "https://arxiv.org/abs/2612.34912",
-    "https://www.producthunt.com/products/willow-voice"
+    "https://www.producthunt.com/products/willow-voice",
+    "https://arxiv.org/abs/2612.35397",
+    "https://arxiv.org/abs/2612.36993",
+    "https://arxiv.org/abs/2612.34317",
+    "https://arxiv.org/abs/2612.40434",
+    "https://arxiv.org/abs/2612.39067"
   ],
   "shelf": [
-    {
-      "title": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency",
-      "url": "https://arxiv.org/abs/2612.40434",
-      "source": "arXiv 2612.40434",
-      "text": "If prices cannot be fully informative when information is costly, how inefficient must they be? This monograph establishes conditional equilibrium lower bounds across stated classes of economies, casting remaining inefficiency as a budget paid to information, trading capacity, and verification. Four laws quantify this budget. (I) In price-taking economies under the instrumental-value hypothesis (IV), aggregate risk tolerance times the squared Sharpe ratio of the price error is at least twice information expenditure; IV is derived from preferences where possible, its failures are documented, the sharp finite-state log-utility constant is proved under public-covariance normalization, and optimality holds by a verification theorem. (II) Free information still leaves a positive error floor when a moving fundamental is observed through finite-capacity channels. (III) With Gaussian values, observable entry in the monopoly window, and affine Markov continuation play, every pure-strategy Nash and sequential SPE has one strategic insider, leaving 1/3 of prior variance unresolved at an exponential announcement date in the continuous-trading limit; outside Gaussianity this ratio is at least 1/3 with equality only for the normal law. (IV) With stationary Gaussian trading and fixed charges, price discovery ends discontinuously at a maximal sustainable charge. Committed capacity gives a 2k floor; on-demand capacity alters this floor, breaks linear-in-charge bounds via randomized decoy profiles, and leaves the uniform equilibrium floor open. Extensions cover a joint budget theorem (proving no round trips for N >= 2 on a moving fundamental), nonlinear and non-Gaussian strategic laws, dynamic capacity, jumps, identification, and an empirical protocol. Algebraic and finite-state cores are checked in Lean 4; selected bounds use outward-rounded interval arithmetic."
-    },
     {
       "title": "Optimal contract design without martingale representation",
       "url": "https://arxiv.org/abs/2612.40115",
       "source": "arXiv 2612.40115",
       "text": "This paper describes a new methodology for reducing the dynamic optimal contracting problems of the second-best type to the associated single-entity control problems. Such a reduction allows one to study the resulting problems via the dynamic programming principle (DPP). The proposed approach is based on the general idea of extending the state and control spaces of the principal by including the continuation value of the agent. One of the advantages of the proposed method, as compared to other methodologies in the existing mathematical literature, is that it does not require analysis of any globally defined forward and/or backward stochastic differential equations. In particular, it does not rely on the martingale representation property of the state process, which makes it applicable in discrete-time models. We implement this approach in a general (finite-horizon) discrete-time dynamic contracting problem of the second-best type, thus, making the aforementioned idea mathematically precise and highlighting the mechanism that leads to the desired reduction. Then, we use the resulting DPP representation of the solutions to investigate their behavior in the families of discrete-time models that approximate a limiting diffusion model."
-    },
-    {
-      "title": "Distance to Drift for Financial Boundary Monitoring",
-      "url": "https://arxiv.org/abs/2612.39067",
-      "source": "arXiv 2612.39067",
-      "text": "Effective financial monitoring should not only identify when a boundary is crossed, but also assess how close a series is to that boundary and how likely it is to reach it. To address this problem, we introduce the Distance to Drift, which connects the volatility-scaled distance of a series from its review boundary with crossing probabilities, the time to crossing and monitoring priorities. The approach combines a Brownian benchmark that provides analytical first-passage approximations with an adaptive boundary calibration procedure that uses rolling quantiles of past largest departures to control crossing frequencies. Using 150 financial series, including stock prices, exchange rates, cryptocurrencies and market indicators, we show that the adaptively calibrated boundaries are crossed between 0.85 and 1.19 times as often as targeted, whereas boundaries based on the normal distribution are crossed up to three times as often. Further, we investigate whether the analytical crossing probabilities carry information beyond the observed crossing rate. In all sixteen sample-horizon combinations, they outperform a constant forecast equal to that rate. In several samples, a monotone recalibration based on past crossings further improves the level of the probabilities. The Distance to Drift also ranks series by crossing risk better than their relative proximity to the boundary in all sixteen comparisons. Overall, the study provides a single framework to calibrate review boundaries, forecast crossing probabilities and times, and prioritise series for review before a boundary is reached."
     },
     {
       "title": "Will the Ships Come Back? Hedging the Recovery Assumption at Contested Maritime Chokepoints",
@@ -447,12 +416,6 @@
       "text": "We study how proportional transaction costs shape dynamic portfolio choice, intermediate consumption, and investor welfare over a finite horizon under constant relative risk aversion (CRRA). Marking stock at the bid price for sales and at the ask price for purchases reduces all trading frictions to the round-trip spread ratio (ask price divided by bid price), while intermediate consumption ties rebalancing incentives to continuation welfare. Unit relative risk aversion (unit elasticity of intertemporal substitution) splits the global comparative statics. As the spread ratio widens, investors with risk aversion above one tolerate a higher bid-valued risky share before selling, and their proportional welfare losses in bid units peak at an all-cash portfolio. Investors with risk aversion below one instead wait for a lower ask-valued risky share before buying, and their proportional losses in ask units fall most heavily on equity-heavy portfolios. Near logarithmic utility, where both orderings hold, any integrated departure from marginal-value monotonicity on the complementary side vanishes linearly in the distance to unit risk aversion, uniformly across spread ratios. Over a finite horizon, all-cash welfare falls strictly up to the last-buy cutoff, at and above which every portfolio attains its no-purchase value in bid units. Under leverage, however, the bid-adjusted sell trigger freezes strictly earlier while the ask-adjusted buy trigger remains finite and diverges in proportion to the reciprocal of the gap to the cutoff."
     },
     {
-      "title": "Taming SANOS: Calibration by Discrete Local Volatility",
-      "url": "https://arxiv.org/abs/2612.36993",
-      "source": "arXiv 2612.36993",
-      "text": "SANOS represents the risk-neutral distribution at each expiry as a mixture of lognormal kernels centred at fixed nodes. Calibrating its weights by a linear program under convex-order constraints produces sparse solutions whose density develops holes wherever active nodes are further apart than the kernel width, causing Dupire local volatility to explode beyond the quotes while remaining slow to solve. Generating the discrete weights instead via one implicit Fokker-Planck step per expiry with the lognormal kernel inside the calibration loop guarantees absence of static arbitrage by construction and reduces calibration to a small unconstrained least-squares problem. Making DLV reliable in practice requires a narrow kernel ($η=0.05$), a single fixed graded grid common to all expiries, cancellation-free out-of-the-money wing evaluation, and Andreasen-Huge time interpolation with a delayed start on the first interval to avoid both the wing blowup of SANOS linear price blending and the near-zero Dirac comb. Across 151 SPX surfaces of 2025, DLV achieves 0.72 bp median RMSE in 0.06 second per surface, matching a repaired linear program at 64 times the speed, with smooth Dupire local volatilities and well-behaved PDE spot gammas."
-    },
-    {
       "title": "What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method",
       "url": "https://arxiv.org/abs/2612.36323",
       "source": "arXiv 2612.36323",
@@ -471,16 +434,22 @@
       "text": "We work with the outer expectation of processes and the class $\\cal C$ of nonnegative supermartingales for continuous model-free martingales under instant enforcement. Our main tool is the construction of explicit, regularized martingale gains, which lets probabilistic domination arguments be carried out as genuine superhedges. We obtain: (a) a Lenglart inequality under the pathwise domination $0\\le U\\le A+N$, where $A$ is continuous and increasing,$N$ is a model-free martingale and $xF'(x)\\le bF(x)$ with $b<1$; (b) under the identity $U=A+N$, a matching reverse comparison; (c) BDG inequalities for strongly continuous separable Hilbert-valued martingales;(d) for the truncated variation, a decomposition $c \\cdot TV^c(X)=[X]+ M^c - R^c$, where $M^c$ is a model-free martingale with $[M^c]\\le c^2[X]$ and $0\\le R^c\\le 3c^2/4$."
     },
     {
-      "title": "Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model",
-      "url": "https://arxiv.org/abs/2612.35397",
-      "source": "arXiv 2612.35397",
-      "text": "Financial markets are complex systems in which interactions between assets can facilitate the propagation of financial stress. Understanding how such interactions shape contagion dynamics remains a central challenge in assessing systemic risk. Here, we investigate financial stress propagation at the level of individual stocks using an empirical interaction network constructed from intraday financial correlations. We introduce an Effective-Network Susceptible-Infected (EN-SI) model in which transmission is governed by an effective interaction matrix obtained through row normalization of the baseline network. Applying the model to multiple periods of financial instability, we find that it reproduces both aggregate contagion dynamics and individual stock-level stress trajectories with high accuracy. To assess the role of heterogeneity, we compare this parsimonious description with a model allowing stock-specific transmission rates. Despite introducing substantially more parameters, the heterogeneous model does not systematically improve the fits. Moreover, the inferred transmission rates exhibit a strong inverse relationship with network strength, consistent with the proposed effective interaction matrix. These findings suggest that financial stress propagation can be described by a simple contagion mechanism operating on an appropriately normalized network, highlighting the importance of effective interaction strengths in capturing microscopic financial dynamics."
-    },
-    {
       "title": "What Maker Rebates Buy: Trading Volume, Inventory Risk, and the Price of Participation",
       "url": "https://arxiv.org/abs/2612.34895",
       "source": "arXiv 2612.34895",
       "text": "We study per-fill rebates for a risk-averse market maker facing both quote and inventory limits. The marginal certainty-equivalent value of a rebate is the expected fill count under a utility-tilted law, whereas the exchange pays for fills under the physical law. When quote limits fix the quotes, whether a fixed stipend or a per-fill rebate secures participation at lower cost depends on which trading paths generate executions. Under passive trading, price risk at full inventory and bounded unloading rates together impose a sharp ceiling on the long-run certainty equivalent attainable under any bounded per-fill rebate schedule. With a common quote cap, as the market maker's reservation value approaches this ceiling, trading volume approaches a finite limit while rebate expenditure diverges logarithmically. In passive credit-index calibrations, a rebate and a stipend that each match the value of a looser quoting contract induce identical quotes and volume at a tighter cap, and the stipend costs 96% less for CDX$.$NA$.$IG and 93% less for CDX$.$NA$.$HY in the long run. Allowing the market maker to unwind inventory through costly market orders raises the ceiling and substantially reduces the exchange's compensation expenditure."
+    },
+    {
+      "title": "Choquet quantiles: minimal axioms, worst-case representations and risk sharing",
+      "url": "https://arxiv.org/abs/2612.33680",
+      "source": "arXiv 2612.33680",
+      "text": "A Choquet quantile is a Choquet integral with respect to a binary capacity. Liu, Mao and Wang characterised them by ordinality, showed that every worst-case Value-at-Risk (VaR) is one, and that an inf-convolution of Choquet quantiles is one or $-\\infty$. We study three questions raised by their results. First, a functional on the bounded measurable functions over any algebra is a Choquet quantile if and only if it commutes with translations and with the clamps $X\\mapsto X\\vee c$ and $X\\mapsto X\\wedge c$; no monotonicity or continuity is assumed. Second, with $α$ the tail probability of the VaR, on a finite space the levels at which a Choquet quantile is a worst-case VaR form an interval $(α^*,1)$ or $[α^*,1)$, with $α^*$ and the endpoint given by linear programmes; the least number of priors need not be monotone in $α$. On general spaces, closedness from below is necessary but not sufficient, and we give a per-set criterion for finitely additive priors. Third, the inf-convolution of worst-case VaRs at levels $α_i$ need not be one at level $\\sum_i α_i$, even with one prior per agent; on finite spaces we give the exact level set, and on infinite spaces it can be a worst-case VaR at no level."
+    },
+    {
+      "title": "Shapley Residual Sharing and Conditional Mean Risk Sharing in Peer-to-Peer Insurance",
+      "url": "https://arxiv.org/abs/2612.33632",
+      "source": "arXiv 2612.33632",
+      "text": "We study the relationship between a covariance-Shapley residual-sharing mechanism for Peer-to-Peer (P2P) insurance and the Conditional Mean Risk Sharing Rule (CMRS). The comparison requires distinguishing the ex-post residual transfer from the terminal cost borne by each participant. In the P2P mechanism considered here, participants pay ex-ante contributions equal to their expected losses, while the aggregate residual surplus or deficit is redistributed ex-post according to fixed covariance-Shapley weights. We show that the resulting terminal cost coincides with CMRS whenever individual conditional means are affine functions of the aggregate loss. This condition holds, in particular, for jointly elliptical loss models with finite second moments. More generally, CMRS has an unrestricted quadratic projection interpretation, whereas the covariance-Shapley mechanism is the corresponding projection when terminal allocations are restricted to the affine class generated by proportional residual sharing. The resulting coefficient is the normalised Shapley value of the variance game and, equivalently, the regression beta of the individual loss on the aggregate loss. Outside the affine framework, the covariance-Shapley terminal cost is therefore the best affine approximation to CMRS within the admissible P2P class. We also introduce a state-dependent cashback representation that implements CMRS exactly and contains the covariance-Shapley rule as its constant-coefficient special case."
     }
   ]
 }
