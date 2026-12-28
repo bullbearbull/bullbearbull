@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.38801">
+<a href="https://arxiv.org/abs/2612.33984">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://duckdb.org/2026/12/08/create-extension-repository.html">Third-Party Extension Repositories for DuckDB</a> · <a href="https://arxiv.org/abs/2612.38801">Controlled Rate Editing in Time-Series Foundation Model Rep…</a></sub>
+<sub><a href="https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20">&#34;LLM-unassisted development for PostgreSQL is no longer via…</a> · <a href="https://arxiv.org/abs/2612.33984">When Does Text Help? Learning Predictive Utility for Text-A…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
