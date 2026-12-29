@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.39817">
+<a href="https://arxiv.org/abs/2612.34192">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/hunyuan-a13b">Hy4.1-flash&#58; Tencent&#39;s cost-efficient 220B model, 1M contex…</a> · <a href="https://arxiv.org/abs/2612.39817">Kernel conditional factor models</a></sub>
+<sub><a href="https://www.producthunt.com/products/elevenlabs-academy">ElevenLabs Voice Design v4&#58; Create realistic AI voices from…</a> · <a href="https://arxiv.org/abs/2612.34192">When Context Matters&#58; Addressing Contextual Heterogeneity i…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
