@@ -10,6 +10,30 @@
     },
     {
       "kind": "paper",
+      "title": "VarLagNet: Variable-Specific Lag Routing for Multivariate Time Series Forecasting",
+      "source": "arXiv 2612.43224",
+      "url": "https://arxiv.org/abs/2612.43224",
+      "reaction": "변수마다 필터 mix를 따로 준다니, 고정 필터 하나보다 훨씬 똑똑하겠다!",
+      "at": "2026-12-30T01:29+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "When Does Conformal Recalibration Improve Proper Scores? Exact MCB-DSC Decomposition, Break-Even Thresholds, Score-Guided Conformalization, and Cross-Modality Regimes",
+      "source": "arXiv 2612.43267",
+      "url": "https://arxiv.org/abs/2612.43267",
+      "reaction": "Log score는 좋아져도 CRPS는 나빠질 수 있대? 점수 하나만 보면 안 되는 거네.",
+      "at": "2026-12-30T01:29+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation",
+      "source": "arXiv 2612.42477",
+      "url": "https://arxiv.org/abs/2612.42477",
+      "reaction": "Too few extreme losses to learn from, so they extrapolate instead.",
+      "at": "2026-12-30T01:29+09:00"
+    },
+    {
+      "kind": "paper",
       "title": "Hüsler--Reiss meet Black--Scholes",
       "source": "arXiv 2612.44673",
       "url": "https://arxiv.org/abs/2612.44673",
@@ -177,28 +201,28 @@
       "at": "2026-12-28T07:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Adaptive Correction Learning for Time Series Forecasting with Future Exogenous Variables",
-      "source": "arXiv 2612.34208",
-      "url": "https://arxiv.org/abs/2612.34208",
-      "reaction": "예측값에 보정값만 얹는 방식이래. 기존 모델에 plug-and-play로 붙인다니 신기하다!",
-      "at": "2026-12-28T01:27+09:00"
+      "kind": "service",
+      "title": "Step Code: StepFun’s coding agent for long-running tasks",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/step-3-5-flash",
+      "reaction": "긴 작업용 coding agent래. 실제로 얼마나 오래 버티는지는 궁금하다!",
+      "at": "2026-12-30T01:29+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Tracked Site Adaptation of a Time-Series Foundation Model for Short-Term Forecasting of AI Data Center Training Loads",
-      "source": "arXiv 2612.34027",
-      "url": "https://arxiv.org/abs/2612.34027",
-      "reaction": "Starts working on day 1 and keeps improving as runs get logged.",
-      "at": "2026-12-28T01:27+09:00"
+      "kind": "service",
+      "title": "Nuko: AI-friendly browser-based motion design tool",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/nuko",
+      "reaction": "Motion design in a browser tab, AI-friendly? No install, nice.",
+      "at": "2026-12-30T01:29+09:00"
     },
     {
-      "kind": "paper",
-      "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
-      "source": "arXiv 2612.39317",
-      "url": "https://arxiv.org/abs/2612.39317",
-      "reaction": "LLM 10개 중 7개가 부도의 4분의 1도 못 잡았대? Default 놓치면 큰일이잖아!",
-      "at": "2026-12-28T01:27+09:00"
+      "kind": "service",
+      "title": "Trinkets: Tiny animated SVG illustrations",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/trinkets",
+      "reaction": "SVG로 만든 작은 그림이 움직인다고? 나도 방에 하나 걸어두고 싶다!",
+      "at": "2026-12-30T01:29+09:00"
     },
     {
       "kind": "service",
@@ -231,22 +255,6 @@
       "url": "https://www.producthunt.com/products/claude",
       "reaction": "사이트 로그인을 Claude가 대신 한다고? 그럼 내 비밀번호는 어디에 맡기는 거지?",
       "at": "2026-12-28T19:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "source": "deepmind.google",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "reaction": "Gemini로 암호 깨는 건 이제 막는대. 내 비밀번호도 좀 안전해지겠지?",
-      "at": "2026-12-28T01:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Hy4.1-flash: Tencent's cost-efficient 220B model, 1M context, with vision",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/hunyuan-a13b",
-      "reaction": "Cheap with 1M context and vision? My little bear brain is overheating.",
-      "at": "2026-12-28T01:27+09:00"
     }
   ],
   "seen": [
@@ -380,7 +388,15 @@
     "https://arxiv.org/abs/2612.44525",
     "https://www.producthunt.com/products/nvidia",
     "https://www.producthunt.com/products/telegram-messenger",
-    "https://www.producthunt.com/products/latte"
+    "https://www.producthunt.com/products/latte",
+    "https://arxiv.org/abs/2612.43224",
+    "https://www.producthunt.com/products/trinkets",
+    "https://arxiv.org/abs/2612.43267",
+    "https://arxiv.org/abs/2612.42477",
+    "https://www.producthunt.com/products/nuko",
+    "https://www.producthunt.com/products/step-3-5-flash",
+    "https://www.producthunt.com/products/clipstyles",
+    "https://arxiv.org/abs/2612.43535"
   ],
   "shelf": [
     {
@@ -420,28 +436,10 @@
       "text": "We establish a model-free fundamental theorem of asset pricing in finite discrete time for arbitrary families of European and American options with bounded continuous payoffs. Absence of weak arbitrage is equivalent to the existence of a nonnegative martingale $S$ on a probability space $(Ω,\\mathcal{F},(\\mathcal{F}_t),\\mathbb{P})$ satisfying $p^e=\\mathbb{E}_{\\mathbb{P}}[f^e(S)]$, $p^a=\\sup_τ\\mathbb{E}_{\\mathbb{P}}[g^a_τ(S)]$ simultaneously for all contracts. Here $f^e$ and $g^a$ denote discounted payoffs of European and American options, $p^e$ and $p^a$ the respective market prices, and the supremum runs over admissible stopping times. We also characterize which stock-price laws admit an information structure consistent with all quoted European and American prices. American option prices depend on both the stock-price law and the information available for exercise. We therefore work in the space of filtered processes, which allows both the probability space and the filtration to vary and makes optimal-stopping values continuous in the adapted topology. We first treat the case of finitely many options by a separation argument and then pass to arbitrary families by compactness in the adapted weak topology."
     },
     {
-      "title": "What Backtests Cannot See",
-      "url": "https://arxiv.org/abs/2612.43535",
-      "source": "arXiv 2612.43535",
-      "text": "Can a backtest show whether indirect links in a financial network are worth trading? We prove a limit for comparisons of risk- and cost-adjusted performance. In a network model with quadratic trading costs, the signal-to-noise ratio of the comparison between a truncated signal and the full one is at most proportional to the square root of the utility lost by truncation. A sharp version covers every trading strategy and identifies the best experiment, a small position in the average state at the end of walks one edge longer than the truncation. The required sample grows geometrically with depth in either case. Coefficient tests of propagation and pricing do not have this problem. In a simulated weak network they detect the second edge in 98 percent of samples after five years. A backtest with known parameters detects it in 7 percent after fifty years. We study stocks, industries, crypto perpetuals, hourly data and stock volatility. Propagation is significant in seven of eight settings. In the seven return settings even the best experiment would need at least ten times the available data. Only in volatility is the second edge clearly priced. There the network improves one-day forecasts beyond a standard benchmark. A test fixed in advance confirms this in pooled data from six other markets, also beyond sector effects, although gains are small and not significant in every market. Return strategies built on the signals show no reliable profit after costs."
-    },
-    {
       "title": "Curves, Not Points: Compact Structured Curve Approximation for Engagement Dynamics",
       "url": "https://arxiv.org/abs/2612.43323",
       "source": "arXiv 2612.43323",
       "text": "Predicting complete video-engagement trajectories requires choosing an appropriate representation, ranging from independent pointwise neural networks to time-series models. We show that structured curves whose coordinates are learned from evolving video representations outperform these alternatives by combining the geometric structure of engagement trajectories with the predictive power of neural networks. Our framework selects parameterized curve families and jointly optimizes their composition. We model audience occupancy of videos by combining cumulative joining and exiting curves, with a causal GRU predicting exit-curve coordinates from evolving video representations. Our structured representation outperforms pointwise neural networks, shared along-curve predictors, and established time-series and event-time methods. We further demonstrate its effectiveness in online prediction and session-union occupancy settings, and its robustness to cross-audience transfer through watch-style conditioning. Together, these results establish structured curves as an accurate, flexible, and transferable representation of video engagement."
-    },
-    {
-      "title": "When Does Conformal Recalibration Improve Proper Scores? Exact MCB-DSC Decomposition, Break-Even Thresholds, Score-Guided Conformalization, and Cross-Modality Regimes",
-      "url": "https://arxiv.org/abs/2612.43267",
-      "source": "arXiv 2612.43267",
-      "text": "When does post-hoc conformal recalibration improve proper scoring rules, and when does finite-sample estimation error or discrimination loss degrade them? We establish a unified theory bridging conformal prediction and proper scoring rules across densities, intervals, distributions, and class probabilities. First, we formalize the exact miscalibration-discrimination (MCB-DSC) criterion: conformal recalibration strictly improves expected proper score $S$ if and only if $Δ\\mathrm{MCB} > Δ\\mathrm{DSC}$. For fixed location-scale predictors $(\\hatμ, \\hatσ)$, locally normalized scores replace the homoscedastic single-shape floor $I(R; X)$ by $I(Z; X)$ and remove parametric misspecification $\\mathrm{KL}(\\bar p_Z \\,\\|\\, h_{\\mathrm{param}})$. Second, global PIT recalibration yields nonnegative log-score gain $\\mathrm{KL}(P_U \\,\\|\\, \\mathrm{Unif}[0,1])$ yet can strictly worsen raw-scale CRPS and every non-median quantile loss ($+1/945$ smooth; $+30.5\\%$ two-regime). Third, for split CQR, we derive the exact break-even law $\\mathcal{G}_{\\mathrm{IS}} = ((b - τ)^2 - D_n) / α$: expected Interval Score improves precisely when initial coverage error exceeds $\\sqrt{D_n}$ (e.g., $n = 9$ CQR yields $\\mathbb{E}[\\mathrm{IS}_{0.2}] = 103/110 < 1$ from $[0,1]$ but worsens $[0.09, 0.91]$), and $n \\ge 33, 222, 899$ ($39, 229, 899$ for integer ranks) for $5, 2, 1$ pp errors at $τ= 0.90$. Fourth, we prove a finite-sample Venn-Abers oracle inequality ($\\le 2\\sqrt{2/N}$ log loss, $\\le \\sqrt{2/N}$ Brier) and $O(n^{-2})$ ROC AUC bounds, and introduce ScoreGuidedConformal, preserving exact split validity while preventing $Δ\\mathrm{DSC}$ collapse on bimodal laws. Controlled ablations, bimodal CORP audits, 240 tabular cells, TabArena-v0.1, 407 time-series datasets evaluated with multi-level fold AMCE, and 53 Lean 4.35 arithmetic identities accompany the theory."
-    },
-    {
-      "title": "VarLagNet: Variable-Specific Lag Routing for Multivariate Time Series Forecasting",
-      "url": "https://arxiv.org/abs/2612.43224",
-      "source": "arXiv 2612.43224",
-      "text": "Multivariate time series contain variables with different temporal response scales. A fixed temporal filter can underrepresent this variation. A large cross-variable model can also add cost without improving every channel. This paper proposes VarLagNet, a compact forecasting architecture that adapts temporal filtering at the variable level. A bank of depthwise filters samples several fixed dilation scales. A small gate uses the observed input window to assign a separate mixture to each variable. A static low-rank map then shares information across variables. A shared linear head predicts the full future horizon in one pass. Experiments on seven real-world benchmarks show that VarLagNet achieves competitive forecasting accuracy with low computational overhead."
     },
     {
       "title": "A Sign-Guided Lasso for Multi-Response Regression with Correlated Predictors",
@@ -454,6 +452,24 @@
       "url": "https://arxiv.org/abs/2612.42938",
       "source": "arXiv 2612.42938",
       "text": "An insurer that receives more capital may go from paying every promised claim to defaulting as often as regulation allows. When can we rule out an intermediate choice without knowing buyers' preferences? Buyers choose coverage and pay a fixed multiple of what they expect to collect. As default becomes more likely, they may buy larger promises, but premium revenue always falls. We use this distinction to characterize when the switch is direct for all risk-averse populations with a tie at positive capital before the budget binds. In particular, if premiums at the limit exceed promises, some buyers can make an intermediate portfolio more profitable. Near the switch, tightening the limit can restore certain payment at arbitrarily small cost to shareholders. A small common loss can bring the switch forward even when each buyer's loss distribution stays the same."
+    },
+    {
+      "title": "Temporal Encoder Selection for Attention-Based Multivariate Sensor Data Imputation: Accuracy, Robustness, and Computational Complexity",
+      "url": "https://arxiv.org/abs/2612.42862",
+      "source": "arXiv 2612.42862",
+      "text": "Missing data remains a significant challenge in Internet of Things (IoT)-based environmental monitoring systems, where sensor failures, communication interruptions, and maintenance constraints frequently result in incomplete time-series observations. Although attention-based hybrid deep learning architectures have demonstrated strong performance for time-series imputation, the relative contributions of temporal encoders and attention mechanisms remain insufficiently understood. This study presents a controlled comparative evaluation of LSTM-, GRU-, and CNN-based temporal encoders integrated within a unified multi-head attention framework. Eleven architectural configurations were evaluated on four real-world environmental IoT datasets under missingness levels ranging from 10% to 90%. Performance was assessed using Root Mean Square Error (RMSE), Mean Absolute Error (MAE), and coefficient of determination, parameter count, and FLOPs. Results show that shallow CNN encoders with kernel sizes of 5 or 7 can match or surpass recurrent architectures on selected datasets while reducing model complexity. In contrast, deeper CNN variants consistently degrade predictive performance and fail to provide computational advantages. GRU architectures offer modest parameter reductions but generally exhibit lower imputation accuracy than LSTM. Overall, the findings demonstrate that the effectiveness of attention-based imputation models depends strongly on the interaction between temporal feature extraction and attention mechanisms, providing practical guidance for selecting efficient architectures in resource-constrained environmental IoT deployments."
+    },
+    {
+      "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
+      "url": "https://arxiv.org/abs/2612.42836",
+      "source": "arXiv 2612.42836",
+      "text": "Attention weights in graph neural networks are increasingly read as monitoring signals, yet the events a monitor exists to catch, such as a market-wide fall, often reach every node at once. This paper characterises how additive graph attention responds to such common shocks. We show that the response is governed by a single scalar determined by the trained attention weights and the direction of the shock. Under an exact common shift, its sign fixes whether attention concentrates or flattens, for a shift of any size and for every Schur-concave measure of concentration, while the magnitude of the response depends in addition on how attention mass is distributed across the regimes of the activation. Because training can reach either sign at comparable loss, independently trained models with similar forecasting error can read the same shock in opposite directions. We further show that divergence-based readouts depend on their reference distribution and need not follow concentration, derive a bound under which the results survive shocks that are only approximately common, and establish a contraction result for layer normalisation that offers an explanation for the weakening of the mechanism in the later blocks of deep networks. Preregistered tests on server metrics and bank-stock panels support the sign rule in shallow models and locate its limits in deep ones. The analysis yields a diagnostic that is computed from the weights before deployment, and it motivates validating attention-based monitors across shock directions, training seeds and network blocks rather than by average accuracy alone."
+    },
+    {
+      "title": "Finite-time ruin asymptotics in mixed-Poisson risk models with Bayesian premium adjustment",
+      "url": "https://arxiv.org/abs/2612.42129",
+      "source": "arXiv 2612.42129",
+      "text": "We study finite-time ruin in a mixed Poisson model in which the premium rate is updated using the posterior mean of the claim intensity. We derive large-reserve asymptotic estimates for both heavy-tailed and light-tailed claims. For consistently varying claim size tails and a positive mixing intensity with finite mean, the asymptotic formula holds uniformly over horizons bounded away from zero. For light-tailed claims with a Gamma prior, we use an exponential martingale to change to a measure under which ruin occurs almost surely. We analyze the ruin time under this measure and then return to the original measure to obtain finite-time ruin asymptotics for horizons growing with the initial reserve. We also discuss a Gaussian mixture approximation. A deterministic time change also extends these results to models with intensities with a known time-dependent factor."
     }
   ]
 }
