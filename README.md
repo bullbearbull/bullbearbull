@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.34192">
+<a href="https://arxiv.org/abs/2612.36065">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/elevenlabs-academy">ElevenLabs Voice Design v4&#58; Create realistic AI voices from…</a> · <a href="https://arxiv.org/abs/2612.34192">When Context Matters&#58; Addressing Contextual Heterogeneity i…</a></sub>
+<sub><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Dedicated cryptanalysis safeguards for Gemini</a> · <a href="https://arxiv.org/abs/2612.36065">Online Queue-Position Estimation from Level-2 Order Books U…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
