@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.36065">
+<a href="https://arxiv.org/abs/2612.40115">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Dedicated cryptanalysis safeguards for Gemini</a> · <a href="https://arxiv.org/abs/2612.36065">Online Queue-Position Estimation from Level-2 Order Books U…</a></sub>
+<sub><a href="https://www.producthunt.com/products/t3-code">T3 Code v0.1.18&#58; Run all your coding agents from one open s…</a> · <a href="https://arxiv.org/abs/2612.40115">Optimal contract design without martingale representation</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
