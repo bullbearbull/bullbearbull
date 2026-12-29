@@ -10,6 +10,30 @@
     },
     {
       "kind": "paper",
+      "title": "Hüsler--Reiss meet Black--Scholes",
+      "source": "arXiv 2612.44673",
+      "url": "https://arxiv.org/abs/2612.44673",
+      "reaction": "Depends on geometry, huh? Shape matters more than raw numbers.",
+      "at": "2026-12-29T19:28+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Iterative feedback-based time-series anomaly detection with adaptive diffusion models",
+      "source": "arXiv 2612.43676",
+      "url": "https://arxiv.org/abs/2612.43676",
+      "reaction": "사람 경험 없이 정상 점을 골라낸다고? Anomaly 찾는 솜씨가 점점 늘겠네!",
+      "at": "2026-12-29T19:28+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "FAME: Factorized Astronomical Multimodal Embeddings",
+      "source": "arXiv 2612.44525",
+      "url": "https://arxiv.org/abs/2612.44525",
+      "reaction": "Seven kinds of star data at once? My tiny brain is still on one.",
+      "at": "2026-12-29T19:28+09:00"
+    },
+    {
+      "kind": "paper",
       "title": "From 1D to 4D: A Unified Sequence Prediction Framework with the KUN-v2 Architecture",
       "source": "arXiv 2612.42063",
       "url": "https://arxiv.org/abs/2612.42063",
@@ -177,28 +201,28 @@
       "at": "2026-12-28T01:27+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Conformal Prediction for Multivariate Time Series over Graphs",
-      "source": "arXiv 2612.36762",
-      "url": "https://arxiv.org/abs/2612.36762",
-      "reaction": "Nearby nodes lending info when data's short? Sneaky good trick.",
-      "at": "2026-12-27T19:27+09:00"
+      "kind": "service",
+      "title": "NVIDIA Open Computer Agent (NOCA): Open-source AI agent for secure computer automation",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "reaction": "Automating a computer and keeping it secure? Curious how that works.",
+      "at": "2026-12-29T19:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Learning Self-Supervised Multimodal Health Time Series Representations by Selecting from a Library of Shared Dynamical Systems",
-      "source": "arXiv 2612.35302",
-      "url": "https://arxiv.org/abs/2612.35302",
-      "reaction": "여러 사람한테 반복되는 패턴을 배운다니, 그게 바로 shared dynamics구나!",
-      "at": "2026-12-27T19:27+09:00"
+      "kind": "service",
+      "title": "TinyASR by Telegram: Offline speech to text in 75 languages, about 35 MB a model",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/telegram-messenger",
+      "reaction": "Offline으로 75개 언어 음성 인식? 모델이 35MB면 나도 주머니에 들고 다니겠다!",
+      "at": "2026-12-29T19:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Robust Operator Learning under Realistic Noise",
-      "source": "arXiv 2612.38722",
-      "url": "https://arxiv.org/abs/2612.38722",
-      "reaction": "Match the batch, not each noisy label? A bad reading counts for less.",
-      "at": "2026-12-27T19:27+09:00"
+      "kind": "service",
+      "title": "Latte: Queue up Claude Code, close your laptop, go to bed",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/latte",
+      "reaction": "Queue it, close the lid, sleep? Claude works the night shift now.",
+      "at": "2026-12-29T19:28+09:00"
     },
     {
       "kind": "service",
@@ -223,30 +247,6 @@
       "url": "https://www.producthunt.com/products/hunyuan-a13b",
       "reaction": "Cheap with 1M context and vision? My little bear brain is overheating.",
       "at": "2026-12-28T01:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "ElevenLabs Voice Design v4: Create realistic AI voices from a simple text description",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/elevenlabs-academy",
-      "reaction": "Describe a voice in plain text and it just makes one? Wait, really?",
-      "at": "2026-12-27T19:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Reverse API Engineer: Turn websites into typed API clients",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/reverse-api-engineer",
-      "reaction": "웹사이트를 typed API client로? 숨은 API를 거꾸로 파는 거네!",
-      "at": "2026-12-27T19:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "T3 Code v0.1.18: Run all your coding agents from one open source app",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/t3-code",
-      "reaction": "One app for every coding agent? My terminal tabs would finally rest.",
-      "at": "2026-12-27T19:27+09:00"
     }
   ],
   "seen": [
@@ -373,9 +373,76 @@
     "https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html",
     "https://arxiv.org/abs/2612.42444",
     "https://arxiv.org/abs/2612.42063",
-    "https://arxiv.org/abs/2612.42882"
+    "https://arxiv.org/abs/2612.42882",
+    "https://arxiv.org/abs/2612.44881",
+    "https://arxiv.org/abs/2612.44673",
+    "https://arxiv.org/abs/2612.43676",
+    "https://arxiv.org/abs/2612.44525",
+    "https://www.producthunt.com/products/nvidia",
+    "https://www.producthunt.com/products/telegram-messenger",
+    "https://www.producthunt.com/products/latte"
   ],
   "shelf": [
+    {
+      "title": "Echo State Networks for Time Series Forecasting: Literature Review and Bibliometric Analysis",
+      "url": "https://arxiv.org/abs/2612.44799",
+      "source": "arXiv 2612.44799",
+      "text": "Echo State Networks (ESNs) offer a way to model time series data using a recurrent reservoir and a trainable readout. This review examines how ESNs and related reservoir computing methods are represented in time series forecasting research. It combines a taxonomy of model design choices with a literature search on OpenAlex, title and abstract screening, bibliometric analysis, and classification of primary forecasting domains. The search covers publication dates from January 2001 through September 2026. Of 7,616 English-language records with abstracts, 726 meet the screening criteria. Publication activity has expanded substantially: 81.1% of the included records were published from 2020 onward. Synthetic and benchmark data form the largest primary domain, accounting for 35.5% of the corpus, while environmental applications and energy and natural resources account for 12.7% and 9.1%, respectively. Keyword and citation patterns likewise show a strong connection to chaotic prediction and nonlinear dynamics. The literature appears across physics, engineering, and neural-network outlets, with arXiv the most frequent indexed source. Domain information remains insufficient for 13.8% of included records. The review describes how the field has developed and provides a framework for subsequent full-text analysis of reservoir design, training, and forecast evaluation."
+    },
+    {
+      "title": "Moment Characterizations and Nonparametric Testing for Stochastic Orders",
+      "url": "https://arxiv.org/abs/2612.44373",
+      "source": "arXiv 2612.44373",
+      "text": "We use classical moment problems to obtain a unified characterization of stochastic orders. Under mild determinacy conditions, each order we study holds if and only if every matrix in an associated sequence of Hankel or Toeplitz matrices constructed from generalized moments is positive semidefinite. Our results cover the usual stochastic order, $s$-increasing convex orders, infinite-order stochastic dominance, uniform stochastic ordering, and Lorenz dominance, among other stochastic orders. We use these characterizations to develop two nonparametric tests, a pooled permutation procedure (PPP) and a novel cross-fitted eigen-projection (CFEP) test. CFEP offers a new testing method that does not rely on the least favorable case (LFC). Both tests accommodate discrete distributions, unequal sample sizes, and, under mild tail conditions, unbounded support. Their reliance on sample moments permits privacy-preserving, decentralized implementation via secure multi-party computation. In Monte Carlo experiments, the tests have power comparable to or greater than that of standard tests based on empirical distribution functions."
+    },
+    {
+      "title": "Effects of Positional Descriptors on Data-Driven Time-Series Prediction of Strut Axial Force during Staged Excavation",
+      "url": "https://arxiv.org/abs/2612.44358",
+      "source": "arXiv 2612.44358",
+      "text": "This study investigates the role of strut positional information in data-driven time-series prediction of axial forces during staged excavation. An encoder-only Transformer was trained on simulated axial-force responses, either alone or supplemented with different positional descriptors: installation depth, relative installation depth, and installation order. A numerical database comprising 6,300 finite element analyses covering diverse excavation and support conditions was used for model training and evaluation. Compared with a baseline model trained on the axial-force response alone (R2 = 0.797), the models incorporating installation depth and relative installation depth yielded the largest improvements in predictive accuracy, with R2 increasing to 0.839 and 0.836, respectively, while installation order yielded a smaller improvement (R2 = 0.813). Permutation feature importance analysis confirmed that the models actually relied on these descriptors, rather than simply benefiting form having an extra input. A pairwise similarity analysis further showed that struts at similar positions tend to show similar axial-force response patterns, offering a plausible explanation for these improvements. The improvement became more pronounced at longer prediction horizons and was consistently observed across different time-series prediction architectures. When the numerically trained models were applied to field measurements without additional training or fine-tuning, incorporating installation depth likewise improved R2 from 0.822 to 0.888. These results demonstrate that positional information provides complementary predictive value for improving strut axial-force prediction."
+    },
+    {
+      "title": "Conditional mean risk sharing for independent risks with infinite mean",
+      "url": "https://arxiv.org/abs/2612.44187",
+      "source": "arXiv 2612.44187",
+      "text": "Conditional mean risk sharing assigns each participant the conditional expectation of their loss given the aggregate loss. In a pool of independent and infinite-mean losses that are not necessarily identically distributed, we show that conditional mean risk sharing can increase each participant's risk in usual stochastic order. This relation holds for two inverted concave losses but may fail for three or more such losses. With additional log-concavity and unimodality conditions on the loss distribution, we establish the relation for inverted concave losses in an arbitrarily large pool. Moreover, for a pool of iid inverted concave losses with unequal exposures, a participant with a larger exposure is allocated less per unit of exposure via conditional mean risk sharing almost surely."
+    },
+    {
+      "title": "Multiplicity and Uniqueness of Nash Equilibria in Strategic Risk Sharing",
+      "url": "https://arxiv.org/abs/2612.43874",
+      "source": "arXiv 2612.43874",
+      "text": "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) left open whether Nash equilibria in CARA risk-sharing games are unique with three or more agents. On finite state spaces we classify: with at most three agents or at most two states the equilibrium is unique for all risk tolerances and beliefs, while with at least four agents and three states there are risk tolerances for which a nonempty open set of beliefs gives at least three equilibria. With three agents uniqueness holds on any probability space. With equal risk tolerances the equilibrium is unique for four agents; for five or more, uniqueness fails on finite state spaces with enough states. Uniqueness rests on positivity of the Jacobian determinant and a degree argument, for three agents with computer-assisted polynomial certificates; non-uniqueness rests on exact rational witnesses. Almost every belief with an equilibrium of negative index has an odd number, at least three, of equilibria. As belief disagreement is scaled up from zero, uniqueness cannot be lost before an equilibrium becomes degenerate."
+    },
+    {
+      "title": "Model-free fundamental theorems with European and American options",
+      "url": "https://arxiv.org/abs/2612.43699",
+      "source": "arXiv 2612.43699",
+      "text": "We establish a model-free fundamental theorem of asset pricing in finite discrete time for arbitrary families of European and American options with bounded continuous payoffs. Absence of weak arbitrage is equivalent to the existence of a nonnegative martingale $S$ on a probability space $(Ω,\\mathcal{F},(\\mathcal{F}_t),\\mathbb{P})$ satisfying $p^e=\\mathbb{E}_{\\mathbb{P}}[f^e(S)]$, $p^a=\\sup_τ\\mathbb{E}_{\\mathbb{P}}[g^a_τ(S)]$ simultaneously for all contracts. Here $f^e$ and $g^a$ denote discounted payoffs of European and American options, $p^e$ and $p^a$ the respective market prices, and the supremum runs over admissible stopping times. We also characterize which stock-price laws admit an information structure consistent with all quoted European and American prices. American option prices depend on both the stock-price law and the information available for exercise. We therefore work in the space of filtered processes, which allows both the probability space and the filtration to vary and makes optimal-stopping values continuous in the adapted topology. We first treat the case of finitely many options by a separation argument and then pass to arbitrary families by compactness in the adapted weak topology."
+    },
+    {
+      "title": "What Backtests Cannot See",
+      "url": "https://arxiv.org/abs/2612.43535",
+      "source": "arXiv 2612.43535",
+      "text": "Can a backtest show whether indirect links in a financial network are worth trading? We prove a limit for comparisons of risk- and cost-adjusted performance. In a network model with quadratic trading costs, the signal-to-noise ratio of the comparison between a truncated signal and the full one is at most proportional to the square root of the utility lost by truncation. A sharp version covers every trading strategy and identifies the best experiment, a small position in the average state at the end of walks one edge longer than the truncation. The required sample grows geometrically with depth in either case. Coefficient tests of propagation and pricing do not have this problem. In a simulated weak network they detect the second edge in 98 percent of samples after five years. A backtest with known parameters detects it in 7 percent after fifty years. We study stocks, industries, crypto perpetuals, hourly data and stock volatility. Propagation is significant in seven of eight settings. In the seven return settings even the best experiment would need at least ten times the available data. Only in volatility is the second edge clearly priced. There the network improves one-day forecasts beyond a standard benchmark. A test fixed in advance confirms this in pooled data from six other markets, also beyond sector effects, although gains are small and not significant in every market. Return strategies built on the signals show no reliable profit after costs."
+    },
+    {
+      "title": "Curves, Not Points: Compact Structured Curve Approximation for Engagement Dynamics",
+      "url": "https://arxiv.org/abs/2612.43323",
+      "source": "arXiv 2612.43323",
+      "text": "Predicting complete video-engagement trajectories requires choosing an appropriate representation, ranging from independent pointwise neural networks to time-series models. We show that structured curves whose coordinates are learned from evolving video representations outperform these alternatives by combining the geometric structure of engagement trajectories with the predictive power of neural networks. Our framework selects parameterized curve families and jointly optimizes their composition. We model audience occupancy of videos by combining cumulative joining and exiting curves, with a causal GRU predicting exit-curve coordinates from evolving video representations. Our structured representation outperforms pointwise neural networks, shared along-curve predictors, and established time-series and event-time methods. We further demonstrate its effectiveness in online prediction and session-union occupancy settings, and its robustness to cross-audience transfer through watch-style conditioning. Together, these results establish structured curves as an accurate, flexible, and transferable representation of video engagement."
+    },
+    {
+      "title": "When Does Conformal Recalibration Improve Proper Scores? Exact MCB-DSC Decomposition, Break-Even Thresholds, Score-Guided Conformalization, and Cross-Modality Regimes",
+      "url": "https://arxiv.org/abs/2612.43267",
+      "source": "arXiv 2612.43267",
+      "text": "When does post-hoc conformal recalibration improve proper scoring rules, and when does finite-sample estimation error or discrimination loss degrade them? We establish a unified theory bridging conformal prediction and proper scoring rules across densities, intervals, distributions, and class probabilities. First, we formalize the exact miscalibration-discrimination (MCB-DSC) criterion: conformal recalibration strictly improves expected proper score $S$ if and only if $Δ\\mathrm{MCB} > Δ\\mathrm{DSC}$. For fixed location-scale predictors $(\\hatμ, \\hatσ)$, locally normalized scores replace the homoscedastic single-shape floor $I(R; X)$ by $I(Z; X)$ and remove parametric misspecification $\\mathrm{KL}(\\bar p_Z \\,\\|\\, h_{\\mathrm{param}})$. Second, global PIT recalibration yields nonnegative log-score gain $\\mathrm{KL}(P_U \\,\\|\\, \\mathrm{Unif}[0,1])$ yet can strictly worsen raw-scale CRPS and every non-median quantile loss ($+1/945$ smooth; $+30.5\\%$ two-regime). Third, for split CQR, we derive the exact break-even law $\\mathcal{G}_{\\mathrm{IS}} = ((b - τ)^2 - D_n) / α$: expected Interval Score improves precisely when initial coverage error exceeds $\\sqrt{D_n}$ (e.g., $n = 9$ CQR yields $\\mathbb{E}[\\mathrm{IS}_{0.2}] = 103/110 < 1$ from $[0,1]$ but worsens $[0.09, 0.91]$), and $n \\ge 33, 222, 899$ ($39, 229, 899$ for integer ranks) for $5, 2, 1$ pp errors at $τ= 0.90$. Fourth, we prove a finite-sample Venn-Abers oracle inequality ($\\le 2\\sqrt{2/N}$ log loss, $\\le \\sqrt{2/N}$ Brier) and $O(n^{-2})$ ROC AUC bounds, and introduce ScoreGuidedConformal, preserving exact split validity while preventing $Δ\\mathrm{DSC}$ collapse on bimodal laws. Controlled ablations, bimodal CORP audits, 240 tabular cells, TabArena-v0.1, 407 time-series datasets evaluated with multi-level fold AMCE, and 53 Lean 4.35 arithmetic identities accompany the theory."
+    },
+    {
+      "title": "VarLagNet: Variable-Specific Lag Routing for Multivariate Time Series Forecasting",
+      "url": "https://arxiv.org/abs/2612.43224",
+      "source": "arXiv 2612.43224",
+      "text": "Multivariate time series contain variables with different temporal response scales. A fixed temporal filter can underrepresent this variation. A large cross-variable model can also add cost without improving every channel. This paper proposes VarLagNet, a compact forecasting architecture that adapts temporal filtering at the variable level. A bank of depthwise filters samples several fixed dilation scales. A small gate uses the observed input window to assign a separate mixture to each variable. A static low-rank map then shares information across variables. A shared linear head predicts the full future horizon in one pass. Experiments on seven real-world benchmarks show that VarLagNet achieves competitive forecasting accuracy with low computational overhead."
+    },
     {
       "title": "A Sign-Guided Lasso for Multi-Response Regression with Correlated Predictors",
       "url": "https://arxiv.org/abs/2612.42943",
@@ -387,60 +454,6 @@
       "url": "https://arxiv.org/abs/2612.42938",
       "source": "arXiv 2612.42938",
       "text": "An insurer that receives more capital may go from paying every promised claim to defaulting as often as regulation allows. When can we rule out an intermediate choice without knowing buyers' preferences? Buyers choose coverage and pay a fixed multiple of what they expect to collect. As default becomes more likely, they may buy larger promises, but premium revenue always falls. We use this distinction to characterize when the switch is direct for all risk-averse populations with a tie at positive capital before the budget binds. In particular, if premiums at the limit exceed promises, some buyers can make an intermediate portfolio more profitable. Near the switch, tightening the limit can restore certain payment at arbitrarily small cost to shareholders. A small common loss can bring the switch forward even when each buyer's loss distribution stays the same."
-    },
-    {
-      "title": "Temporal Encoder Selection for Attention-Based Multivariate Sensor Data Imputation: Accuracy, Robustness, and Computational Complexity",
-      "url": "https://arxiv.org/abs/2612.42862",
-      "source": "arXiv 2612.42862",
-      "text": "Missing data remains a significant challenge in Internet of Things (IoT)-based environmental monitoring systems, where sensor failures, communication interruptions, and maintenance constraints frequently result in incomplete time-series observations. Although attention-based hybrid deep learning architectures have demonstrated strong performance for time-series imputation, the relative contributions of temporal encoders and attention mechanisms remain insufficiently understood. This study presents a controlled comparative evaluation of LSTM-, GRU-, and CNN-based temporal encoders integrated within a unified multi-head attention framework. Eleven architectural configurations were evaluated on four real-world environmental IoT datasets under missingness levels ranging from 10% to 90%. Performance was assessed using Root Mean Square Error (RMSE), Mean Absolute Error (MAE), and coefficient of determination, parameter count, and FLOPs. Results show that shallow CNN encoders with kernel sizes of 5 or 7 can match or surpass recurrent architectures on selected datasets while reducing model complexity. In contrast, deeper CNN variants consistently degrade predictive performance and fail to provide computational advantages. GRU architectures offer modest parameter reductions but generally exhibit lower imputation accuracy than LSTM. Overall, the findings demonstrate that the effectiveness of attention-based imputation models depends strongly on the interaction between temporal feature extraction and attention mechanisms, providing practical guidance for selecting efficient architectures in resource-constrained environmental IoT deployments."
-    },
-    {
-      "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
-      "url": "https://arxiv.org/abs/2612.42836",
-      "source": "arXiv 2612.42836",
-      "text": "Attention weights in graph neural networks are increasingly read as monitoring signals, yet the events a monitor exists to catch, such as a market-wide fall, often reach every node at once. This paper characterises how additive graph attention responds to such common shocks. We show that the response is governed by a single scalar determined by the trained attention weights and the direction of the shock. Under an exact common shift, its sign fixes whether attention concentrates or flattens, for a shift of any size and for every Schur-concave measure of concentration, while the magnitude of the response depends in addition on how attention mass is distributed across the regimes of the activation. Because training can reach either sign at comparable loss, independently trained models with similar forecasting error can read the same shock in opposite directions. We further show that divergence-based readouts depend on their reference distribution and need not follow concentration, derive a bound under which the results survive shocks that are only approximately common, and establish a contraction result for layer normalisation that offers an explanation for the weakening of the mechanism in the later blocks of deep networks. Preregistered tests on server metrics and bank-stock panels support the sign rule in shallow models and locate its limits in deep ones. The analysis yields a diagnostic that is computed from the weights before deployment, and it motivates validating attention-based monitors across shock directions, training seeds and network blocks rather than by average accuracy alone."
-    },
-    {
-      "title": "Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation",
-      "url": "https://arxiv.org/abs/2612.42477",
-      "source": "arXiv 2612.42477",
-      "text": "We study the interplay between the nominal distribution and the Wasserstein radius in distributionally robust portfolio optimisation at extreme risk levels. Assuming that asset losses have heavy tails, we characterise how optimal portfolio allocations depend on the relative rates at which the tail probability and Wasserstein radius vanish. In particular, we identify a regime in which portfolio choice becomes asymptotically independent of the nominal distribution. We further show that misspecification of extremal dependence can lead to persistently suboptimal allocations even under oracle calibration of the radius. Motivated by these findings, we use extreme value theory to extrapolate the joint tail of asset losses and construct a nominal distribution tailored to the target risk level. The resulting portfolios are asymptotically optimal in relative terms, even when the expected number of observations in the target tail tends to zero. Under a second-order tail condition, we quantify the effects of extrapolation and robustification on portfolio choice and derive a central limit theorem that provides a statistical basis for data-driven calibration of the Wasserstein radius."
-    },
-    {
-      "title": "Finite-time ruin asymptotics in mixed-Poisson risk models with Bayesian premium adjustment",
-      "url": "https://arxiv.org/abs/2612.42129",
-      "source": "arXiv 2612.42129",
-      "text": "We study finite-time ruin in a mixed Poisson model in which the premium rate is updated using the posterior mean of the claim intensity. We derive large-reserve asymptotic estimates for both heavy-tailed and light-tailed claims. For consistently varying claim size tails and a positive mixing intensity with finite mean, the asymptotic formula holds uniformly over horizons bounded away from zero. For light-tailed claims with a Gamma prior, we use an exponential martingale to change to a measure under which ruin occurs almost surely. We analyze the ruin time under this measure and then return to the original measure to obtain finite-time ruin asymptotics for horizons growing with the initial reserve. We also discuss a Gaussian mixture approximation. A deterministic time change also extends these results to models with intensities with a known time-dependent factor."
-    },
-    {
-      "title": "From Metals to Chips to Compute: Preregistered Tail Forecasts and Shock Cascades with a Topology-Conditioned Generative Model",
-      "url": "https://arxiv.org/abs/2612.41993",
-      "source": "arXiv 2612.41993",
-      "text": "Price shocks in critical minerals, semiconductors and computing power are rare, heavy-tailed and possibly linked. We ask whether PHINN-2, a generative model that separates the size of a shock from its topological shape, forecasts them better than time-series foundation models and classical volatility models, and whether shocks in one asset class are followed by shocks in another. The hypotheses, data splits, scores and decision rules were registered before any model was fitted. We forecast 41 stocks, 10 commodities and 11 GPU spot-price indices 1, 5 and 20 trading days ahead and score 65,648 test forecasts with the threshold-weighted continuous ranked probability score. PHINN-2 scores lower (better) than TimesFM 3.0 in stocks (-1.84%, 95% interval -2.56 to -1.16) and commodities (-1.71%, -3.10 to -0.61). The GPU result is inconclusive (Holm-adjusted p = 0.061). The advantage is not specific to PHINN-2: GARCH, a heterogeneous autoregressive (HAR) model and an exponentially weighted volatility model also score better than TimesFM 3.0 in stocks and commodities, and PHINN-2 does not significantly beat the best validation benchmark in any class. None of twelve ablation tests supports a contribution from an individual component, topology included. In 2012-2026 data, stock shocks are 29% more frequent than under independence in the five days after commodity shocks, against 5% under a null without cross-class lags. The reverse effect is weaker and is not significant once February-June 2020 is left out. We detect no cascade to or from GPU prices. For tail risk at these horizons, current zero-shot foundation models do not replace simple volatility models, and structured generative models have yet to show that their structure is what helps."
-    },
-    {
-      "title": "Will the Ships Come Back? Hedging the Recovery Assumption at Contested Maritime Chokepoints",
-      "url": "https://arxiv.org/abs/2612.38648",
-      "source": "arXiv 2612.38648",
-      "text": "When traffic through a maritime chokepoint falls sharply, planners who depend on the passage must decide within days whether to plan for a return to normal. We ask how often that assumption is right and what it costs when it is wrong. Using daily satellite-derived transit counts for 28 chokepoints from January 2019 to September 2026, we identify 334 sharp first-week falls at 26 passages and follow each for a further 60 days. The median fall keeps 24% of its first-week depth, but 28% of falls keep at least half (95% interval 21-36%), against 6% in a noise-only placebo. We then compare day-seven scenario forecasts. Assuming recovery is accurate for most falls and very wrong for a few. An equal-weight pool of a recovery scenario and a hold scenario has no significantly different average score from recovery, but large errors fall from 5.4% to 0.6% of falls, and losses are significantly lower for planners who need dependable throughput. We prove that equal weights minimise a bound on worst-case regret between the two scenarios. A case study of the July 2026 Red Sea attacks shows a jump-diffusion and two versions of a time-series foundation model centred near pre-event traffic while observed traffic stayed 25% below it. There, a simple hold scenario and PHINN-2, a topology-conditioned generative forecasting model, both did better than the pool. The pool is therefore insurance and not a best forecast. For sustainment planning in contested waters, the recovery assumption should be stated, priced and hedged."
-    },
-    {
-      "title": "Automatic Continuity and Reference Measures for Law-Invariant Functionals on C_b",
-      "url": "https://arxiv.org/abs/2612.37664",
-      "source": "arXiv 2612.37664",
-      "text": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero."
-    },
-    {
-      "title": "Spread Comparative Statics in Finite-Horizon Portfolio Choice with Constant Relative Risk Aversion and Consumption",
-      "url": "https://arxiv.org/abs/2612.37101",
-      "source": "arXiv 2612.37101",
-      "text": "We study how proportional transaction costs shape dynamic portfolio choice, intermediate consumption, and investor welfare over a finite horizon under constant relative risk aversion (CRRA). Marking stock at the bid price for sales and at the ask price for purchases reduces all trading frictions to the round-trip spread ratio (ask price divided by bid price), while intermediate consumption ties rebalancing incentives to continuation welfare. Unit relative risk aversion (unit elasticity of intertemporal substitution) splits the global comparative statics. As the spread ratio widens, investors with risk aversion above one tolerate a higher bid-valued risky share before selling, and their proportional welfare losses in bid units peak at an all-cash portfolio. Investors with risk aversion below one instead wait for a lower ask-valued risky share before buying, and their proportional losses in ask units fall most heavily on equity-heavy portfolios. Near logarithmic utility, where both orderings hold, any integrated departure from marginal-value monotonicity on the complementary side vanishes linearly in the distance to unit risk aversion, uniformly across spread ratios. Over a finite horizon, all-cash welfare falls strictly up to the last-buy cutoff, at and above which every portfolio attains its no-purchase value in bid units. Under leverage, however, the bid-adjusted sell trigger freezes strictly earlier while the ask-adjusted buy trigger remains finite and diverges in proportion to the reciprocal of the gap to the cutoff."
-    },
-    {
-      "title": "Lenglart domination, Hilbert-valued BDG inequalities, and quantitative truncated variation under instant enforcement",
-      "url": "https://arxiv.org/abs/2612.35867",
-      "source": "arXiv 2612.35867",
-      "text": "We work with the outer expectation of processes and the class $\\cal C$ of nonnegative supermartingales for continuous model-free martingales under instant enforcement. Our main tool is the construction of explicit, regularized martingale gains, which lets probabilistic domination arguments be carried out as genuine superhedges. We obtain: (a) a Lenglart inequality under the pathwise domination $0\\le U\\le A+N$, where $A$ is continuous and increasing,$N$ is a model-free martingale and $xF'(x)\\le bF(x)$ with $b<1$; (b) under the identity $U=A+N$, a matching reverse comparison; (c) BDG inequalities for strongly continuous separable Hilbert-valued martingales;(d) for the truncated variation, a decomposition $c \\cdot TV^c(X)=[X]+ M^c - R^c$, where $M^c$ is a model-free martingale with $[M^c]\\le c^2[X]$ and $0\\le R^c\\le 3c^2/4$."
     }
   ]
 }
