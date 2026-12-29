@@ -2,11 +2,35 @@
   "lines": [
     {
       "kind": "news",
-      "title": "Third-Party Extension Repositories for DuckDB",
+      "title": "Scaling the DuckDB Korea Community in 2027: Weekly Meetups, Quarterly Workshops, and Semi-Annual Conferences",
       "source": "duckdb.org",
-      "url": "https://duckdb.org/2026/12/08/create-extension-repository.html",
-      "reaction": "Signatures get checked on every LOAD too? Extra paranoid, I like it.",
-      "at": "2026-12-27T07:27+09:00"
+      "url": "https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html",
+      "reaction": "1월 30일부터 매주 토요일마다 모임이 열린대! 나도 토요일엔 Zoom 켜놓고 있어야지.",
+      "at": "2026-12-29T13:39+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "From 1D to 4D: A Unified Sequence Prediction Framework with the KUN-v2 Architecture",
+      "source": "arXiv 2612.42063",
+      "url": "https://arxiv.org/abs/2612.42063",
+      "reaction": "1D부터 4D까지 한 방에? 시간도 선형이라니 Wow! 곰돌이도 따라갈래",
+      "at": "2026-12-29T13:39+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "When Backtests Lie: Execution Assumptions in Learned Market Making",
+      "source": "arXiv 2612.42444",
+      "url": "https://arxiv.org/abs/2612.42444",
+      "reaction": "Backtest가 거짓말할 수도 있구나, 데이터 기록 방식 하나로 결론이 뒤집힌대.",
+      "at": "2026-12-29T13:39+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Do News-Derived Sentiment Signals Improve Bitcoin Price Forecasting? Evidence from Large Language Models",
+      "source": "arXiv 2612.42882",
+      "url": "https://arxiv.org/abs/2612.42882",
+      "reaction": "News mood barely beat a coin flip? The source matters more, huh.",
+      "at": "2026-12-29T13:39+09:00"
     },
     {
       "kind": "paper",
@@ -177,30 +201,6 @@
       "at": "2026-12-27T19:27+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts",
-      "source": "arXiv 2612.38617",
-      "url": "https://arxiv.org/abs/2612.38617",
-      "reaction": "변수마다 shift가 다르니까 trackers를 따로 붙였대! 이거 꽤 똑똑한데?",
-      "at": "2026-12-27T13:29+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "SPS: Sufficient Patch Selection for Information-Preserving Time Series Forecasting",
-      "source": "arXiv 2612.39054",
-      "url": "https://arxiv.org/abs/2612.39054",
-      "reaction": "Fewer patches, same answer? Packing light is my kind of trick.",
-      "at": "2026-12-27T13:29+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
-      "source": "arXiv 2612.38200",
-      "url": "https://arxiv.org/abs/2612.38200",
-      "reaction": "미래 값 안 보고 그 시점까지 값만으로 맞힌다고? Online에서 바로 쓰기 딱이네!",
-      "at": "2026-12-27T13:29+09:00"
-    },
-    {
       "kind": "service",
       "title": "Claude Saved Logins: Let Claude sign in to websites and keep working for you",
       "source": "producthunt.com",
@@ -369,9 +369,55 @@
     "https://arxiv.org/abs/2612.33680",
     "https://arxiv.org/abs/2612.40115",
     "https://arxiv.org/abs/2612.36160",
-    "https://arxiv.org/abs/2612.34895"
+    "https://arxiv.org/abs/2612.34895",
+    "https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html",
+    "https://arxiv.org/abs/2612.42444",
+    "https://arxiv.org/abs/2612.42063",
+    "https://arxiv.org/abs/2612.42882"
   ],
   "shelf": [
+    {
+      "title": "A Sign-Guided Lasso for Multi-Response Regression with Correlated Predictors",
+      "url": "https://arxiv.org/abs/2612.42943",
+      "source": "arXiv 2612.42943",
+      "text": "We develop the sign-guided Lasso for multi-response regression of asset returns on correlated factors in short samples. A gate pools the multi-factor evidence on each loading across a learned asset cluster. It imposes the pooled sign where that evidence is strong and a zero where it is weak, and a sparse-group Lasso refits the loadings under these restrictions. We establish when each restriction helps. A single-factor sign has a different target and can oppose the loading under correlated factors. We derive the exact Gaussian risk of the gated estimate and prove it is the feasible gate's local asymptotic risk. For an independent gate, exclusion beats release exactly when the loading is below its standard error. In simulations the single-factor rule assigns the wrong sign to 58% of active loadings where targets conflict, against 0.06% for the gate. When loadings differ within groups, the gate raises the error in factor-premium contributions by 13% on average (-15% at 60 weak-signal months, +46% at 120 strong-signal months). Cooperative Lasso then has lower error. In a 247-ETF backtest, fixing private-equity loadings at zero leaves annual net gains of 0.28--0.59 percentage points with supplied premiums (all intervals span zero) and negative differences with trailing premiums."
+    },
+    {
+      "title": "When Does More Capital Make an Insurer Less Safe?",
+      "url": "https://arxiv.org/abs/2612.42938",
+      "source": "arXiv 2612.42938",
+      "text": "An insurer that receives more capital may go from paying every promised claim to defaulting as often as regulation allows. When can we rule out an intermediate choice without knowing buyers' preferences? Buyers choose coverage and pay a fixed multiple of what they expect to collect. As default becomes more likely, they may buy larger promises, but premium revenue always falls. We use this distinction to characterize when the switch is direct for all risk-averse populations with a tie at positive capital before the budget binds. In particular, if premiums at the limit exceed promises, some buyers can make an intermediate portfolio more profitable. Near the switch, tightening the limit can restore certain payment at arbitrarily small cost to shareholders. A small common loss can bring the switch forward even when each buyer's loss distribution stays the same."
+    },
+    {
+      "title": "Temporal Encoder Selection for Attention-Based Multivariate Sensor Data Imputation: Accuracy, Robustness, and Computational Complexity",
+      "url": "https://arxiv.org/abs/2612.42862",
+      "source": "arXiv 2612.42862",
+      "text": "Missing data remains a significant challenge in Internet of Things (IoT)-based environmental monitoring systems, where sensor failures, communication interruptions, and maintenance constraints frequently result in incomplete time-series observations. Although attention-based hybrid deep learning architectures have demonstrated strong performance for time-series imputation, the relative contributions of temporal encoders and attention mechanisms remain insufficiently understood. This study presents a controlled comparative evaluation of LSTM-, GRU-, and CNN-based temporal encoders integrated within a unified multi-head attention framework. Eleven architectural configurations were evaluated on four real-world environmental IoT datasets under missingness levels ranging from 10% to 90%. Performance was assessed using Root Mean Square Error (RMSE), Mean Absolute Error (MAE), and coefficient of determination, parameter count, and FLOPs. Results show that shallow CNN encoders with kernel sizes of 5 or 7 can match or surpass recurrent architectures on selected datasets while reducing model complexity. In contrast, deeper CNN variants consistently degrade predictive performance and fail to provide computational advantages. GRU architectures offer modest parameter reductions but generally exhibit lower imputation accuracy than LSTM. Overall, the findings demonstrate that the effectiveness of attention-based imputation models depends strongly on the interaction between temporal feature extraction and attention mechanisms, providing practical guidance for selecting efficient architectures in resource-constrained environmental IoT deployments."
+    },
+    {
+      "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
+      "url": "https://arxiv.org/abs/2612.42836",
+      "source": "arXiv 2612.42836",
+      "text": "Attention weights in graph neural networks are increasingly read as monitoring signals, yet the events a monitor exists to catch, such as a market-wide fall, often reach every node at once. This paper characterises how additive graph attention responds to such common shocks. We show that the response is governed by a single scalar determined by the trained attention weights and the direction of the shock. Under an exact common shift, its sign fixes whether attention concentrates or flattens, for a shift of any size and for every Schur-concave measure of concentration, while the magnitude of the response depends in addition on how attention mass is distributed across the regimes of the activation. Because training can reach either sign at comparable loss, independently trained models with similar forecasting error can read the same shock in opposite directions. We further show that divergence-based readouts depend on their reference distribution and need not follow concentration, derive a bound under which the results survive shocks that are only approximately common, and establish a contraction result for layer normalisation that offers an explanation for the weakening of the mechanism in the later blocks of deep networks. Preregistered tests on server metrics and bank-stock panels support the sign rule in shallow models and locate its limits in deep ones. The analysis yields a diagnostic that is computed from the weights before deployment, and it motivates validating attention-based monitors across shock directions, training seeds and network blocks rather than by average accuracy alone."
+    },
+    {
+      "title": "Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation",
+      "url": "https://arxiv.org/abs/2612.42477",
+      "source": "arXiv 2612.42477",
+      "text": "We study the interplay between the nominal distribution and the Wasserstein radius in distributionally robust portfolio optimisation at extreme risk levels. Assuming that asset losses have heavy tails, we characterise how optimal portfolio allocations depend on the relative rates at which the tail probability and Wasserstein radius vanish. In particular, we identify a regime in which portfolio choice becomes asymptotically independent of the nominal distribution. We further show that misspecification of extremal dependence can lead to persistently suboptimal allocations even under oracle calibration of the radius. Motivated by these findings, we use extreme value theory to extrapolate the joint tail of asset losses and construct a nominal distribution tailored to the target risk level. The resulting portfolios are asymptotically optimal in relative terms, even when the expected number of observations in the target tail tends to zero. Under a second-order tail condition, we quantify the effects of extrapolation and robustification on portfolio choice and derive a central limit theorem that provides a statistical basis for data-driven calibration of the Wasserstein radius."
+    },
+    {
+      "title": "Finite-time ruin asymptotics in mixed-Poisson risk models with Bayesian premium adjustment",
+      "url": "https://arxiv.org/abs/2612.42129",
+      "source": "arXiv 2612.42129",
+      "text": "We study finite-time ruin in a mixed Poisson model in which the premium rate is updated using the posterior mean of the claim intensity. We derive large-reserve asymptotic estimates for both heavy-tailed and light-tailed claims. For consistently varying claim size tails and a positive mixing intensity with finite mean, the asymptotic formula holds uniformly over horizons bounded away from zero. For light-tailed claims with a Gamma prior, we use an exponential martingale to change to a measure under which ruin occurs almost surely. We analyze the ruin time under this measure and then return to the original measure to obtain finite-time ruin asymptotics for horizons growing with the initial reserve. We also discuss a Gaussian mixture approximation. A deterministic time change also extends these results to models with intensities with a known time-dependent factor."
+    },
+    {
+      "title": "From Metals to Chips to Compute: Preregistered Tail Forecasts and Shock Cascades with a Topology-Conditioned Generative Model",
+      "url": "https://arxiv.org/abs/2612.41993",
+      "source": "arXiv 2612.41993",
+      "text": "Price shocks in critical minerals, semiconductors and computing power are rare, heavy-tailed and possibly linked. We ask whether PHINN-2, a generative model that separates the size of a shock from its topological shape, forecasts them better than time-series foundation models and classical volatility models, and whether shocks in one asset class are followed by shocks in another. The hypotheses, data splits, scores and decision rules were registered before any model was fitted. We forecast 41 stocks, 10 commodities and 11 GPU spot-price indices 1, 5 and 20 trading days ahead and score 65,648 test forecasts with the threshold-weighted continuous ranked probability score. PHINN-2 scores lower (better) than TimesFM 3.0 in stocks (-1.84%, 95% interval -2.56 to -1.16) and commodities (-1.71%, -3.10 to -0.61). The GPU result is inconclusive (Holm-adjusted p = 0.061). The advantage is not specific to PHINN-2: GARCH, a heterogeneous autoregressive (HAR) model and an exponentially weighted volatility model also score better than TimesFM 3.0 in stocks and commodities, and PHINN-2 does not significantly beat the best validation benchmark in any class. None of twelve ablation tests supports a contribution from an individual component, topology included. In 2012-2026 data, stock shocks are 29% more frequent than under independence in the five days after commodity shocks, against 5% under a null without cross-class lags. The reverse effect is weaker and is not significant once February-June 2020 is left out. We detect no cascade to or from GPU prices. For tail risk at these horizons, current zero-shot foundation models do not replace simple volatility models, and structured generative models have yet to show that their structure is what helps."
+    },
     {
       "title": "Will the Ships Come Back? Hedging the Recovery Assumption at Contested Maritime Chokepoints",
       "url": "https://arxiv.org/abs/2612.38648",
@@ -395,12 +441,6 @@
       "url": "https://arxiv.org/abs/2612.35867",
       "source": "arXiv 2612.35867",
       "text": "We work with the outer expectation of processes and the class $\\cal C$ of nonnegative supermartingales for continuous model-free martingales under instant enforcement. Our main tool is the construction of explicit, regularized martingale gains, which lets probabilistic domination arguments be carried out as genuine superhedges. We obtain: (a) a Lenglart inequality under the pathwise domination $0\\le U\\le A+N$, where $A$ is continuous and increasing,$N$ is a model-free martingale and $xF'(x)\\le bF(x)$ with $b<1$; (b) under the identity $U=A+N$, a matching reverse comparison; (c) BDG inequalities for strongly continuous separable Hilbert-valued martingales;(d) for the truncated variation, a decomposition $c \\cdot TV^c(X)=[X]+ M^c - R^c$, where $M^c$ is a model-free martingale with $[M^c]\\le c^2[X]$ and $0\\le R^c\\le 3c^2/4$."
-    },
-    {
-      "title": "Shapley Residual Sharing and Conditional Mean Risk Sharing in Peer-to-Peer Insurance",
-      "url": "https://arxiv.org/abs/2612.33632",
-      "source": "arXiv 2612.33632",
-      "text": "We study the relationship between a covariance-Shapley residual-sharing mechanism for Peer-to-Peer (P2P) insurance and the Conditional Mean Risk Sharing Rule (CMRS). The comparison requires distinguishing the ex-post residual transfer from the terminal cost borne by each participant. In the P2P mechanism considered here, participants pay ex-ante contributions equal to their expected losses, while the aggregate residual surplus or deficit is redistributed ex-post according to fixed covariance-Shapley weights. We show that the resulting terminal cost coincides with CMRS whenever individual conditional means are affine functions of the aggregate loss. This condition holds, in particular, for jointly elliptical loss models with finite second moments. More generally, CMRS has an unrestricted quadratic projection interpretation, whereas the covariance-Shapley mechanism is the corresponding projection when terminal allocations are restricted to the affine class generated by proportional residual sharing. The resulting coefficient is the normalised Shapley value of the variance game and, equivalently, the regression beta of the individual loss on the aggregate loss. Outside the affine framework, the covariance-Shapley terminal cost is therefore the best affine approximation to CMRS within the admissible P2P class. We also introduce a state-dependent cashback representation that implements CMRS exactly and contains the covariance-Shapley rule as its constant-coefficient special case."
     }
   ]
 }
