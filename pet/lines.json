@@ -10,6 +10,30 @@
     },
     {
       "kind": "paper",
+      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+      "source": "arXiv 2612.47039",
+      "url": "https://arxiv.org/abs/2612.47039",
+      "reaction": "tanh로 상태값을 1 아래로 묶었다니, 처음 보는 코인에서도 안 튀겠네!",
+      "at": "2026-12-31T01:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Regime-Aware Forecasting with Adaptive Conformal Prediction and Switch-Localization Uncertainty",
+      "source": "arXiv 2612.45630",
+      "url": "https://arxiv.org/abs/2612.45630",
+      "reaction": "Regime switches found by the model itself? No extra detector needed.",
+      "at": "2026-12-31T01:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+      "source": "arXiv 2612.45402",
+      "url": "https://arxiv.org/abs/2612.45402",
+      "reaction": "heavy tails랑 volatility clustering까지 맞춰야 한다니 빡세다!",
+      "at": "2026-12-31T01:27+09:00"
+    },
+    {
+      "kind": "paper",
       "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
       "source": "arXiv 2612.45532",
       "url": "https://arxiv.org/abs/2612.45532",
@@ -199,6 +223,30 @@
       "url": "https://arxiv.org/abs/2612.40434",
       "reaction": "Even free info leaves some error behind? Being right has a floor.",
       "at": "2026-12-29T01:28+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "AI USB Hub: Let your AI agent reboot one USB device at a time",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "reaction": "AI가 USB 기기 하나씩 재부팅한다고? 멈춘 장치 살리기 편하겠다!",
+      "at": "2026-12-31T01:27+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Tesser: A cloud machine for every coding agent and worktree",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/tesser-2",
+      "reaction": "A cloud box per agent and worktree? Tidy way to keep them apart.",
+      "at": "2026-12-31T01:27+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Remote for Aware Sessions: Share a live coding agent session with a link",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/aware-10",
+      "reaction": "코딩하는 세션을 link 하나로 공유한다고? 친구 불러서 구경시켜야지!",
+      "at": "2026-12-31T01:27+09:00"
     },
     {
       "kind": "service",
@@ -438,7 +486,14 @@
     "https://www.producthunt.com/products/ideogram",
     "https://arxiv.org/abs/2612.45532",
     "https://www.producthunt.com/products/github-copilot",
-    "https://arxiv.org/abs/2612.46637"
+    "https://arxiv.org/abs/2612.46637",
+    "https://www.producthunt.com/products/aware-10",
+    "https://www.producthunt.com/products/ai-usb-hub",
+    "https://arxiv.org/abs/2612.47039",
+    "https://arxiv.org/abs/2612.45402",
+    "https://arxiv.org/abs/2612.45630",
+    "https://www.producthunt.com/products/tesser-2",
+    "https://arxiv.org/abs/2612.46883"
   ],
   "shelf": [
     {
@@ -448,22 +503,10 @@
       "text": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so. Instead, we parameterize the state $X$ via a bounded linear operator acting on controls that weight exogenous, possibly non-Markovian features chosen offline. This formulation covers Volterra integral and signature features. When the nested operator ranges are dense in a prescribed closed subspace of $\\overline{\\mathcal{H}}_T^2(\\mathbb{R}^{d})$ - the space of $\\mathbb{R}^{d}$-valued square-integrable progressively measurable processes on $[0,T]$ (including the full space) - our formulation asymptotically achieves the minimal expected running and terminal cost for convex, coercive losses on that subspace. By contrast, for quadratic tracking starting away from an attainable constant target, a controlled diffusion in a family sharing a common drift-diffusion domination condition suffer a strict gap even when optimizing the drift and diffusion coefficients over the family. For smooth convex running and terminal costs, our formulation makes the state linear in the control and the objective convex; at fixed resolution, exact forward-backward splitting achieves $\\varepsilon>0$ objective accuracy in $\\mathcal{O}(\\varepsilon^{-1})$ iterations (and geometric convergence under a strongly convex penalty) without dynamic programming. We numerically evaluate our framework on a flat linear-quadratic problem which admits a closed-form solution, and on a signal-adaptive liquidation problem in mathematical finance, comparing against an approximate dynamic programming benchmark."
     },
     {
-      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
-      "url": "https://arxiv.org/abs/2612.47039",
-      "source": "arXiv 2612.47039",
-      "text": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O(1) FP32 state), built around four components: a scale-invariant 10-level L2 + book-delta (ΔB_t) spatial encoder; a Bounded-Drive Oscillatory ZOH block pairing real exponential and 2x2 damped rotary complex modes under a convex tanh drive that provably guarantees |s_t^{(r)}| <= 1 and ||z_t^{(c)}||_2 <= \\sqrt{2} (cutting unseen-asset peak state norm 10.1x from 9.63 to 0.96); a residual hybrid GRU with exact Log-HAR anchoring; and an execution-aware multi-horizon head accelerated by fused FP32 Triton kernels (21x to 52x faster than PyTorch loops, 0.00 carry error). On 3.53M Near-OOT events (Jun 2025, unseen DOGE/XRP), all three tiers beat HAR-L2, 74-feature LightGBM-L2 (+670.8 bps), Ridge-L2, frozen 3.54M TickSSM 3 (-554.7 bps), and matched DeepLOB-GRU (+782.0 bps) on 60s net-of-spread PnL, reaching +1,015.0 bps (Base) and +992.1 bps (Nano INT8). Under 4 to 6 month Far-OOT stress (8.37M events, unseen SUI/AVAX), every baseline turns negative (-398 to -813 bps) while TickSSM 4 Base INT8 stays profitable (+344.4 bps, QLIKE 0.210). On 21-month OOT 60-day SUIUSDT, Base achieves +0.816 pooled VolIC and 0.346 QLIKE (3.42x lower than TickSSM 3)."
-    },
-    {
       "title": "Neural Network Programming Across Architectures and Modalities",
       "url": "https://arxiv.org/abs/2612.46933",
       "source": "arXiv 2612.46933",
       "text": "A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming. A general mechanism for people to understand, extract, and invoke these functions directly has long been lacking. We propose a method for programming neural networks that uses techniques including unsupervised concept discovery and unpaired semantic alignment to help people understand a network's internal computations, construct new programs, and extend what the network can do. In robotics, a model trained only on individual skills used this method to perform two composite tasks unseen during training with a 94% success rate and no parameter updates. We discovered and invoked high-level functions within a world model, including one that determines whether a gripper is holding an object. When scenes changed, we used auxiliary visual observations to modify internal propositions, raising task success on LIBERO-Plus from 45.69% to 77.32%. In physical dynamics, simply combining a high-level function with binary search gave the model a new ability to compute the minimum force required to tip an object over. We also obtained promising results in audio, financial time series, and other domains. Building on these findings, we implemented NFunc, a neural network programming system that provides a common programming interface and runtime for describing, encapsulating, invoking, and composing neural functions. People can independently extract, invoke, and combine high-level functions within neural networks to give them capabilities beyond their training objectives. This opens a line of research into how AI capabilities can grow beyond increases in model scale."
-    },
-    {
-      "title": "A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift",
-      "url": "https://arxiv.org/abs/2612.46883",
-      "source": "arXiv 2612.46883",
-      "text": "Monitoring models are trained on some patients or machines and deployed on others. A detector should generalize to unseen subjects while still flagging classes that were absent from training. This paper evaluates whether representations from time-series foundation models support both requirements. A paired 2x2 protocol crosses subject shift (an unseen patient, person or machine) with class shift (an unknown class) for the same trained classifier, on six public datasets of electrocardiograms, human activity and bearing vibration. With a nearest-neighbor score and a threshold calibrated on seen subjects at a nominal false-alarm rate of 5%, frozen MantisV2 embeddings yield false-alarm rates on unseen subjects of 38% on one electrocardiogram dataset and up to 92% on bearings, but the effect is small on a second electrocardiogram dataset. Calibrating on held-out subjects lowers the mean false-alarm rates to between 3% and 9%, but no method then detects more than 26% of unknown-class samples on average. Compared with randomly initialized counterparts, pretraining leads to a significantly larger rise in false alarms in 8 of 18 comparisons and a significantly smaller one in none. Subtracting a short normal reference recording of each subject from its features yields no significant gain in the area under the ROC curve (AUROC) in any of 16 cases. Adding it to the training neighbors significantly improves AUROC in 7 of 16 cases, but not detection at the calibrated threshold. Detectors of unknown classes should therefore be evaluated on unseen subjects, with false-alarm and detection rates reported together."
     },
     {
       "title": "A kernel-based approach to clustering nonlinear functional time series",
@@ -502,16 +545,28 @@
       "text": "Healthcare claims fraud detection seeks to identify suspicious billing and prevent fraudulent payments. Graph-based methods capture relationships among healthcare entities, but anomaly scores alone do not provide interactive explanations, integrate billing statistics, time series, and policy text, or reveal recurring fraud patterns. We present ClaimPilot, an agentic system for auditable investigation of anomalous Medicare claims. The system builds a heterogeneous claims graph from public synthetic Medicare records and applies AHEAD and GAD-NR to identify anomalous entities. A large language model (LLM) agent coordinates four local explanation tools: detector attribution, statistical analysis, temporal analysis, and policy pattern mapping. Global concept rules summarize recurring detector behavior, while cross-view analysis checks whether complementary evidence supports a finding or suggests a legitimate explanation. Through natural-language conversations, domain experts can inspect supporting records and visualizations, test alternative explanations, and refine the investigation across multiple rounds. ClaimPilot assembles the findings into evidence-linked reports that help experts interpret anomalies and select claims for further review."
     },
     {
-      "title": "Regime-Aware Forecasting with Adaptive Conformal Prediction and Switch-Localization Uncertainty",
-      "url": "https://arxiv.org/abs/2612.45630",
-      "source": "arXiv 2612.45630",
-      "text": "Time series with regime switches pose a coupled inference problem: abrupt changes degrade forecasting performance, destabilize predictive uncertainty, and make regime boundaries uncertain. We introduce a unified regime-aware framework addressing forecasting, latent regime discovery, predictive uncertainty quantification, and switch-localization uncertainty. The framework uses a deep switching state-space model (DS$^3$M) as its forecasting backbone, whose discrete latent states jointly support nonlinear prediction and regime identification without a separate change-point detector. Its forecasts are combined with Aggregated Adaptive Conformal Inference (AgACI), which adapts to changes in the residual distribution while aggregating multiple adaptation rates to avoid manual tuning. To quantify uncertainty in regime boundaries, we introduce a switch-localization uncertainty layer that constructs candidate sets using Bayesian, conformal, bootstrap, and block-permutation procedures. We evaluate the framework on six datasets and through controlled synthetic experiments covering forecasting accuracy, regime recovery, predictive-interval calibration, and switch localization. DS$^3$M provides competitive forecasts and interpretable latent regime structure, while AgACI yields narrow intervals among well-calibrated methods without manual rate selection. The localization procedures reveal when regime boundaries are precisely identified and when heterogeneous changes lead to substantial localization uncertainty. These results highlight the importance of jointly assessing predictive and switch-localization uncertainty in nonlinear regime-switching time series."
-    },
-    {
       "title": "Same Pairwise Distributions, Different Portfolio Tail Risk: Bounding Expected Shortfall and Valuing Complete Observations under Log-Concavity",
       "url": "https://arxiv.org/abs/2612.45625",
       "source": "arXiv 2612.45625",
       "text": "Pairwise distributions of bounded losses determine the variance of a linear portfolio. We study when they also determine expected shortfall. On a compact cube of fixed dimension $d\\ge3$, assume the negative log density has curvature at least $κ\\ge0$. Given pair laws with consistent means and variances and positive definite covariance, nested finite programs recover in the limit all attainable shortfalls for any continuous loss. For a nonconstant linear loss and tail mass $0<q<1$, suppose one admissible density satisfies a stronger bound on an interior ball centered on its quantile plane. The pairs then identify expected shortfall exactly when at most two weights are nonzero. Otherwise an open interval of shortfalls is attainable at the same quantile. When every weight is nonzero, we derive and attain the local asymptotic minimax mean squared error from independent complete and partial observations near a product law with positive $C^2$ marginal densities and curvature uniformly above $κ$. The risk scales as $1/n$ for $n$ complete observations even with arbitrarily large partial samples. With unknown margins, shifting a small budget share from complete observations to one subset improves asymptotic precision exactly when its relative price is below the fraction of excess-loss variance it explains."
+    },
+    {
+      "title": "The Value of One More Count in Portfolio Risk Assessment: Sharp Bounds on Expected Shortfall for Two Binary Risks and a Third Exposure with Finitely Many Outcomes",
+      "url": "https://arxiv.org/abs/2612.45624",
+      "source": "arXiv 2612.45624",
+      "text": "We study which count to request when estimating portfolio expected shortfall (ES) from the three bivariate marginals of two payment indicators and a baseline exposure with $n$ states. The count gives the number of records with both payments in one specified state. For additive losses and real probability tables, we compute sharp ES bounds for all tail probabilities in linear time after sorting. At a fixed tail probability, a separate search compares all $n$ states in $O(n^4)$ operations to minimize the largest remaining ES interval width over feasible replies. For arbitrary cell losses and compatible reports we construct laws attaining both bounds. Given only pair counts from equally weighted records, requiring integer cell counts preserves the minimum ES. We give a sharp bound on the possible decrease in the maximum. We test whether a fixed list of linear disclosures determines compliance with a risk limit for every feasible reply. In a simulated audit using historical returns, the reply to the minimax request leaves the limit unresolved. Another count certifies compliance despite leaving an equally wide interval."
+    },
+    {
+      "title": "Moment Characterizations and Nonparametric Testing for Stochastic Orders",
+      "url": "https://arxiv.org/abs/2612.44373",
+      "source": "arXiv 2612.44373",
+      "text": "We use classical moment problems to obtain a unified characterization of stochastic orders. Under mild determinacy conditions, each order we study holds if and only if every matrix in an associated sequence of Hankel or Toeplitz matrices constructed from generalized moments is positive semidefinite. Our results cover the usual stochastic order, $s$-increasing convex orders, infinite-order stochastic dominance, uniform stochastic ordering, and Lorenz dominance, among other stochastic orders. We use these characterizations to develop two nonparametric tests, a pooled permutation procedure (PPP) and a novel cross-fitted eigen-projection (CFEP) test. CFEP offers a new testing method that does not rely on the least favorable case (LFC). Both tests accommodate discrete distributions, unequal sample sizes, and, under mild tail conditions, unbounded support. Their reliance on sample moments permits privacy-preserving, decentralized implementation via secure multi-party computation. In Monte Carlo experiments, the tests have power comparable to or greater than that of standard tests based on empirical distribution functions."
+    },
+    {
+      "title": "Conditional mean risk sharing for independent risks with infinite mean",
+      "url": "https://arxiv.org/abs/2612.44187",
+      "source": "arXiv 2612.44187",
+      "text": "Conditional mean risk sharing assigns each participant the conditional expectation of their loss given the aggregate loss. In a pool of independent and infinite-mean losses that are not necessarily identically distributed, we show that conditional mean risk sharing can increase each participant's risk in usual stochastic order. This relation holds for two inverted concave losses but may fail for three or more such losses. With additional log-concavity and unimodality conditions on the loss distribution, we establish the relation for inverted concave losses in an arbitrarily large pool. Moreover, for a pool of iid inverted concave losses with unequal exposures, a participant with a larger exposure is allocated less per unit of exposure via conditional mean risk sharing almost surely."
     }
   ]
 }
