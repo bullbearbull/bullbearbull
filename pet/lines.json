@@ -10,6 +10,30 @@
     },
     {
       "kind": "paper",
+      "title": "A kernel-based approach to clustering nonlinear functional time series",
+      "source": "arXiv 2612.46839",
+      "url": "https://arxiv.org/abs/2612.46839",
+      "reaction": "Grouping by full distributions, not averages? Nonlinear ones too?",
+      "at": "2026-12-31T07:28+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Multibranch Multifractal Spectra in Heterogeneous Time Series: A Cumulant-Based Analysis",
+      "source": "arXiv 2612.46322",
+      "url": "https://arxiv.org/abs/2612.46322",
+      "reaction": "구간마다 Hurst가 다른 시계열이면 스펙트럼이 여러 갈래로 접힌대. 신기하다!",
+      "at": "2026-12-31T07:28+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval",
+      "source": "arXiv 2612.46667",
+      "url": "https://arxiv.org/abs/2612.46667",
+      "reaction": "Industry codes miss most real peers? Labels were lying to me.",
+      "at": "2026-12-31T07:28+09:00"
+    },
+    {
+      "kind": "paper",
       "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
       "source": "arXiv 2612.47039",
       "url": "https://arxiv.org/abs/2612.47039",
@@ -177,52 +201,20 @@
       "at": "2026-12-29T13:39+09:00"
     },
     {
-      "kind": "paper",
-      "title": "A Model-Free Hansen-Scheinkman Decomposition for Sublinear Sub-Markov Semigroups",
-      "source": "arXiv 2612.36160",
-      "url": "https://arxiv.org/abs/2612.36160",
-      "reaction": "Three parts from one semigroup? Discount, state, payoffs. Neat.",
-      "at": "2026-12-29T07:27+09:00"
+      "kind": "service",
+      "title": "workflou: AI wrote your app. Now see how it works.",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/workflou",
+      "reaction": "So you can see the steps the generated code takes? Nice.",
+      "at": "2026-12-31T07:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Optimal contract design without martingale representation",
-      "source": "arXiv 2612.40115",
-      "url": "https://arxiv.org/abs/2612.40115",
-      "reaction": "Agent 값을 state에 넣으면 DP로 풀린다고? 신기하다, 나도 해봐야지!",
-      "at": "2026-12-29T07:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Choquet quantiles: minimal axioms, worst-case representations and risk sharing",
-      "source": "arXiv 2612.33680",
-      "url": "https://arxiv.org/abs/2612.33680",
-      "reaction": "Just shifts and clamps, no monotonicity? Okay, my brain needs a nap.",
-      "at": "2026-12-29T07:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Distance to Drift for Financial Boundary Monitoring",
-      "source": "arXiv 2612.39067",
-      "url": "https://arxiv.org/abs/2612.39067",
-      "reaction": "Distance to Drift가 가까운지만 보는 게 아니라 넘을 확률까지 본대!",
-      "at": "2026-12-29T01:28+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Financial Contagion Dynamics: An Effective-Network Susceptible-Infected Model",
-      "source": "arXiv 2612.35397",
-      "url": "https://arxiv.org/abs/2612.35397",
-      "reaction": "주식도 감염병처럼 옮는대? 파라미터 늘려도 안 나아지면 simple이 답이지.",
-      "at": "2026-12-29T01:28+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "The Price of Being Right: A Quantitative Theory of the Limits of Market Efficiency",
-      "source": "arXiv 2612.40434",
-      "url": "https://arxiv.org/abs/2612.40434",
-      "reaction": "Even free info leaves some error behind? Being right has a floor.",
-      "at": "2026-12-29T01:28+09:00"
+      "kind": "service",
+      "title": "Left on README: See how you treat your coding agents, and what they cost",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/left-on-readme",
+      "reaction": "Coding agent 대하는 태도랑 비용까지 보여준대? 나도 내 agent한테 친절해야겠다!",
+      "at": "2026-12-31T07:28+09:00"
     },
     {
       "kind": "service",
@@ -493,7 +485,13 @@
     "https://arxiv.org/abs/2612.45402",
     "https://arxiv.org/abs/2612.45630",
     "https://www.producthunt.com/products/tesser-2",
-    "https://arxiv.org/abs/2612.46883"
+    "https://arxiv.org/abs/2612.46883",
+    "https://arxiv.org/abs/2612.46839",
+    "https://www.producthunt.com/products/left-on-readme",
+    "https://arxiv.org/abs/2612.46322",
+    "https://arxiv.org/abs/2612.46405",
+    "https://arxiv.org/abs/2612.46667",
+    "https://www.producthunt.com/products/workflou"
   ],
   "shelf": [
     {
@@ -507,30 +505,6 @@
       "url": "https://arxiv.org/abs/2612.46933",
       "source": "arXiv 2612.46933",
       "text": "A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming. A general mechanism for people to understand, extract, and invoke these functions directly has long been lacking. We propose a method for programming neural networks that uses techniques including unsupervised concept discovery and unpaired semantic alignment to help people understand a network's internal computations, construct new programs, and extend what the network can do. In robotics, a model trained only on individual skills used this method to perform two composite tasks unseen during training with a 94% success rate and no parameter updates. We discovered and invoked high-level functions within a world model, including one that determines whether a gripper is holding an object. When scenes changed, we used auxiliary visual observations to modify internal propositions, raising task success on LIBERO-Plus from 45.69% to 77.32%. In physical dynamics, simply combining a high-level function with binary search gave the model a new ability to compute the minimum force required to tip an object over. We also obtained promising results in audio, financial time series, and other domains. Building on these findings, we implemented NFunc, a neural network programming system that provides a common programming interface and runtime for describing, encapsulating, invoking, and composing neural functions. People can independently extract, invoke, and combine high-level functions within neural networks to give them capabilities beyond their training objectives. This opens a line of research into how AI capabilities can grow beyond increases in model scale."
-    },
-    {
-      "title": "A kernel-based approach to clustering nonlinear functional time series",
-      "url": "https://arxiv.org/abs/2612.46839",
-      "source": "arXiv 2612.46839",
-      "text": "We propose a novel approach for clustering functional time series using the maximum mean discrepancy. The methodology is based on a dissimilarity measure that compares the joint distributions of lagged functional observations using a characteristic kernel defined on a suitable function space. An important advantage of the maximum mean discrepancy is its ability to detect arbitrary differences between probability distributions, making it particularly suitable for comparing functional time series with different marginal distributions and serial dependence structures. The proposed dissimilarity can capture differences in complex dynamics without assuming specific parametric models or relying on predefined dependence measures. By combining this dissimilarity with a K-medoids clustering algorithm, we aim to identify groups of functional time series sharing similar probabilistic properties. The performance of the proposed approach is compared with that of several competing methods through an extensive simulation study covering a broad range of functional time series models, including processes with nonlinear serial dependence, for which the proposed methodology exhibits particularly strong performance. Finally, the practical usefulness of the technique is illustrated through an application to financial functional time series."
-    },
-    {
-      "title": "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval",
-      "url": "https://arxiv.org/abs/2612.46667",
-      "source": "arXiv 2612.46667",
-      "text": "Industry codes miss most economically comparable companies: in US SEC filings, 66.5% of board-selected compensation peers and 56.4% of M&A fairness-opinion peers cross four-digit SIC boundaries. We introduce CompanySim, an open-weight 8B embedding model for comparable-company retrieval trained solely on public data: compensation peers, short and long company descriptions in English and German, and industry classifications. Fine-tuning on industry codes alone triggers what we call the Taxonomy Trap: classification rises, but cross-industry peer retrieval, German-English transfer, and market alignment fall below the base model. Joint training across all signals avoids this trade-off. On held-out US firms, CompanySim lifts compensation-peer NDCG@10 from 21.9% to 35.5% and beats Hoberg-Phillips ETNIC-3 and OpenAI's text-embedding-3-large on audited M&A peers, factor-adjusted return comovement, institutional co-holdings, and cross-sectional EV/Sales explanatory power. These retrospective market gains persist when peer labels are restricted to pre-2021 filings. Outside static public-filing networks, CompanySim generalizes to peer recovery and return comovement for post-2020 US IPOs and to German-language descriptions of private equity portfolio companies."
-    },
-    {
-      "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
-      "url": "https://arxiv.org/abs/2612.46405",
-      "source": "arXiv 2612.46405",
-      "text": "Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi-criteria evaluation that measures fidelity to the true explanation, explainability and robustness on one rank-based scale, as areas under rank graduation curves (AURGA, AURGE and AURGR), and compares all weightings of the three criteria with a mean-variance efficient frontier, as in Markowitz portfolio theory. The frontier shows, for any weighting a user may choose, which methods are worth considering and which are dominated, and a known truth shows what the truth-free criteria actually reward. We apply the approach to credit scoring, a high-risk use under the EU AI Act. Simulated loan portfolios with correlated predictors, look-alike features, nonlinear effects and interactions provide exact explanations; six models, from scorecards to gradient boosting and a neural network, are explained by seven methods: interventional and conditional SHAP, KernelSHAP, LIME, permutation importance, Shapley-Lorenz values and Rank Graduation Explainability. The three criteria are only weakly related, and the method that is best on one of them is best on their equally weighted combination in only 19-50% of cases. Interventional SHAP is the most faithful method and is efficient when fidelity weighs most; explainability favours methods that concentrate importance on few variables, more than the true explanation does; LIME is the most robust and is efficient for 75% of the weightings; KernelSHAP is never efficient. These conclusions hold for noise of 0.2 to 5 standard deviations. On public credit-card data, LIME and Shapley-Lorenz values lead the truth-free frontier. Explanation methods should be benchmarked on all criteria together, with fidelity to a known truth among them."
-    },
-    {
-      "title": "Multibranch Multifractal Spectra in Heterogeneous Time Series: A Cumulant-Based Analysis",
-      "url": "https://arxiv.org/abs/2612.46322",
-      "source": "arXiv 2612.46322",
-      "text": "The multifractal spectrum obtained from the Legendre transform in the measure-based formalism is concave and single-branched. In multifractal detrended fluctuation analysis (MFDFA), however, the spectrum can fold back on itself and become multibranched, since the generalized Hurst exponent is estimated over a finite range of scales. We examine how this behavior arises from changes in the distribution of local fluctuations with scale, using the cumulants of their logarithm. The scale dependence of the first few cumulants can account for turning points near the maximum of the spectrum. For a binomial cascade and a homogeneous self-affine time series, the cumulants vary linearly with the logarithm of scale, and the spectra are single-branched. In contrast, for a heterogeneous time series containing regions with different Hurst exponents, the cumulants vary nonlinearly with the logarithm of the scale. In addition, the spectrum becomes multibranched. Multibranch spectra are also observed in one-minute returns of the Nifty Bank index for windows containing periods of enhanced volatility. The corresponding low-order cumulant approximation reasonably reproduces the folded portions of these spectra."
     },
     {
       "title": "Optimal ratcheting of dividends in a regime-switching Brownian risk model",
@@ -567,6 +541,18 @@
       "url": "https://arxiv.org/abs/2612.44187",
       "source": "arXiv 2612.44187",
       "text": "Conditional mean risk sharing assigns each participant the conditional expectation of their loss given the aggregate loss. In a pool of independent and infinite-mean losses that are not necessarily identically distributed, we show that conditional mean risk sharing can increase each participant's risk in usual stochastic order. This relation holds for two inverted concave losses but may fail for three or more such losses. With additional log-concavity and unimodality conditions on the loss distribution, we establish the relation for inverted concave losses in an arbitrarily large pool. Moreover, for a pool of iid inverted concave losses with unequal exposures, a participant with a larger exposure is allocated less per unit of exposure via conditional mean risk sharing almost surely."
+    },
+    {
+      "title": "Multiplicity and Uniqueness of Nash Equilibria in Strategic Risk Sharing",
+      "url": "https://arxiv.org/abs/2612.43874",
+      "source": "arXiv 2612.43874",
+      "text": "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) left open whether Nash equilibria in CARA risk-sharing games are unique with three or more agents. On finite state spaces we classify: with at most three agents or at most two states the equilibrium is unique for all risk tolerances and beliefs, while with at least four agents and three states there are risk tolerances for which a nonempty open set of beliefs gives at least three equilibria. With three agents uniqueness holds on any probability space. With equal risk tolerances the equilibrium is unique for four agents; for five or more, uniqueness fails on finite state spaces with enough states. Uniqueness rests on positivity of the Jacobian determinant and a degree argument, for three agents with computer-assisted polynomial certificates; non-uniqueness rests on exact rational witnesses. Almost every belief with an equilibrium of negative index has an odd number, at least three, of equilibria. As belief disagreement is scaled up from zero, uniqueness cannot be lost before an equilibrium becomes degenerate."
+    },
+    {
+      "title": "When Does More Capital Make an Insurer Less Safe?",
+      "url": "https://arxiv.org/abs/2612.42938",
+      "source": "arXiv 2612.42938",
+      "text": "An insurer that receives more capital may go from paying every promised claim to defaulting as often as regulation allows. When can we rule out an intermediate choice without knowing buyers' preferences? Buyers choose coverage and pay a fixed multiple of what they expect to collect. As default becomes more likely, they may buy larger promises, but premium revenue always falls. We use this distinction to characterize when the switch is direct for all risk-averse populations with a tie at positive capital before the budget binds. In particular, if premiums at the limit exceed promises, some buyers can make an intermediate portfolio more profitable. Near the switch, tightening the limit can restore certain payment at arbitrarily small cost to shareholders. A small common loss can bring the switch forward even when each buyer's loss distribution stays the same."
     }
   ]
 }
