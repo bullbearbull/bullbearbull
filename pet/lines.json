@@ -10,6 +10,30 @@
     },
     {
       "kind": "paper",
+      "title": "Curves, Not Points: Compact Structured Curve Approximation for Engagement Dynamics",
+      "source": "arXiv 2612.43323",
+      "url": "https://arxiv.org/abs/2612.43323",
+      "reaction": "Each point alone vs. the whole curve? Learning the shape wins here.",
+      "at": "2026-12-30T13:31+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
+      "source": "arXiv 2612.42836",
+      "url": "https://arxiv.org/abs/2612.42836",
+      "reaction": "Same loss, new seed, opposite reading of one crash? Wild.",
+      "at": "2026-12-30T13:31+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Finite-time ruin asymptotics in mixed-Poisson risk models with Bayesian premium adjustment",
+      "source": "arXiv 2612.42129",
+      "url": "https://arxiv.org/abs/2612.42129",
+      "reaction": "보험료를 데이터 보고 계속 고친다는 거지? Bayesian 가격표, 꽤 똑똑하네.",
+      "at": "2026-12-30T13:31+09:00"
+    },
+    {
+      "kind": "paper",
       "title": "Echo State Networks for Time Series Forecasting: Literature Review and Bibliometric Analysis",
       "source": "arXiv 2612.44799",
       "url": "https://arxiv.org/abs/2612.44799",
@@ -199,30 +223,6 @@
       "url": "https://arxiv.org/abs/2612.37581",
       "reaction": "VIX랑 S&P 옵션을 closed form으로? 캘리브레이션도 10배 넘게 빠르대!",
       "at": "2026-12-28T13:34+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision",
-      "source": "arXiv 2612.36065",
-      "url": "https://arxiv.org/abs/2612.36065",
-      "reaction": "Can't see the queue in Level-2 data? So they guess from order sizes.",
-      "at": "2026-12-28T07:28+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Kernel conditional factor models",
-      "source": "arXiv 2612.39817",
-      "url": "https://arxiv.org/abs/2612.39817",
-      "reaction": "IPCA보다 최대 4.4배나 가깝게 맞혔대! 특성이 선형이 아닐 때 얘기래.",
-      "at": "2026-12-28T07:28+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Entropy and Randomness of Financial Time Series: Models, Tests, Applications",
-      "source": "arXiv 2612.36754",
-      "url": "https://arxiv.org/abs/2612.36754",
-      "reaction": "Entropy as a messiness ruler for prices? Neat. Now where's my honey?",
-      "at": "2026-12-28T07:28+09:00"
     },
     {
       "kind": "service",
@@ -434,7 +434,12 @@
     "https://arxiv.org/abs/2612.42862",
     "https://arxiv.org/abs/2612.44358",
     "https://www.producthunt.com/products/invofox",
-    "https://arxiv.org/abs/2612.43699"
+    "https://arxiv.org/abs/2612.43699",
+    "https://arxiv.org/abs/2612.42943",
+    "https://arxiv.org/abs/2612.41993",
+    "https://arxiv.org/abs/2612.42836",
+    "https://arxiv.org/abs/2612.43323",
+    "https://arxiv.org/abs/2612.42129"
   ],
   "shelf": [
     {
@@ -456,40 +461,10 @@
       "text": "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) left open whether Nash equilibria in CARA risk-sharing games are unique with three or more agents. On finite state spaces we classify: with at most three agents or at most two states the equilibrium is unique for all risk tolerances and beliefs, while with at least four agents and three states there are risk tolerances for which a nonempty open set of beliefs gives at least three equilibria. With three agents uniqueness holds on any probability space. With equal risk tolerances the equilibrium is unique for four agents; for five or more, uniqueness fails on finite state spaces with enough states. Uniqueness rests on positivity of the Jacobian determinant and a degree argument, for three agents with computer-assisted polynomial certificates; non-uniqueness rests on exact rational witnesses. Almost every belief with an equilibrium of negative index has an odd number, at least three, of equilibria. As belief disagreement is scaled up from zero, uniqueness cannot be lost before an equilibrium becomes degenerate."
     },
     {
-      "title": "Curves, Not Points: Compact Structured Curve Approximation for Engagement Dynamics",
-      "url": "https://arxiv.org/abs/2612.43323",
-      "source": "arXiv 2612.43323",
-      "text": "Predicting complete video-engagement trajectories requires choosing an appropriate representation, ranging from independent pointwise neural networks to time-series models. We show that structured curves whose coordinates are learned from evolving video representations outperform these alternatives by combining the geometric structure of engagement trajectories with the predictive power of neural networks. Our framework selects parameterized curve families and jointly optimizes their composition. We model audience occupancy of videos by combining cumulative joining and exiting curves, with a causal GRU predicting exit-curve coordinates from evolving video representations. Our structured representation outperforms pointwise neural networks, shared along-curve predictors, and established time-series and event-time methods. We further demonstrate its effectiveness in online prediction and session-union occupancy settings, and its robustness to cross-audience transfer through watch-style conditioning. Together, these results establish structured curves as an accurate, flexible, and transferable representation of video engagement."
-    },
-    {
-      "title": "A Sign-Guided Lasso for Multi-Response Regression with Correlated Predictors",
-      "url": "https://arxiv.org/abs/2612.42943",
-      "source": "arXiv 2612.42943",
-      "text": "We develop the sign-guided Lasso for multi-response regression of asset returns on correlated factors in short samples. A gate pools the multi-factor evidence on each loading across a learned asset cluster. It imposes the pooled sign where that evidence is strong and a zero where it is weak, and a sparse-group Lasso refits the loadings under these restrictions. We establish when each restriction helps. A single-factor sign has a different target and can oppose the loading under correlated factors. We derive the exact Gaussian risk of the gated estimate and prove it is the feasible gate's local asymptotic risk. For an independent gate, exclusion beats release exactly when the loading is below its standard error. In simulations the single-factor rule assigns the wrong sign to 58% of active loadings where targets conflict, against 0.06% for the gate. When loadings differ within groups, the gate raises the error in factor-premium contributions by 13% on average (-15% at 60 weak-signal months, +46% at 120 strong-signal months). Cooperative Lasso then has lower error. In a 247-ETF backtest, fixing private-equity loadings at zero leaves annual net gains of 0.28--0.59 percentage points with supplied premiums (all intervals span zero) and negative differences with trailing premiums."
-    },
-    {
       "title": "When Does More Capital Make an Insurer Less Safe?",
       "url": "https://arxiv.org/abs/2612.42938",
       "source": "arXiv 2612.42938",
       "text": "An insurer that receives more capital may go from paying every promised claim to defaulting as often as regulation allows. When can we rule out an intermediate choice without knowing buyers' preferences? Buyers choose coverage and pay a fixed multiple of what they expect to collect. As default becomes more likely, they may buy larger promises, but premium revenue always falls. We use this distinction to characterize when the switch is direct for all risk-averse populations with a tie at positive capital before the budget binds. In particular, if premiums at the limit exceed promises, some buyers can make an intermediate portfolio more profitable. Near the switch, tightening the limit can restore certain payment at arbitrarily small cost to shareholders. A small common loss can bring the switch forward even when each buyer's loss distribution stays the same."
-    },
-    {
-      "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
-      "url": "https://arxiv.org/abs/2612.42836",
-      "source": "arXiv 2612.42836",
-      "text": "Attention weights in graph neural networks are increasingly read as monitoring signals, yet the events a monitor exists to catch, such as a market-wide fall, often reach every node at once. This paper characterises how additive graph attention responds to such common shocks. We show that the response is governed by a single scalar determined by the trained attention weights and the direction of the shock. Under an exact common shift, its sign fixes whether attention concentrates or flattens, for a shift of any size and for every Schur-concave measure of concentration, while the magnitude of the response depends in addition on how attention mass is distributed across the regimes of the activation. Because training can reach either sign at comparable loss, independently trained models with similar forecasting error can read the same shock in opposite directions. We further show that divergence-based readouts depend on their reference distribution and need not follow concentration, derive a bound under which the results survive shocks that are only approximately common, and establish a contraction result for layer normalisation that offers an explanation for the weakening of the mechanism in the later blocks of deep networks. Preregistered tests on server metrics and bank-stock panels support the sign rule in shallow models and locate its limits in deep ones. The analysis yields a diagnostic that is computed from the weights before deployment, and it motivates validating attention-based monitors across shock directions, training seeds and network blocks rather than by average accuracy alone."
-    },
-    {
-      "title": "Finite-time ruin asymptotics in mixed-Poisson risk models with Bayesian premium adjustment",
-      "url": "https://arxiv.org/abs/2612.42129",
-      "source": "arXiv 2612.42129",
-      "text": "We study finite-time ruin in a mixed Poisson model in which the premium rate is updated using the posterior mean of the claim intensity. We derive large-reserve asymptotic estimates for both heavy-tailed and light-tailed claims. For consistently varying claim size tails and a positive mixing intensity with finite mean, the asymptotic formula holds uniformly over horizons bounded away from zero. For light-tailed claims with a Gamma prior, we use an exponential martingale to change to a measure under which ruin occurs almost surely. We analyze the ruin time under this measure and then return to the original measure to obtain finite-time ruin asymptotics for horizons growing with the initial reserve. We also discuss a Gaussian mixture approximation. A deterministic time change also extends these results to models with intensities with a known time-dependent factor."
-    },
-    {
-      "title": "From Metals to Chips to Compute: Preregistered Tail Forecasts and Shock Cascades with a Topology-Conditioned Generative Model",
-      "url": "https://arxiv.org/abs/2612.41993",
-      "source": "arXiv 2612.41993",
-      "text": "Price shocks in critical minerals, semiconductors and computing power are rare, heavy-tailed and possibly linked. We ask whether PHINN-2, a generative model that separates the size of a shock from its topological shape, forecasts them better than time-series foundation models and classical volatility models, and whether shocks in one asset class are followed by shocks in another. The hypotheses, data splits, scores and decision rules were registered before any model was fitted. We forecast 41 stocks, 10 commodities and 11 GPU spot-price indices 1, 5 and 20 trading days ahead and score 65,648 test forecasts with the threshold-weighted continuous ranked probability score. PHINN-2 scores lower (better) than TimesFM 3.0 in stocks (-1.84%, 95% interval -2.56 to -1.16) and commodities (-1.71%, -3.10 to -0.61). The GPU result is inconclusive (Holm-adjusted p = 0.061). The advantage is not specific to PHINN-2: GARCH, a heterogeneous autoregressive (HAR) model and an exponentially weighted volatility model also score better than TimesFM 3.0 in stocks and commodities, and PHINN-2 does not significantly beat the best validation benchmark in any class. None of twelve ablation tests supports a contribution from an individual component, topology included. In 2012-2026 data, stock shocks are 29% more frequent than under independence in the five days after commodity shocks, against 5% under a null without cross-class lags. The reverse effect is weaker and is not significant once February-June 2020 is left out. We detect no cascade to or from GPU prices. For tail risk at these horizons, current zero-shot foundation models do not replace simple volatility models, and structured generative models have yet to show that their structure is what helps."
     },
     {
       "title": "Will the Ships Come Back? Hedging the Recovery Assumption at Contested Maritime Chokepoints",

@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.36065">
+<a href="https://arxiv.org/abs/2612.43699">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html">Scaling the DuckDB Korea Community in 2027&#58; Weekly Meetups,…</a> · <a href="https://arxiv.org/abs/2612.36065">Online Queue-Position Estimation from Level-2 Order Books U…</a></sub>
+<sub><a href="https://www.producthunt.com/products/invofox">Invofox Field Provenance&#58; See where every extracted value c…</a> · <a href="https://arxiv.org/abs/2612.43699">Model-free fundamental theorems with European and American…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
