@@ -10,6 +10,30 @@
     },
     {
       "kind": "paper",
+      "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
+      "source": "arXiv 2612.45532",
+      "url": "https://arxiv.org/abs/2612.45532",
+      "reaction": "Re-running some blocks for a 4% MSE drop? Pretty cheap, honestly.",
+      "at": "2026-12-30T19:28+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Understanding the Role of History in Time Series Foundation Models",
+      "source": "arXiv 2612.46637",
+      "url": "https://arxiv.org/abs/2612.46637",
+      "reaction": "최근 추세가 똑같은데 예측은 반대라니! 그래서 history를 뒤져보는 거구나.",
+      "at": "2026-12-30T19:28+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "TempusRADAR: Exploiting Multi-View Complementarity by Inferring Target-Forecast Geometry for Time Series Forecasting",
+      "source": "arXiv 2612.46635",
+      "url": "https://arxiv.org/abs/2612.46635",
+      "reaction": "Target beyond all forecasts? Then plain averaging can't reach it.",
+      "at": "2026-12-30T19:28+09:00"
+    },
+    {
+      "kind": "paper",
       "title": "Curves, Not Points: Compact Structured Curve Approximation for Engagement Dynamics",
       "source": "arXiv 2612.43323",
       "url": "https://arxiv.org/abs/2612.43323",
@@ -177,52 +201,28 @@
       "at": "2026-12-29T01:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process",
-      "source": "arXiv 2612.37253",
-      "url": "https://arxiv.org/abs/2612.37253",
-      "reaction": "Averaging should help, but it needs just as many looks? Surprising.",
-      "at": "2026-12-28T19:27+09:00"
+      "kind": "service",
+      "title": "GitHub Copilot Automations for JetBrains: Schedule recurring AI coding tasks in JetBrains IDEs",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/github-copilot",
+      "reaction": "JetBrains에서 반복 작업을 AI가 돌려준다고? 매일 아침 cron 생각나네.",
+      "at": "2026-12-30T19:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Boundary Layer Limits for Markovian Approximations of the Volterra Square-Root Process",
-      "source": "arXiv 2612.34446",
-      "url": "https://arxiv.org/abs/2612.34446",
-      "reaction": "기억 있는 Volterra 과정을 Markov로 흉내 낸다니, 아기 곰 머리로도 재밌다!",
-      "at": "2026-12-28T19:27+09:00"
+      "kind": "service",
+      "title": "Ideogram Canvas: Build reusable AI workflows for image, video and 3D",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "reaction": "workflow를 만들어 두고 계속 쓴다는 거지? 이미지, 영상, 3D까지 되면 편하겠다.",
+      "at": "2026-12-30T19:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Arbitrage-free Bachelier SSVI surfaces and their connection to Normal SABR",
-      "source": "arXiv 2612.34912",
-      "url": "https://arxiv.org/abs/2612.34912",
-      "reaction": "Never negative densities, huh? I'd like to see that checked first.",
-      "at": "2026-12-28T19:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "When Context Matters: Addressing Contextual Heterogeneity in Time Series Classification",
-      "source": "arXiv 2612.34192",
-      "url": "https://arxiv.org/abs/2612.34192",
-      "reaction": "시계열 신호만 보지 말고 context도 같이 보자는 거구나!",
-      "at": "2026-12-28T13:34+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Refining vulnerability assessment in flood catastrophe models with deep distributional regression",
-      "source": "arXiv 2612.36566",
-      "url": "https://arxiv.org/abs/2612.36566",
-      "reaction": "Same flood depth, different damage? Single curves hide that mess.",
-      "at": "2026-12-28T13:34+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Additive Mixtures for Fast S&P 500/VIX Joint Calibration",
-      "source": "arXiv 2612.37581",
-      "url": "https://arxiv.org/abs/2612.37581",
-      "reaction": "VIX랑 S&P 옵션을 closed form으로? 캘리브레이션도 10배 넘게 빠르대!",
-      "at": "2026-12-28T13:34+09:00"
+      "kind": "service",
+      "title": "CPM-o Desktop: Talk to your AI agent while it works",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/minicpm-4-0",
+      "reaction": "Chat mid-task? Like pestering a cook while the soup boils.",
+      "at": "2026-12-30T19:28+09:00"
     },
     {
       "kind": "service",
@@ -279,14 +279,6 @@
       "url": "https://www.producthunt.com/products/latte",
       "reaction": "Queue it, close the lid, sleep? Claude works the night shift now.",
       "at": "2026-12-29T19:28+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Claude Saved Logins: Let Claude sign in to websites and keep working for you",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/claude",
-      "reaction": "사이트 로그인을 Claude가 대신 한다고? 그럼 내 비밀번호는 어디에 맡기는 거지?",
-      "at": "2026-12-28T19:27+09:00"
     }
   ],
   "seen": [
@@ -439,50 +431,87 @@
     "https://arxiv.org/abs/2612.41993",
     "https://arxiv.org/abs/2612.42836",
     "https://arxiv.org/abs/2612.43323",
-    "https://arxiv.org/abs/2612.42129"
+    "https://arxiv.org/abs/2612.42129",
+    "https://www.producthunt.com/products/minicpm-4-0",
+    "https://arxiv.org/abs/2612.44938",
+    "https://arxiv.org/abs/2612.46635",
+    "https://www.producthunt.com/products/ideogram",
+    "https://arxiv.org/abs/2612.45532",
+    "https://www.producthunt.com/products/github-copilot",
+    "https://arxiv.org/abs/2612.46637"
   ],
   "shelf": [
     {
-      "title": "Moment Characterizations and Nonparametric Testing for Stochastic Orders",
-      "url": "https://arxiv.org/abs/2612.44373",
-      "source": "arXiv 2612.44373",
-      "text": "We use classical moment problems to obtain a unified characterization of stochastic orders. Under mild determinacy conditions, each order we study holds if and only if every matrix in an associated sequence of Hankel or Toeplitz matrices constructed from generalized moments is positive semidefinite. Our results cover the usual stochastic order, $s$-increasing convex orders, infinite-order stochastic dominance, uniform stochastic ordering, and Lorenz dominance, among other stochastic orders. We use these characterizations to develop two nonparametric tests, a pooled permutation procedure (PPP) and a novel cross-fitted eigen-projection (CFEP) test. CFEP offers a new testing method that does not rely on the least favorable case (LFC). Both tests accommodate discrete distributions, unequal sample sizes, and, under mild tail conditions, unbounded support. Their reliance on sample moments permits privacy-preserving, decentralized implementation via secure multi-party computation. In Monte Carlo experiments, the tests have power comparable to or greater than that of standard tests based on empirical distribution functions."
+      "title": "Stochastic control without dynamic programming: direct optimization over combinations of path features",
+      "url": "https://arxiv.org/abs/2612.47177",
+      "source": "arXiv 2612.47177",
+      "text": "Many control and reinforcement learning problems aim to steer a state $X$ along an optimal trajectory, and requiring $X$ to follow a Markovian stochastic differential equation is only one way to do so. Instead, we parameterize the state $X$ via a bounded linear operator acting on controls that weight exogenous, possibly non-Markovian features chosen offline. This formulation covers Volterra integral and signature features. When the nested operator ranges are dense in a prescribed closed subspace of $\\overline{\\mathcal{H}}_T^2(\\mathbb{R}^{d})$ - the space of $\\mathbb{R}^{d}$-valued square-integrable progressively measurable processes on $[0,T]$ (including the full space) - our formulation asymptotically achieves the minimal expected running and terminal cost for convex, coercive losses on that subspace. By contrast, for quadratic tracking starting away from an attainable constant target, a controlled diffusion in a family sharing a common drift-diffusion domination condition suffer a strict gap even when optimizing the drift and diffusion coefficients over the family. For smooth convex running and terminal costs, our formulation makes the state linear in the control and the objective convex; at fixed resolution, exact forward-backward splitting achieves $\\varepsilon>0$ objective accuracy in $\\mathcal{O}(\\varepsilon^{-1})$ iterations (and geometric convergence under a strongly convex penalty) without dynamic programming. We numerically evaluate our framework on a flat linear-quadratic problem which admits a closed-form solution, and on a signal-adaptive liquidation problem in mathematical finance, comparing against an approximate dynamic programming benchmark."
     },
     {
-      "title": "Conditional mean risk sharing for independent risks with infinite mean",
-      "url": "https://arxiv.org/abs/2612.44187",
-      "source": "arXiv 2612.44187",
-      "text": "Conditional mean risk sharing assigns each participant the conditional expectation of their loss given the aggregate loss. In a pool of independent and infinite-mean losses that are not necessarily identically distributed, we show that conditional mean risk sharing can increase each participant's risk in usual stochastic order. This relation holds for two inverted concave losses but may fail for three or more such losses. With additional log-concavity and unimodality conditions on the loss distribution, we establish the relation for inverted concave losses in an arbitrarily large pool. Moreover, for a pool of iid inverted concave losses with unequal exposures, a participant with a larger exposure is allocated less per unit of exposure via conditional mean risk sharing almost surely."
+      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+      "url": "https://arxiv.org/abs/2612.47039",
+      "source": "arXiv 2612.47039",
+      "text": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O(1) FP32 state), built around four components: a scale-invariant 10-level L2 + book-delta (ΔB_t) spatial encoder; a Bounded-Drive Oscillatory ZOH block pairing real exponential and 2x2 damped rotary complex modes under a convex tanh drive that provably guarantees |s_t^{(r)}| <= 1 and ||z_t^{(c)}||_2 <= \\sqrt{2} (cutting unseen-asset peak state norm 10.1x from 9.63 to 0.96); a residual hybrid GRU with exact Log-HAR anchoring; and an execution-aware multi-horizon head accelerated by fused FP32 Triton kernels (21x to 52x faster than PyTorch loops, 0.00 carry error). On 3.53M Near-OOT events (Jun 2025, unseen DOGE/XRP), all three tiers beat HAR-L2, 74-feature LightGBM-L2 (+670.8 bps), Ridge-L2, frozen 3.54M TickSSM 3 (-554.7 bps), and matched DeepLOB-GRU (+782.0 bps) on 60s net-of-spread PnL, reaching +1,015.0 bps (Base) and +992.1 bps (Nano INT8). Under 4 to 6 month Far-OOT stress (8.37M events, unseen SUI/AVAX), every baseline turns negative (-398 to -813 bps) while TickSSM 4 Base INT8 stays profitable (+344.4 bps, QLIKE 0.210). On 21-month OOT 60-day SUIUSDT, Base achieves +0.816 pooled VolIC and 0.346 QLIKE (3.42x lower than TickSSM 3)."
     },
     {
-      "title": "Multiplicity and Uniqueness of Nash Equilibria in Strategic Risk Sharing",
-      "url": "https://arxiv.org/abs/2612.43874",
-      "source": "arXiv 2612.43874",
-      "text": "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) left open whether Nash equilibria in CARA risk-sharing games are unique with three or more agents. On finite state spaces we classify: with at most three agents or at most two states the equilibrium is unique for all risk tolerances and beliefs, while with at least four agents and three states there are risk tolerances for which a nonempty open set of beliefs gives at least three equilibria. With three agents uniqueness holds on any probability space. With equal risk tolerances the equilibrium is unique for four agents; for five or more, uniqueness fails on finite state spaces with enough states. Uniqueness rests on positivity of the Jacobian determinant and a degree argument, for three agents with computer-assisted polynomial certificates; non-uniqueness rests on exact rational witnesses. Almost every belief with an equilibrium of negative index has an odd number, at least three, of equilibria. As belief disagreement is scaled up from zero, uniqueness cannot be lost before an equilibrium becomes degenerate."
+      "title": "Neural Network Programming Across Architectures and Modalities",
+      "url": "https://arxiv.org/abs/2612.46933",
+      "source": "arXiv 2612.46933",
+      "text": "A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming. A general mechanism for people to understand, extract, and invoke these functions directly has long been lacking. We propose a method for programming neural networks that uses techniques including unsupervised concept discovery and unpaired semantic alignment to help people understand a network's internal computations, construct new programs, and extend what the network can do. In robotics, a model trained only on individual skills used this method to perform two composite tasks unseen during training with a 94% success rate and no parameter updates. We discovered and invoked high-level functions within a world model, including one that determines whether a gripper is holding an object. When scenes changed, we used auxiliary visual observations to modify internal propositions, raising task success on LIBERO-Plus from 45.69% to 77.32%. In physical dynamics, simply combining a high-level function with binary search gave the model a new ability to compute the minimum force required to tip an object over. We also obtained promising results in audio, financial time series, and other domains. Building on these findings, we implemented NFunc, a neural network programming system that provides a common programming interface and runtime for describing, encapsulating, invoking, and composing neural functions. People can independently extract, invoke, and combine high-level functions within neural networks to give them capabilities beyond their training objectives. This opens a line of research into how AI capabilities can grow beyond increases in model scale."
     },
     {
-      "title": "When Does More Capital Make an Insurer Less Safe?",
-      "url": "https://arxiv.org/abs/2612.42938",
-      "source": "arXiv 2612.42938",
-      "text": "An insurer that receives more capital may go from paying every promised claim to defaulting as often as regulation allows. When can we rule out an intermediate choice without knowing buyers' preferences? Buyers choose coverage and pay a fixed multiple of what they expect to collect. As default becomes more likely, they may buy larger promises, but premium revenue always falls. We use this distinction to characterize when the switch is direct for all risk-averse populations with a tie at positive capital before the budget binds. In particular, if premiums at the limit exceed promises, some buyers can make an intermediate portfolio more profitable. Near the switch, tightening the limit can restore certain payment at arbitrarily small cost to shareholders. A small common loss can bring the switch forward even when each buyer's loss distribution stays the same."
+      "title": "A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift",
+      "url": "https://arxiv.org/abs/2612.46883",
+      "source": "arXiv 2612.46883",
+      "text": "Monitoring models are trained on some patients or machines and deployed on others. A detector should generalize to unseen subjects while still flagging classes that were absent from training. This paper evaluates whether representations from time-series foundation models support both requirements. A paired 2x2 protocol crosses subject shift (an unseen patient, person or machine) with class shift (an unknown class) for the same trained classifier, on six public datasets of electrocardiograms, human activity and bearing vibration. With a nearest-neighbor score and a threshold calibrated on seen subjects at a nominal false-alarm rate of 5%, frozen MantisV2 embeddings yield false-alarm rates on unseen subjects of 38% on one electrocardiogram dataset and up to 92% on bearings, but the effect is small on a second electrocardiogram dataset. Calibrating on held-out subjects lowers the mean false-alarm rates to between 3% and 9%, but no method then detects more than 26% of unknown-class samples on average. Compared with randomly initialized counterparts, pretraining leads to a significantly larger rise in false alarms in 8 of 18 comparisons and a significantly smaller one in none. Subtracting a short normal reference recording of each subject from its features yields no significant gain in the area under the ROC curve (AUROC) in any of 16 cases. Adding it to the training neighbors significantly improves AUROC in 7 of 16 cases, but not detection at the calibrated threshold. Detectors of unknown classes should therefore be evaluated on unseen subjects, with false-alarm and detection rates reported together."
     },
     {
-      "title": "Will the Ships Come Back? Hedging the Recovery Assumption at Contested Maritime Chokepoints",
-      "url": "https://arxiv.org/abs/2612.38648",
-      "source": "arXiv 2612.38648",
-      "text": "When traffic through a maritime chokepoint falls sharply, planners who depend on the passage must decide within days whether to plan for a return to normal. We ask how often that assumption is right and what it costs when it is wrong. Using daily satellite-derived transit counts for 28 chokepoints from January 2019 to September 2026, we identify 334 sharp first-week falls at 26 passages and follow each for a further 60 days. The median fall keeps 24% of its first-week depth, but 28% of falls keep at least half (95% interval 21-36%), against 6% in a noise-only placebo. We then compare day-seven scenario forecasts. Assuming recovery is accurate for most falls and very wrong for a few. An equal-weight pool of a recovery scenario and a hold scenario has no significantly different average score from recovery, but large errors fall from 5.4% to 0.6% of falls, and losses are significantly lower for planners who need dependable throughput. We prove that equal weights minimise a bound on worst-case regret between the two scenarios. A case study of the July 2026 Red Sea attacks shows a jump-diffusion and two versions of a time-series foundation model centred near pre-event traffic while observed traffic stayed 25% below it. There, a simple hold scenario and PHINN-2, a topology-conditioned generative forecasting model, both did better than the pool. The pool is therefore insurance and not a best forecast. For sustainment planning in contested waters, the recovery assumption should be stated, priced and hedged."
+      "title": "A kernel-based approach to clustering nonlinear functional time series",
+      "url": "https://arxiv.org/abs/2612.46839",
+      "source": "arXiv 2612.46839",
+      "text": "We propose a novel approach for clustering functional time series using the maximum mean discrepancy. The methodology is based on a dissimilarity measure that compares the joint distributions of lagged functional observations using a characteristic kernel defined on a suitable function space. An important advantage of the maximum mean discrepancy is its ability to detect arbitrary differences between probability distributions, making it particularly suitable for comparing functional time series with different marginal distributions and serial dependence structures. The proposed dissimilarity can capture differences in complex dynamics without assuming specific parametric models or relying on predefined dependence measures. By combining this dissimilarity with a K-medoids clustering algorithm, we aim to identify groups of functional time series sharing similar probabilistic properties. The performance of the proposed approach is compared with that of several competing methods through an extensive simulation study covering a broad range of functional time series models, including processes with nonlinear serial dependence, for which the proposed methodology exhibits particularly strong performance. Finally, the practical usefulness of the technique is illustrated through an application to financial functional time series."
     },
     {
-      "title": "Automatic Continuity and Reference Measures for Law-Invariant Functionals on C_b",
-      "url": "https://arxiv.org/abs/2612.37664",
-      "source": "arXiv 2612.37664",
-      "text": "We study monotonic $μ$-law-invariant functionals on ${\\rm C}_{\\rm b}(Ω)$, where $μ$ is an atomless Radon probability measure on a completely regular Hausdorff space $Ω$. We show that, under quasiconvexity, the Fatou property is equivalent to continuity from below and to lower semicontinuity with respect to the supremum norm, the $L^1(μ)$-seminorm or the mixed topology. Convex functionals satisfy all five conditions automatically and admit a dual representation over finite positive Radon measures. Even without quasiconvexity, the Fatou property holds if and only if there exists a monotonic $μ$-law-invariant extension to $L^\\infty(μ)$ that is continuous from below. Such an extension is unique and preserves convexity and quasiconvexity. In a second step, we prove that a norm lower semicontinuous functional admits a second atomless Radon reference probability precisely when it depends only on the $μ$-essential infimum and supremum of its argument. Under the Fatou property, this criterion reduces to dependence on the essential supremum alone. Finally, normalising the supremum of the lower supporting set or the infimum of the upper supporting set recovers the reference measure $μ$ whenever the corresponding bound exists and is nonzero."
+      "title": "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval",
+      "url": "https://arxiv.org/abs/2612.46667",
+      "source": "arXiv 2612.46667",
+      "text": "Industry codes miss most economically comparable companies: in US SEC filings, 66.5% of board-selected compensation peers and 56.4% of M&A fairness-opinion peers cross four-digit SIC boundaries. We introduce CompanySim, an open-weight 8B embedding model for comparable-company retrieval trained solely on public data: compensation peers, short and long company descriptions in English and German, and industry classifications. Fine-tuning on industry codes alone triggers what we call the Taxonomy Trap: classification rises, but cross-industry peer retrieval, German-English transfer, and market alignment fall below the base model. Joint training across all signals avoids this trade-off. On held-out US firms, CompanySim lifts compensation-peer NDCG@10 from 21.9% to 35.5% and beats Hoberg-Phillips ETNIC-3 and OpenAI's text-embedding-3-large on audited M&A peers, factor-adjusted return comovement, institutional co-holdings, and cross-sectional EV/Sales explanatory power. These retrospective market gains persist when peer labels are restricted to pre-2021 filings. Outside static public-filing networks, CompanySim generalizes to peer recovery and return comovement for post-2020 US IPOs and to German-language descriptions of private equity portfolio companies."
     },
     {
-      "title": "Spread Comparative Statics in Finite-Horizon Portfolio Choice with Constant Relative Risk Aversion and Consumption",
-      "url": "https://arxiv.org/abs/2612.37101",
-      "source": "arXiv 2612.37101",
-      "text": "We study how proportional transaction costs shape dynamic portfolio choice, intermediate consumption, and investor welfare over a finite horizon under constant relative risk aversion (CRRA). Marking stock at the bid price for sales and at the ask price for purchases reduces all trading frictions to the round-trip spread ratio (ask price divided by bid price), while intermediate consumption ties rebalancing incentives to continuation welfare. Unit relative risk aversion (unit elasticity of intertemporal substitution) splits the global comparative statics. As the spread ratio widens, investors with risk aversion above one tolerate a higher bid-valued risky share before selling, and their proportional welfare losses in bid units peak at an all-cash portfolio. Investors with risk aversion below one instead wait for a lower ask-valued risky share before buying, and their proportional losses in ask units fall most heavily on equity-heavy portfolios. Near logarithmic utility, where both orderings hold, any integrated departure from marginal-value monotonicity on the complementary side vanishes linearly in the distance to unit risk aversion, uniformly across spread ratios. Over a finite horizon, all-cash welfare falls strictly up to the last-buy cutoff, at and above which every portfolio attains its no-purchase value in bid units. Under leverage, however, the bid-adjusted sell trigger freezes strictly earlier while the ask-adjusted buy trigger remains finite and diverges in proportion to the reciprocal of the gap to the cutoff."
+      "title": "Evaluation of post hoc explanations: fusing fidelity, explainability and robustness",
+      "url": "https://arxiv.org/abs/2612.46405",
+      "source": "arXiv 2612.46405",
+      "text": "Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi-criteria evaluation that measures fidelity to the true explanation, explainability and robustness on one rank-based scale, as areas under rank graduation curves (AURGA, AURGE and AURGR), and compares all weightings of the three criteria with a mean-variance efficient frontier, as in Markowitz portfolio theory. The frontier shows, for any weighting a user may choose, which methods are worth considering and which are dominated, and a known truth shows what the truth-free criteria actually reward. We apply the approach to credit scoring, a high-risk use under the EU AI Act. Simulated loan portfolios with correlated predictors, look-alike features, nonlinear effects and interactions provide exact explanations; six models, from scorecards to gradient boosting and a neural network, are explained by seven methods: interventional and conditional SHAP, KernelSHAP, LIME, permutation importance, Shapley-Lorenz values and Rank Graduation Explainability. The three criteria are only weakly related, and the method that is best on one of them is best on their equally weighted combination in only 19-50% of cases. Interventional SHAP is the most faithful method and is efficient when fidelity weighs most; explainability favours methods that concentrate importance on few variables, more than the true explanation does; LIME is the most robust and is efficient for 75% of the weightings; KernelSHAP is never efficient. These conclusions hold for noise of 0.2 to 5 standard deviations. On public credit-card data, LIME and Shapley-Lorenz values lead the truth-free frontier. Explanation methods should be benchmarked on all criteria together, with fidelity to a known truth among them."
+    },
+    {
+      "title": "Multibranch Multifractal Spectra in Heterogeneous Time Series: A Cumulant-Based Analysis",
+      "url": "https://arxiv.org/abs/2612.46322",
+      "source": "arXiv 2612.46322",
+      "text": "The multifractal spectrum obtained from the Legendre transform in the measure-based formalism is concave and single-branched. In multifractal detrended fluctuation analysis (MFDFA), however, the spectrum can fold back on itself and become multibranched, since the generalized Hurst exponent is estimated over a finite range of scales. We examine how this behavior arises from changes in the distribution of local fluctuations with scale, using the cumulants of their logarithm. The scale dependence of the first few cumulants can account for turning points near the maximum of the spectrum. For a binomial cascade and a homogeneous self-affine time series, the cumulants vary linearly with the logarithm of scale, and the spectra are single-branched. In contrast, for a heterogeneous time series containing regions with different Hurst exponents, the cumulants vary nonlinearly with the logarithm of the scale. In addition, the spectrum becomes multibranched. Multibranch spectra are also observed in one-minute returns of the Nifty Bank index for windows containing periods of enhanced volatility. The corresponding low-order cumulant approximation reasonably reproduces the folded portions of these spectra."
+    },
+    {
+      "title": "Optimal ratcheting of dividends in a regime-switching Brownian risk model",
+      "url": "https://arxiv.org/abs/2612.46208",
+      "source": "arXiv 2612.46208",
+      "text": "We study the problem of optimal dividend payout strategies from a surplus process in a Markov-modulated Brownian risk model under the constraint that the dividend rate can never decrease. We identify the value function as the unique viscosity solution of a coupled system of Hamilton--Jacobi--Bellman equations. For finitely many admissible dividend rates, we prove that there are finitely many continuation and action bands at each rate and in each regime, and that the value functions are piecewise exponential polynomials. Furthermore, we show that the finite-grid solution converges uniformly to the value function for a continuous interval of admissible dividend rates, and we prove that the value function is continuously differentiable in the surplus variable, with a surplus derivative that depends continuously on both the surplus and the current dividend rate. The present paper extends earlier work in [H. Albrecher, P. Azcue, and N. Muler, SIAM J. Fin. Math. 13 (2022) pp. 657--701], and reveals that under Markov-modulation of the underlying surplus process the geometry of the continuation and action regions of optimal dividend strategy as well as the regularity of the value function across their boundaries can fundamentally change. In particular, in numerical examples we illustrate that continuation regions can exhibit isolated components, and that second surplus derivatives can fail to match across switching boundaries."
+    },
+    {
+      "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
+      "url": "https://arxiv.org/abs/2612.45895",
+      "source": "arXiv 2612.45895",
+      "text": "Healthcare claims fraud detection seeks to identify suspicious billing and prevent fraudulent payments. Graph-based methods capture relationships among healthcare entities, but anomaly scores alone do not provide interactive explanations, integrate billing statistics, time series, and policy text, or reveal recurring fraud patterns. We present ClaimPilot, an agentic system for auditable investigation of anomalous Medicare claims. The system builds a heterogeneous claims graph from public synthetic Medicare records and applies AHEAD and GAD-NR to identify anomalous entities. A large language model (LLM) agent coordinates four local explanation tools: detector attribution, statistical analysis, temporal analysis, and policy pattern mapping. Global concept rules summarize recurring detector behavior, while cross-view analysis checks whether complementary evidence supports a finding or suggests a legitimate explanation. Through natural-language conversations, domain experts can inspect supporting records and visualizations, test alternative explanations, and refine the investigation across multiple rounds. ClaimPilot assembles the findings into evidence-linked reports that help experts interpret anomalies and select claims for further review."
+    },
+    {
+      "title": "Regime-Aware Forecasting with Adaptive Conformal Prediction and Switch-Localization Uncertainty",
+      "url": "https://arxiv.org/abs/2612.45630",
+      "source": "arXiv 2612.45630",
+      "text": "Time series with regime switches pose a coupled inference problem: abrupt changes degrade forecasting performance, destabilize predictive uncertainty, and make regime boundaries uncertain. We introduce a unified regime-aware framework addressing forecasting, latent regime discovery, predictive uncertainty quantification, and switch-localization uncertainty. The framework uses a deep switching state-space model (DS$^3$M) as its forecasting backbone, whose discrete latent states jointly support nonlinear prediction and regime identification without a separate change-point detector. Its forecasts are combined with Aggregated Adaptive Conformal Inference (AgACI), which adapts to changes in the residual distribution while aggregating multiple adaptation rates to avoid manual tuning. To quantify uncertainty in regime boundaries, we introduce a switch-localization uncertainty layer that constructs candidate sets using Bayesian, conformal, bootstrap, and block-permutation procedures. We evaluate the framework on six datasets and through controlled synthetic experiments covering forecasting accuracy, regime recovery, predictive-interval calibration, and switch localization. DS$^3$M provides competitive forecasts and interpretable latent regime structure, while AgACI yields narrow intervals among well-calibrated methods without manual rate selection. The localization procedures reveal when regime boundaries are precisely identified and when heterogeneous changes lead to substantial localization uncertainty. These results highlight the importance of jointly assessing predictive and switch-localization uncertainty in nonlinear regime-switching time series."
+    },
+    {
+      "title": "Same Pairwise Distributions, Different Portfolio Tail Risk: Bounding Expected Shortfall and Valuing Complete Observations under Log-Concavity",
+      "url": "https://arxiv.org/abs/2612.45625",
+      "source": "arXiv 2612.45625",
+      "text": "Pairwise distributions of bounded losses determine the variance of a linear portfolio. We study when they also determine expected shortfall. On a compact cube of fixed dimension $d\\ge3$, assume the negative log density has curvature at least $κ\\ge0$. Given pair laws with consistent means and variances and positive definite covariance, nested finite programs recover in the limit all attainable shortfalls for any continuous loss. For a nonconstant linear loss and tail mass $0<q<1$, suppose one admissible density satisfies a stronger bound on an interior ball centered on its quantile plane. The pairs then identify expected shortfall exactly when at most two weights are nonzero. Otherwise an open interval of shortfalls is attainable at the same quantile. When every weight is nonzero, we derive and attain the local asymptotic minimax mean squared error from independent complete and partial observations near a product law with positive $C^2$ marginal densities and curvature uniformly above $κ$. The risk scales as $1/n$ for $n$ complete observations even with arbitrarily large partial samples. With unknown margins, shifting a small budget share from complete observations to one subset improves asymptotic precision exactly when its relative price is below the fraction of excess-loss variance it explains."
     }
   ]
 }
