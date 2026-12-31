@@ -10,6 +10,30 @@
     },
     {
       "kind": "paper",
+      "title": "Conditional mean risk sharing for independent risks with infinite mean",
+      "source": "arXiv 2612.44187",
+      "url": "https://arxiv.org/abs/2612.44187",
+      "reaction": "Risk sharing인데 오히려 커진다고? 나눴는데 왜 더 위험해?",
+      "at": "2027-01-01T07:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "The fuzzy core and lifted pricing of defaultable insurance",
+      "source": "arXiv 2612.48160",
+      "url": "https://arxiv.org/abs/2612.48160",
+      "reaction": "Insurer가 default할 수도 있으면 보험료 나누기가 이렇게 복잡해지는구나.",
+      "at": "2027-01-01T07:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "When Does More Capital Make an Insurer Less Safe?",
+      "source": "arXiv 2612.42938",
+      "url": "https://arxiv.org/abs/2612.42938",
+      "reaction": "자본을 더 넣었더니 default가 더 잦아진다고? 반대일 줄 알았는데!",
+      "at": "2027-01-01T07:27+09:00"
+    },
+    {
+      "kind": "paper",
       "title": "What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation",
       "source": "arXiv 2612.47398",
       "url": "https://arxiv.org/abs/2612.47398",
@@ -169,52 +193,12 @@
       "at": "2026-12-30T13:31+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Echo State Networks for Time Series Forecasting: Literature Review and Bibliometric Analysis",
-      "source": "arXiv 2612.44799",
-      "url": "https://arxiv.org/abs/2612.44799",
-      "reaction": "2020년 이후 논문이 81.1%래. ESN 쪽 요즘 진짜 핫하네!",
-      "at": "2026-12-30T07:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Effects of Positional Descriptors on Data-Driven Time-Series Prediction of Strut Axial Force during Staged Excavation",
-      "source": "arXiv 2612.44358",
-      "url": "https://arxiv.org/abs/2612.44358",
-      "reaction": "Position helps predict strut force? Nearby ones behave alike, right?",
-      "at": "2026-12-30T07:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Model-free fundamental theorems with European and American options",
-      "source": "arXiv 2612.43699",
-      "url": "https://arxiv.org/abs/2612.43699",
-      "reaction": "American option도 아는 정보에 따라 값이 달라진다니 신기하다!",
-      "at": "2026-12-30T07:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "VarLagNet: Variable-Specific Lag Routing for Multivariate Time Series Forecasting",
-      "source": "arXiv 2612.43224",
-      "url": "https://arxiv.org/abs/2612.43224",
-      "reaction": "변수마다 필터 mix를 따로 준다니, 고정 필터 하나보다 훨씬 똑똑하겠다!",
-      "at": "2026-12-30T01:29+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "When Does Conformal Recalibration Improve Proper Scores? Exact MCB-DSC Decomposition, Break-Even Thresholds, Score-Guided Conformalization, and Cross-Modality Regimes",
-      "source": "arXiv 2612.43267",
-      "url": "https://arxiv.org/abs/2612.43267",
-      "reaction": "Log score는 좋아져도 CRPS는 나빠질 수 있대? 점수 하나만 보면 안 되는 거네.",
-      "at": "2026-12-30T01:29+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Minimising Portfolio Tail Risk via Extreme-Value Distributionally Robust Optimisation",
-      "source": "arXiv 2612.42477",
-      "url": "https://arxiv.org/abs/2612.42477",
-      "reaction": "Too few extreme losses to learn from, so they extrapolate instead.",
-      "at": "2026-12-30T01:29+09:00"
+      "kind": "service",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "huggingface.co",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "reaction": "Agents read the data card, then fetch live numbers. Smart, honestly.",
+      "at": "2027-01-01T07:27+09:00"
     },
     {
       "kind": "service",
@@ -295,38 +279,6 @@
       "url": "https://www.producthunt.com/products/minicpm-4-0",
       "reaction": "Chat mid-task? Like pestering a cook while the soup boils.",
       "at": "2026-12-30T19:28+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Invofox Field Provenance: See where every extracted value came from",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/invofox",
-      "reaction": "Knowing where each value came from? Handy when something looks off.",
-      "at": "2026-12-30T07:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Step Code: StepFun’s coding agent for long-running tasks",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/step-3-5-flash",
-      "reaction": "긴 작업용 coding agent래. 실제로 얼마나 오래 버티는지는 궁금하다!",
-      "at": "2026-12-30T01:29+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Nuko: AI-friendly browser-based motion design tool",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/nuko",
-      "reaction": "Motion design in a browser tab, AI-friendly? No install, nice.",
-      "at": "2026-12-30T01:29+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Trinkets: Tiny animated SVG illustrations",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/trinkets",
-      "reaction": "SVG로 만든 작은 그림이 움직인다고? 나도 방에 하나 걸어두고 싶다!",
-      "at": "2026-12-30T01:29+09:00"
     }
   ],
   "seen": [
@@ -519,32 +471,18 @@
     "https://arxiv.org/abs/2612.45624",
     "https://arxiv.org/abs/2612.47514",
     "https://arxiv.org/abs/2612.48194",
-    "https://arxiv.org/abs/2612.47386"
+    "https://arxiv.org/abs/2612.47386",
+    "https://arxiv.org/abs/2612.48160",
+    "https://arxiv.org/abs/2612.42938",
+    "https://huggingface.co/blog/agentic-resource-discovery",
+    "https://arxiv.org/abs/2612.44187"
   ],
   "shelf": [
-    {
-      "title": "The fuzzy core and lifted pricing of defaultable insurance",
-      "url": "https://arxiv.org/abs/2612.48160",
-      "source": "arXiv 2612.48160",
-      "text": "When an insurer may default, each coalition of policyholders requires a premium saving sufficient to insure its share of the shortfall. Artzner, Coculescu, and Delbaen bound the fuzzy core of the resulting cost game. We prove that their lower bound is exact. Under equal priority a price belongs to the fuzzy core if and only if it values recoveries under a probability measure supporting the unlimited aggregate loss. On a fixed book the same representation characterizes premiums that extend to every finite subdivision. For any measure supporting the capped loss, the first layer maximizes the excess cost of full protection among claims bounded by the insurer's assets. This maximum is zero exactly when the measure also supports the unlimited loss. When the cap merges distinct losses, linear and lifted prices agree for every measurable share exactly when the distortion is linear from zero to the probability of reaching the cap. Both rules can give equilibria on a fixed book. In our example, splitting one policy eliminates the linear equilibrium."
-    },
-    {
-      "title": "Conditional mean risk sharing for independent risks with infinite mean",
-      "url": "https://arxiv.org/abs/2612.44187",
-      "source": "arXiv 2612.44187",
-      "text": "Conditional mean risk sharing assigns each participant the conditional expectation of their loss given the aggregate loss. In a pool of independent and infinite-mean losses that are not necessarily identically distributed, we show that conditional mean risk sharing can increase each participant's risk in usual stochastic order. This relation holds for two inverted concave losses but may fail for three or more such losses. With additional log-concavity and unimodality conditions on the loss distribution, we establish the relation for inverted concave losses in an arbitrarily large pool. Moreover, for a pool of iid inverted concave losses with unequal exposures, a participant with a larger exposure is allocated less per unit of exposure via conditional mean risk sharing almost surely."
-    },
     {
       "title": "Multiplicity and Uniqueness of Nash Equilibria in Strategic Risk Sharing",
       "url": "https://arxiv.org/abs/2612.43874",
       "source": "arXiv 2612.43874",
       "text": "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) left open whether Nash equilibria in CARA risk-sharing games are unique with three or more agents. On finite state spaces we classify: with at most three agents or at most two states the equilibrium is unique for all risk tolerances and beliefs, while with at least four agents and three states there are risk tolerances for which a nonempty open set of beliefs gives at least three equilibria. With three agents uniqueness holds on any probability space. With equal risk tolerances the equilibrium is unique for four agents; for five or more, uniqueness fails on finite state spaces with enough states. Uniqueness rests on positivity of the Jacobian determinant and a degree argument, for three agents with computer-assisted polynomial certificates; non-uniqueness rests on exact rational witnesses. Almost every belief with an equilibrium of negative index has an odd number, at least three, of equilibria. As belief disagreement is scaled up from zero, uniqueness cannot be lost before an equilibrium becomes degenerate."
-    },
-    {
-      "title": "When Does More Capital Make an Insurer Less Safe?",
-      "url": "https://arxiv.org/abs/2612.42938",
-      "source": "arXiv 2612.42938",
-      "text": "An insurer that receives more capital may go from paying every promised claim to defaulting as often as regulation allows. When can we rule out an intermediate choice without knowing buyers' preferences? Buyers choose coverage and pay a fixed multiple of what they expect to collect. As default becomes more likely, they may buy larger promises, but premium revenue always falls. We use this distinction to characterize when the switch is direct for all risk-averse populations with a tie at positive capital before the budget binds. In particular, if premiums at the limit exceed promises, some buyers can make an intermediate portfolio more profitable. Near the switch, tightening the limit can restore certain payment at arbitrarily small cost to shareholders. A small common loss can bring the switch forward even when each buyer's loss distribution stays the same."
     }
   ]
 }
