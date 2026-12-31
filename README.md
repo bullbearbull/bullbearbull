@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.43267">
+<a href="https://arxiv.org/abs/2612.42063">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/tesser-2">Tesser&#58; A cloud machine for every coding agent and worktree</a> · <a href="https://arxiv.org/abs/2612.43267">When Does Conformal Recalibration Improve Proper Scores? Ex…</a></sub>
+<sub><a href="https://www.producthunt.com/products/workflou">workflou&#58; AI wrote your app. Now see how it works.</a> · <a href="https://arxiv.org/abs/2612.42063">From 1D to 4D&#58; A Unified Sequence Prediction Framework with…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
