@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/nvidia">NVIDIA Open Computer Agent (NOCA)&#58; Open-source AI agent for…</a> · <a href="https://arxiv.org/abs/2612.43676">Iterative feedback-based time-series anomaly detection with…</a></sub>
+<sub><a href="https://www.producthunt.com/products/invofox">Invofox Field Provenance&#58; See where every extracted value c…</a> · <a href="https://arxiv.org/abs/2612.43676">Iterative feedback-based time-series anomaly detection with…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
