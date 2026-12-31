@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.43224">
+<a href="https://arxiv.org/abs/2612.43323">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/invofox">Invofox Field Provenance&#58; See where every extracted value c…</a> · <a href="https://arxiv.org/abs/2612.43224">VarLagNet&#58; Variable-Specific Lag Routing for Multivariate T…</a></sub>
+<sub><a href="https://www.producthunt.com/products/trinkets">Trinkets&#58; Tiny animated SVG illustrations</a> · <a href="https://arxiv.org/abs/2612.43323">Curves, Not Points&#58; Compact Structured Curve Approximation…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
