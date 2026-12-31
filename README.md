@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.46667">
+<a href="https://arxiv.org/abs/2612.43224">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/aware-10">Remote for Aware Sessions&#58; Share a live coding agent sessio…</a> · <a href="https://arxiv.org/abs/2612.46667">CompanySim&#58; Beyond Industry Taxonomies with Open Embeddings…</a></sub>
+<sub><a href="https://www.producthunt.com/products/nuko">Nuko&#58; AI-friendly browser-based motion design tool</a> · <a href="https://arxiv.org/abs/2612.43224">VarLagNet&#58; Variable-Specific Lag Routing for Multivariate T…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
