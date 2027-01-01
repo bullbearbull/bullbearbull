@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.46322">
+<a href="https://arxiv.org/abs/2612.42938">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/workflou">workflou&#58; AI wrote your app. Now see how it works.</a> · <a href="https://arxiv.org/abs/2612.46322">Multibranch Multifractal Spectra in Heterogeneous Time Seri…</a></sub>
+<sub><a href="https://www.producthunt.com/products/meta">ActionMeshV2 by Meta&#58; Turn a video into a moving 3D model</a> · <a href="https://arxiv.org/abs/2612.42938">When Does More Capital Make an Insurer Less Safe?</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)

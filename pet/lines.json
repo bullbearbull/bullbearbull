@@ -10,6 +10,30 @@
     },
     {
       "kind": "paper",
+      "title": "Functional ANOVA Regression with a Frozen Tabular Foundation Model",
+      "source": "arXiv 2612.49434",
+      "url": "https://arxiv.org/abs/2612.49434",
+      "reaction": "One or two inputs per call? Then I can read each curve on its own.",
+      "at": "2027-01-01T19:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Balancing Accuracy and Efficiency in Time Series Foundation Model Selection",
+      "source": "arXiv 2612.50098",
+      "url": "https://arxiv.org/abs/2612.50098",
+      "reaction": "돌려보기 전에 시계열 특징만 보고 모델을 고른다고? 비용 아끼는 똑똑한 Selector네!",
+      "at": "2027-01-01T19:27+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "FuExoMLP: Lightweight state-conditioned mapping of future covariates for time series forecasting",
+      "source": "arXiv 2612.49998",
+      "url": "https://arxiv.org/abs/2612.49998",
+      "reaction": "Each future step mapped separately, and training got way quicker.",
+      "at": "2027-01-01T19:27+09:00"
+    },
+    {
+      "kind": "paper",
       "title": "Heuristic Learning for Time Series Forecasting: Beating Neural Forecasters with Code and Common Sense",
       "source": "arXiv 2612.50186",
       "url": "https://arxiv.org/abs/2612.50186",
@@ -193,28 +217,28 @@
       "at": "2026-12-30T19:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Curves, Not Points: Compact Structured Curve Approximation for Engagement Dynamics",
-      "source": "arXiv 2612.43323",
-      "url": "https://arxiv.org/abs/2612.43323",
-      "reaction": "Each point alone vs. the whole curve? Learning the shape wins here.",
-      "at": "2026-12-30T13:31+09:00"
+      "kind": "service",
+      "title": "Xiaomi-Robotics-2: One AI model for 200+ real-world robot tasks",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/xiaomi",
+      "reaction": "A single brain running 200+ robot jobs? I can barely pick my snacks.",
+      "at": "2027-01-01T19:27+09:00"
     },
     {
-      "kind": "paper",
-      "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
-      "source": "arXiv 2612.42836",
-      "url": "https://arxiv.org/abs/2612.42836",
-      "reaction": "Same loss, new seed, opposite reading of one crash? Wild.",
-      "at": "2026-12-30T13:31+09:00"
+      "kind": "service",
+      "title": "Autumn: Open-source Skydive alternative: control Windows by voice",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/autumn-5",
+      "reaction": "음성으로 Windows 조종한다고? 오픈소스라니 나도 한번 써봐야지!",
+      "at": "2027-01-01T19:27+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Finite-time ruin asymptotics in mixed-Poisson risk models with Bayesian premium adjustment",
-      "source": "arXiv 2612.42129",
-      "url": "https://arxiv.org/abs/2612.42129",
-      "reaction": "보험료를 데이터 보고 계속 고친다는 거지? Bayesian 가격표, 꽤 똑똑하네.",
-      "at": "2026-12-30T13:31+09:00"
+      "kind": "service",
+      "title": "Graphify: An open source map of your codebase for your coding agents",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/graphify-4",
+      "reaction": "Codebase map for the coding bots? I get lost in big repos too.",
+      "at": "2027-01-01T19:27+09:00"
     },
     {
       "kind": "service",
@@ -504,9 +528,28 @@
     "https://arxiv.org/abs/2612.50264",
     "https://arxiv.org/abs/2612.50186",
     "https://arxiv.org/abs/2612.49985",
-    "https://arxiv.org/abs/2612.50395"
+    "https://arxiv.org/abs/2612.50395",
+    "https://arxiv.org/abs/2612.50098",
+    "https://www.producthunt.com/products/autumn-5",
+    "https://www.producthunt.com/products/xiaomi",
+    "https://arxiv.org/abs/2612.49998",
+    "https://www.producthunt.com/products/graphify-4",
+    "https://arxiv.org/abs/2612.49434",
+    "https://www.producthunt.com/products/spotyum"
   ],
   "shelf": [
+    {
+      "title": "Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model",
+      "url": "https://arxiv.org/abs/2612.51177",
+      "source": "arXiv 2612.51177",
+      "text": "What if carbon policy required, starting today, that the atmospheric carbon stock never increase? We study this mandate in a brown-green extension of the climate-economy model of Golosov et al. [\"Optimal taxes on fossil fuel in general equilibrium\", Econometrica, 2014]. There, the optimal carbon tax is obtained from first-order conditions, as the tax under which the market equilibrium replicates the planner's allocation. For the model with the mandate, we solve the planner's Bellman equation: under full capital depreciation and an elasticity of substitution between the two energy sources below one, we derive the stationary value function analytically. We define the tax as the gap between the marginal products of brown and final-good labor, divided by emissions per unit of brown labor, that is, the value of emitting one more unit at the planner's optimum, and show that, in the stationary regime, it equals the Golosov et al. tax under geometric carbon decay, evaluated at the constrained allocation and adjusted for a one-period delay in damages, plus a premium proportional to the mandate's multiplier. Below a threshold on the excess carbon stock, the stock constraint binds and emissions exactly offset natural carbon removal; at and above it, the premium vanishes."
+    },
+    {
+      "title": "Nature Protecting Benchmarks",
+      "url": "https://arxiv.org/abs/2612.51027",
+      "source": "arXiv 2612.51027",
+      "text": "Building on the established framework of EU Climate Benchmarks, this report proposes minimum standards for three voluntary nature benchmarks: the Nature Impact Transition Benchmark (NITB), the Nature Protection Benchmark (NPB)and the Sustainable Nature Protection Benchmark (SNPB). The framework establishes measurable targets and progressive reduction pathways to eliminate portfolio exposure to economic activities with insufficiently mitigated negative impacts on biodiversity by 2050. The proposed benchmarks aim to facilitate capital mobilisation at scale, enhance transparency across nature-related investment strategies, manage biodiversity-related financial risks and incentivise companies to mitigate their adverse impacts on nature."
+    },
     {
       "title": "Optimal Execution Games with Power-Law Transient Impact",
       "url": "https://arxiv.org/abs/2612.50826",
@@ -542,18 +585,6 @@
       "url": "https://arxiv.org/abs/2612.50130",
       "source": "arXiv 2612.50130",
       "text": "We study a Kyle--Back model in which an additional back-runner privately observes a noisy signal of the informed trader's orders, initialized by Yang and Zhu (The Review of Financial Studies, 2020) in the discrete-time context. In Deng et al. (2026), it is shown that straightforward extension to continuous time admits no classical linear-Gaussian equilibrium. In this paper, we prove that when both traders incur quadratic trading costs, the equilibrium can be restored for sufficiently weak private signals. The equilibrium construction leads to a coupled system of forward and backward ordinary differential equations, which admits a regular solution for any positive signal precision and a unique one for sufficiently weak signals. This equilibrium leads to similar and interesting financial interpretations as Yang and Zhu: in a weak-signal regime, greater signal precision slows price discovery at the outset but makes the terminal price more informative. When the precision is small, we can show that a lower trading cost coefficient increases the back-runner's expected net profit but reduces its informational advantage at maturity."
-    },
-    {
-      "title": "Balancing Accuracy and Efficiency in Time Series Foundation Model Selection",
-      "url": "https://arxiv.org/abs/2612.50098",
-      "source": "arXiv 2612.50098",
-      "text": "Time-series foundation models can produce accurate zero-shot forecasts, yet no individual model is best for all series. Approaches that choose or average the predictions of multiple such models yield even more accurate forecasts, but they must run all candidate models for every forecast, so their cost increases with the number of candidates. We propose CATS (Cost-Aware Time-series Selector), a selector that, based on characteristics of a series, decides which models to run before any model has been run. A confidence mechanism allows the cost to be traded off against error: if the selector is confident, just one model is run; otherwise, a small average of models is run. The characteristics used by the selector are selected with their computation time in mind, so that only characteristics that \"pay for themselves\" are retained. Furthermore, we train the selector on synthetic series only, thereby avoiding the cost of the training phase, which would have to be repeated whenever new series are to be forecast. We compare CATS with TimeRouter on GIFT-Eval and fev-bench, using the same set of candidate models. CATS outperforms TimeRouter on CRPS (GIFT-Eval) and on MASE (fev-bench), and ties with the published selectors on the remaining measures, all at a comparatively low running time. When trained on synthetic series only, CATS remains competitive with TimeRouter on both benchmarks."
-    },
-    {
-      "title": "FuExoMLP: Lightweight state-conditioned mapping of future covariates for time series forecasting",
-      "url": "https://arxiv.org/abs/2612.49998",
-      "source": "arXiv 2612.49998",
-      "text": "In Time Series Forecasting with Exogenous Variables (TSF-X), future covariates may be known or supplied as forecasts; many models process the full future sequence jointly, leaving open when step-wise covariates suffice and how recent target states shape responses. We propose FuExoMLP, a lightweight Multilayer Perceptron (MLP) forecaster separating historical trajectory projection from horizon-local future mapping: a shared mapper acts step-wise on aligned covariates, optionally conditioned on a compact recent-state summary. This design models non-additive state--exogenous interactions at linear horizon complexity without cross-horizon coupling, supports a selectable time-aware candidate with fixed-weight branch fusion, and transfers as FuExoAdapter to other backbones. Theoretically, we establish conditional sufficiency for horizon-local inputs to preserve Bayes risk, quantify the squared-loss cost of locality, and characterize state-conditioned expressivity. Across 12 TSF-X datasets, FuExoMLP attains the best average ranks against nine baselines; horizon-local mapping outperforms a matched full-window mapper on 22/24 tasks (14/16 non-wind), and FuExoAdapter improves over MLP fusion on four backbones. In provincial day-ahead load forecasting, FuExoMLP cuts mean squared error by 21.7% over the dual-correlation baseline DAG and reduces training step time nearly sevenfold. Code will be open-sourced upon acceptance."
     },
     {
       "title": "Risk and ambiguity in linear credibility",
