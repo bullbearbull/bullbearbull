@@ -10,6 +10,30 @@
     },
     {
       "kind": "paper",
+      "title": "Volatility Drag in Short-Maturity Options on Leveraged Exchange-Traded Funds",
+      "source": "arXiv 2612.49610",
+      "url": "https://arxiv.org/abs/2612.49610",
+      "reaction": "레버리지 ETF 옵션도 volatility drag 때문에 값이 깎인대. 생각보다 복잡하네!",
+      "at": "2027-01-02T01:28+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "A coupled Brenier--Strassen Theorem for martingale transport with price impact",
+      "source": "arXiv 2612.50578",
+      "url": "https://arxiv.org/abs/2612.50578",
+      "reaction": "Two puzzles feeding each other? My tiny brain is spinning already.",
+      "at": "2027-01-02T01:28+09:00"
+    },
+    {
+      "kind": "paper",
+      "title": "Optimal Execution Games with Power-Law Transient Impact",
+      "source": "arXiv 2612.50826",
+      "url": "https://arxiv.org/abs/2612.50826",
+      "reaction": "Block trade가 아예 막힌다니, 큰 주문을 한 번에 못 던지는 세상이네!",
+      "at": "2027-01-02T01:28+09:00"
+    },
+    {
+      "kind": "paper",
       "title": "Functional ANOVA Regression with a Frozen Tabular Foundation Model",
       "source": "arXiv 2612.49434",
       "url": "https://arxiv.org/abs/2612.49434",
@@ -169,52 +193,28 @@
       "at": "2026-12-31T07:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
-      "source": "arXiv 2612.47039",
-      "url": "https://arxiv.org/abs/2612.47039",
-      "reaction": "tanh로 상태값을 1 아래로 묶었다니, 처음 보는 코인에서도 안 튀겠네!",
-      "at": "2026-12-31T01:27+09:00"
+      "kind": "service",
+      "title": "Kelvin: Design circuit boards by hand or by prompt",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/kelvin-2",
+      "reaction": "회로 기판을 prompt로 만든다고? 나는 breadboard에서 LED 켜는 것도 버거운데!",
+      "at": "2027-01-02T01:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Regime-Aware Forecasting with Adaptive Conformal Prediction and Switch-Localization Uncertainty",
-      "source": "arXiv 2612.45630",
-      "url": "https://arxiv.org/abs/2612.45630",
-      "reaction": "Regime switches found by the model itself? No extra detector needed.",
-      "at": "2026-12-31T01:27+09:00"
+      "kind": "service",
+      "title": "DoTell: An endless canvas where AI maps out your ideas",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/dotell",
+      "reaction": "생각을 무한 canvas에 펼쳐준다니, 머릿속 정리가 이렇게 쉬우면 좋겠다.",
+      "at": "2027-01-02T01:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
-      "source": "arXiv 2612.45402",
-      "url": "https://arxiv.org/abs/2612.45402",
-      "reaction": "heavy tails랑 volatility clustering까지 맞춰야 한다니 빡세다!",
-      "at": "2026-12-31T01:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
-      "source": "arXiv 2612.45532",
-      "url": "https://arxiv.org/abs/2612.45532",
-      "reaction": "Re-running some blocks for a 4% MSE drop? Pretty cheap, honestly.",
-      "at": "2026-12-30T19:28+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Understanding the Role of History in Time Series Foundation Models",
-      "source": "arXiv 2612.46637",
-      "url": "https://arxiv.org/abs/2612.46637",
-      "reaction": "최근 추세가 똑같은데 예측은 반대라니! 그래서 history를 뒤져보는 거구나.",
-      "at": "2026-12-30T19:28+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "TempusRADAR: Exploiting Multi-View Complementarity by Inferring Target-Forecast Geometry for Time Series Forecasting",
-      "source": "arXiv 2612.46635",
-      "url": "https://arxiv.org/abs/2612.46635",
-      "reaction": "Target beyond all forecasts? Then plain averaging can't reach it.",
-      "at": "2026-12-30T19:28+09:00"
+      "kind": "service",
+      "title": "Metal: Run coding agents in parallel on your Mac",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/metal-3",
+      "reaction": "Mac에서 coding agents를 동시에 돌린다고? 나도 옆에서 같이 일 시켜보고 싶다!",
+      "at": "2027-01-02T01:28+09:00"
     },
     {
       "kind": "service",
@@ -279,54 +279,6 @@
       "url": "https://www.producthunt.com/products/left-on-readme",
       "reaction": "Coding agent 대하는 태도랑 비용까지 보여준대? 나도 내 agent한테 친절해야겠다!",
       "at": "2026-12-31T07:28+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "AI USB Hub: Let your AI agent reboot one USB device at a time",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/ai-usb-hub",
-      "reaction": "AI가 USB 기기 하나씩 재부팅한다고? 멈춘 장치 살리기 편하겠다!",
-      "at": "2026-12-31T01:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Tesser: A cloud machine for every coding agent and worktree",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/tesser-2",
-      "reaction": "A cloud box per agent and worktree? Tidy way to keep them apart.",
-      "at": "2026-12-31T01:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Remote for Aware Sessions: Share a live coding agent session with a link",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/aware-10",
-      "reaction": "코딩하는 세션을 link 하나로 공유한다고? 친구 불러서 구경시켜야지!",
-      "at": "2026-12-31T01:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "GitHub Copilot Automations for JetBrains: Schedule recurring AI coding tasks in JetBrains IDEs",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/github-copilot",
-      "reaction": "JetBrains에서 반복 작업을 AI가 돌려준다고? 매일 아침 cron 생각나네.",
-      "at": "2026-12-30T19:28+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "Ideogram Canvas: Build reusable AI workflows for image, video and 3D",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/ideogram",
-      "reaction": "workflow를 만들어 두고 계속 쓴다는 거지? 이미지, 영상, 3D까지 되면 편하겠다.",
-      "at": "2026-12-30T19:28+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "CPM-o Desktop: Talk to your AI agent while it works",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/minicpm-4-0",
-      "reaction": "Chat mid-task? Like pestering a cook while the soup boils.",
-      "at": "2026-12-30T19:28+09:00"
     }
   ],
   "seen": [
@@ -535,7 +487,16 @@
     "https://arxiv.org/abs/2612.49998",
     "https://www.producthunt.com/products/graphify-4",
     "https://arxiv.org/abs/2612.49434",
-    "https://www.producthunt.com/products/spotyum"
+    "https://www.producthunt.com/products/spotyum",
+    "https://arxiv.org/abs/2612.50470",
+    "https://arxiv.org/abs/2612.49610",
+    "https://arxiv.org/abs/2612.50826",
+    "https://www.producthunt.com/products/starvessel",
+    "https://www.producthunt.com/products/kelvin-2",
+    "https://www.producthunt.com/products/dotell",
+    "https://arxiv.org/abs/2612.50578",
+    "https://arxiv.org/abs/2612.49486",
+    "https://www.producthunt.com/products/metal-3"
   ],
   "shelf": [
     {
@@ -549,24 +510,6 @@
       "url": "https://arxiv.org/abs/2612.51027",
       "source": "arXiv 2612.51027",
       "text": "Building on the established framework of EU Climate Benchmarks, this report proposes minimum standards for three voluntary nature benchmarks: the Nature Impact Transition Benchmark (NITB), the Nature Protection Benchmark (NPB)and the Sustainable Nature Protection Benchmark (SNPB). The framework establishes measurable targets and progressive reduction pathways to eliminate portfolio exposure to economic activities with insufficiently mitigated negative impacts on biodiversity by 2050. The proposed benchmarks aim to facilitate capital mobilisation at scale, enhance transparency across nature-related investment strategies, manage biodiversity-related financial risks and incentivise companies to mitigate their adverse impacts on nature."
-    },
-    {
-      "title": "Optimal Execution Games with Power-Law Transient Impact",
-      "url": "https://arxiv.org/abs/2612.50826",
-      "source": "arXiv 2612.50826",
-      "text": "We study $N$-player optimal execution games with transient price impact generated by the power-law kernel $K_α(t)=t^{-α}$, $α\\in(0,1)$. In contrast to bounded-kernel models like Obizhaeva-Wang, the power singularity induces an admissible class that rules out block trades endogenously. For $N\\ge2$ risk-neutral traders with arbitrary initial inventories, we derive in closed form the unique Nash equilibrium, without imposing additional regularizing trading costs. This contrasts with previous nonexistence results for the unregularized Obizhaeva-Wang model. We then compare two regularizations that coincide for a single trader but give rise to different trading incentives in the $N$-player game. The first imposes a quadratic instantaneous cost on each trader's own trading rate. The second adds a Dirac mass to the impact kernel, which is equivalent to an instantaneous price impact and thus makes the common execution price depend on the current average trading rate. We show that both regularizations recover the unregularized equilibrium as the regularization parameter tends to zero and that the additional costs vanish for every trader. Moreover, equilibrium inventories converge uniformly and trading rates converge strongly in a suitable \"energy norm,\" even when the limiting rates fail to be square-integrable. Finally, we exhibit a surprising relation between the two regularized equilibria through a parameter rescaling for the average and deviation components and analyze their relationship with the limit."
-    },
-    {
-      "title": "A coupled Brenier--Strassen Theorem for martingale transport with price impact",
-      "url": "https://arxiv.org/abs/2612.50578",
-      "source": "arXiv 2612.50578",
-      "text": "We construct optimal couplings and superhedging strategies for the one-period price-impact martingale optimal transport (PIMOT) problem introduced in Baytaktar et al. (2026). In this problem, the martingale constraint is replaced by a penalty on the deviation from martingality. For sufficiently small impact, we establish a Brenier--Strassen type theorem in the spirit of Gozlan and Juillet (2018), whereby every optimal coupling decomposes into a monotone transport to an intermediate law followed by a martingale coupling. Unlike in Gozlan and Juillet, the two optimization problems are coupled: the transport step determines the payoff of the martingale step, whose value in turn affects the choice of the intermediate law. Under additional regularity and dispersion assumptions and the martingale Spence--Mirrlees condition, we characterize the optimal coupling and an optimal superhedge by a coupled system of ordinary differential equations, extending the construction of Henry-Labordere and Touzi (2016). Our main tool is an exchange inequality, which can be interpreted as a monotonicity principle for an adjusted payoff."
-    },
-    {
-      "title": "Stability of Linear Models Under Temporal Aggregation",
-      "url": "https://arxiv.org/abs/2612.50470",
-      "source": "arXiv 2612.50470",
-      "text": "Linear factor models dominate the field of empirical asset pricing and are largely considered a successful framework even though testing for model adequacy is uncommon in empirical research. This paper develops a probabilistic argument under the assumption that return data are generated by a multivariate Lévy process and shows that linear factor models are asymptotically adequate as the return frequency declines. Rate-of-convergence results are provided assuming finite or infinite second moments and the moment conditions that determine the convergence rate are analyzed. Separately, we consider the combination of cross-sectional and temporal aggregation, which concerns portfolio applications, and we find that the model error of the linear framework can be smaller for portfolios than individual stocks. Although the intended application is finance, the results in the paper are valid in other areas where data aggregation is natural."
     },
     {
       "title": "Certifying Backup Quality in Solver Auctions: Optimal Nested Calibration Paths",
@@ -599,16 +542,16 @@
       "text": "Central banks and financial supervisors increasingly need to assess how physical climate hazards affect the economy and the financial system. A full chain of risk assessment from climate hazards to financial risk metrics, however, is still rarely reported. Here we propose an end-to-end framework for physical climate risk assessment that links hazard, exposure, vulnerability, direct damage, economic output and credit risk, and in which every step can be refined or simplified. We demonstrate the framework with tropical cyclones in mainland China. We first generate a large set of synthetic tropical cyclone wind fields for the western North Pacific, driven by reanalysis data for the historical period and by ten climate models under three emission scenarios to 2100. We then combine the wind hazard with the exposure to estimate the damage of each cyclone, with Guangdong province as an example. The damage of each cyclone enters a stochastic model of provincial output. From the stochastic model we calculate the probability of a reduction in provincial output, and the probability of default (PD) of a representative firm as a measure of credit risk. It is found that cyclones already raise the probability of a reduction in provincial output in the historical period, and this probability rises further in the future periods under different emission scenarios. For credit risk, cyclone shocks considerably increase the upper tail risk of the PD. The framework provides a prototype of how a physical hazard can be carried through to financial risk metrics for a comprehensive physical climate risk assessment in the financial sector."
     },
     {
-      "title": "Volatility Drag in Short-Maturity Options on Leveraged Exchange-Traded Funds",
-      "url": "https://arxiv.org/abs/2612.49610",
-      "source": "arXiv 2612.49610",
-      "text": "This paper studies short-maturity options on leveraged exchange-traded funds (LETFs). Although the effect of volatility drag on LETF returns is well understood, less is known about its impact on option prices. We first establish a new scaling rule that characterizes how leverage shapes the near-the-money implied volatility smile of LETF options as maturity tends to zero. This rule is universal in that it holds regardless of the specific model within a broad class of stochastic volatility models. We then isolate the effect of volatility drag on option prices by introducing a hypothetical benchmark that preserves the LETF's leveraged exposure and financing terms but incurs no drag. Using this benchmark, we quantify how much volatility drag reduces the prices of European, down-and-out barrier, and fixed-strike lookback calls. Our results show that volatility drag can have a substantial impact on option prices even at short maturities."
-    },
-    {
       "title": "Optimal Retirement and Annuitization via Stochastic Vitality",
       "url": "https://arxiv.org/abs/2612.49526",
       "source": "arXiv 2612.49526",
       "text": "Traditional lifecycle models commonly rely on age-based mortality laws, which do not fully capture uncertainty in individual health dynamics. This paper develops a vitality-based mortality framework in which death occurs when a latent health reserve is depleted, so that mortality risk evolves stochastically over the life cycle. The agent optimally chooses consumption, labor supply, portfolio allocation, and the timing of irreversible annuitization under joint financial and mortality risk, with utility defined over habit-adjusted consumption and leisure. We formulate the joint control and stopping problem as a two-dimensional variational inequality. Freezing the flow term in the reduced Hamilton-Jacobi-Bellman equation yields a closed-form continuation proxy and explicit consumption, labor and portfolio rules. On the interior working branch, higher vitality volatility raises consumption and lowers labor at given wealth and vitality, with the largest consumption effect at low vitality. The separable wealth dependence yields the Merton share. The annuity payout and the feasibility of purchase vary with vitality, and the location of an optimal stopping boundary remains undetermined. Our illustrations impose a feasible annuitization threshold. A feasible strategy financed by labor income gives an independent lower bound on the wealth required for immediate annuitization to be optimal. From a societal perspective, the vitality-based framework provides a quantitative basis for studying retirement decisions under heterogeneous, personalized longevity risk, and for connecting health uncertainty to annuity demand, late-life labor supply, and the design of retirement systems in aging populations."
+    },
+    {
+      "title": "Multiplicity and Uniqueness of Nash Equilibria in Strategic Risk Sharing",
+      "url": "https://arxiv.org/abs/2612.43874",
+      "source": "arXiv 2612.43874",
+      "text": "Anthropelos and Kardaras (2017, Finance and Stochastics 21(3):815-865) left open whether Nash equilibria in CARA risk-sharing games are unique with three or more agents. On finite state spaces we classify: with at most three agents or at most two states the equilibrium is unique for all risk tolerances and beliefs, while with at least four agents and three states there are risk tolerances for which a nonempty open set of beliefs gives at least three equilibria. With three agents uniqueness holds on any probability space. With equal risk tolerances the equilibrium is unique for four agents; for five or more, uniqueness fails on finite state spaces with enough states. Uniqueness rests on positivity of the Jacobian determinant and a degree argument, for three agents with computer-assisted polynomial certificates; non-uniqueness rests on exact rational witnesses. Almost every belief with an equilibrium of negative index has an odd number, at least three, of equilibria. As belief disagreement is scaled up from zero, uniqueness cannot be lost before an equilibrium becomes degenerate."
     }
   ]
 }
