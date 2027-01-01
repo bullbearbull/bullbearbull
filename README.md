@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/ai-usb-hub">AI USB Hub&#58; Let your AI agent reboot one USB device at a ti…</a> · <a href="https://arxiv.org/abs/2612.46635">TempusRADAR&#58; Exploiting Multi-View Complementarity by Infer…</a></sub>
+<sub><a href="https://www.producthunt.com/products/github-copilot">GitHub Copilot Automations for JetBrains&#58; Schedule recurrin…</a> · <a href="https://arxiv.org/abs/2612.46635">TempusRADAR&#58; Exploiting Multi-View Complementarity by Infer…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
