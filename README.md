@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.48160">
+<a href="https://arxiv.org/abs/2612.45624">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/hum-9">Hum&#58; Let your agents talk to each other</a> · <a href="https://arxiv.org/abs/2612.48160">The fuzzy core and lifted pricing of defaultable insurance</a></sub>
+<sub><a href="https://www.producthunt.com/products/omi-teamup">Omi TeamUp&#58; AI teammates with their own computer</a> · <a href="https://arxiv.org/abs/2612.45624">The Value of One More Count in Portfolio Risk Assessment&#58; S…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
