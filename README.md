@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.48842">
+<a href="https://arxiv.org/abs/2612.49610">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html">Scaling the DuckDB Korea Community in 2027&#58; Weekly Meetups,…</a> · <a href="https://arxiv.org/abs/2612.48842">Tail Weight Beyond Volatility&#58;The Lepto Ratio of U.S. Daily…</a></sub>
+<sub><a href="https://huggingface.co/blog/agentic-resource-discovery">Agentic Resource Discovery 1.0 and Banyan&#58; Connecting Agent…</a> · <a href="https://arxiv.org/abs/2612.49610">Volatility Drag in Short-Maturity Options on Leveraged Exch…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
