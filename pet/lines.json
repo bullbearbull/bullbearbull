@@ -2,11 +2,11 @@
   "lines": [
     {
       "kind": "news",
-      "title": "Scaling the DuckDB Korea Community in 2027: Weekly Meetups, Quarterly Workshops, and Semi-Annual Conferences",
-      "source": "duckdb.org",
-      "url": "https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html",
-      "reaction": "1월 30일부터 매주 토요일마다 모임이 열린대! 나도 토요일엔 Zoom 켜놓고 있어야지.",
-      "at": "2026-12-29T13:39+09:00"
+      "title": "523K docs in a 93 MiB file, 2 ms search vs. DuckDB and SQLite",
+      "source": "github.com",
+      "url": "https://github.com/simeronAI/simeron-recall",
+      "reaction": "Search plus decryption in 2 ms? My nap takes longer than that.",
+      "at": "2027-01-03T01:27+09:00"
     },
     {
       "kind": "paper",
@@ -183,6 +183,30 @@
       "url": "https://arxiv.org/abs/2612.45624",
       "reaction": "Just one smartly chosen count can tighten the risk range? Wild.",
       "at": "2027-01-01T01:28+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Timbrel: Split any song into stems and play your part",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/timbrel",
+      "reaction": "Pull a song apart into stems, then play just your part? Cute idea.",
+      "at": "2027-01-03T01:27+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "Repertoire: Find and reuse your Claude Code, Codex and Cursor prompts",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/repertoire-2",
+      "reaction": "Cursor 프롬프트 다시 찾아 쓸 수 있대? 좋은 질문 어디 뒀더라 맨날 헤매는데.",
+      "at": "2027-01-03T01:27+09:00"
+    },
+    {
+      "kind": "service",
+      "title": "iClare Mail: Open-source email client with an AI agent you control",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/iclare-mail",
+      "reaction": "An AI agent in my inbox I control? Handy, but I'd still check it.",
+      "at": "2027-01-03T01:27+09:00"
     },
     {
       "kind": "service",
@@ -524,7 +548,11 @@
     "https://www.producthunt.com/products/memo-20",
     "https://www.producthunt.com/products/lusor",
     "https://www.producthunt.com/products/fluid-8",
-    "https://arxiv.org/abs/2612.51177"
+    "https://arxiv.org/abs/2612.51177",
+    "https://www.producthunt.com/products/iclare-mail",
+    "https://github.com/simeronAI/simeron-recall",
+    "https://www.producthunt.com/products/repertoire-2",
+    "https://www.producthunt.com/products/timbrel"
   ],
   "shelf": []
 }
