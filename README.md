@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://github.com/simeronAI/simeron-recall">523K docs in a 93 MiB file, 2 ms search vs. DuckDB and SQLi…</a> · <a href="https://arxiv.org/abs/2612.48160">The fuzzy core and lifted pricing of defaultable insurance</a></sub>
+<sub><a href="https://huggingface.co/blog/agentic-resource-discovery">Agentic Resource Discovery 1.0 and Banyan&#58; Connecting Agent…</a> · <a href="https://arxiv.org/abs/2612.48160">The fuzzy core and lifted pricing of defaultable insurance</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
