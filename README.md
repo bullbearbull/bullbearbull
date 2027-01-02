@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.49526">
+<a href="https://arxiv.org/abs/2612.49998">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/graphify-4">Graphify&#58; An open source map of your codebase for your codi…</a> · <a href="https://arxiv.org/abs/2612.49526">Optimal Retirement and Annuitization via Stochastic Vitality</a></sub>
+<sub><a href="https://www.producthunt.com/products/omi-teamup">Omi TeamUp&#58; AI teammates with their own computer</a> · <a href="https://arxiv.org/abs/2612.49998">FuExoMLP&#58; Lightweight state-conditioned mapping of future c…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
