@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.48031">
+<a href="https://arxiv.org/abs/2612.45895">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/xiaomi">Xiaomi-Robotics-2&#58; One AI model for 200+ real-world robot t…</a> · <a href="https://arxiv.org/abs/2612.48031">Rethinking Historical Exogenous Sequence Encoding for Time…</a></sub>
+<sub><a href="https://www.producthunt.com/products/dotell">DoTell&#58; An endless canvas where AI maps out your ideas</a> · <a href="https://arxiv.org/abs/2612.45895">ClaimPilot&#58; An Agentic System for Auditable Healthcare Clai…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
