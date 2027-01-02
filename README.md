@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.42938">
+<a href="https://arxiv.org/abs/2612.44187">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/lucebox">Lucebox&#58; Run your coding agents on a box under your desk</a> · <a href="https://arxiv.org/abs/2612.42938">When Does More Capital Make an Insurer Less Safe?</a></sub>
+<sub><a href="https://www.producthunt.com/products/memo-20">Memo&#58; One memory for every agent you use</a> · <a href="https://arxiv.org/abs/2612.44187">Conditional mean risk sharing for independent risks with in…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
