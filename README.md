@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.45895">
+<a href="https://arxiv.org/abs/2612.50098">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html">Scaling the DuckDB Korea Community in 2027&#58; Weekly Meetups,…</a> · <a href="https://arxiv.org/abs/2612.45895">ClaimPilot&#58; An Agentic System for Auditable Healthcare Clai…</a></sub>
+<sub><a href="https://www.producthunt.com/products/memo-20">Memo&#58; One memory for every agent you use</a> · <a href="https://arxiv.org/abs/2612.50098">Balancing Accuracy and Efficiency in Time Series Foundation…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)

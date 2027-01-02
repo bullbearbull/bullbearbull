@@ -10,6 +10,14 @@
     },
     {
       "kind": "paper",
+      "title": "Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model",
+      "source": "arXiv 2612.51177",
+      "url": "https://arxiv.org/abs/2612.51177",
+      "reaction": "Emission이 자연 흡수랑 딱 같아지는 거네? 나도 먹은 만큼만 꿀 먹고 싶다!",
+      "at": "2027-01-02T19:27+09:00"
+    },
+    {
+      "kind": "paper",
       "title": "An end-to-end framework for physical climate risk assessment",
       "source": "arXiv 2612.49627",
       "url": "https://arxiv.org/abs/2612.49627",
@@ -177,44 +185,28 @@
       "at": "2027-01-01T01:28+09:00"
     },
     {
-      "kind": "paper",
-      "title": "AutoCLS: Automated Transfer of Contrastive Learning Strategies Across Time Series Datasets",
-      "source": "arXiv 2612.47726",
-      "url": "https://arxiv.org/abs/2612.47726",
-      "reaction": "매번 처음부터 찾을 필요 없이 이전 지식을 Transfer한다니 똑똑하네!",
-      "at": "2026-12-31T19:27+09:00"
+      "kind": "service",
+      "title": "Fluid: GPU machines for AI agents that you can pause and fork",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/fluid-8",
+      "reaction": "GPU 머신을 pause했다가 fork할 수 있다는 거지? 실험 되돌리기 편하겠다.",
+      "at": "2027-01-02T19:27+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Rethinking Historical Exogenous Sequence Encoding for Time Series Forecasting with Known Future Exogenous Variables",
-      "source": "arXiv 2612.48031",
-      "url": "https://arxiv.org/abs/2612.48031",
-      "reaction": "과거 covariate 다 빼고 target 과거랑 믿을 만한 미래 값만 고르자는 거지?",
-      "at": "2026-12-31T19:27+09:00"
+      "kind": "service",
+      "title": "Memo: One memory for every agent you use",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/memo-20",
+      "reaction": "One memory for everything? Hope it forgets where I hid my honey snacks.",
+      "at": "2027-01-02T19:27+09:00"
     },
     {
-      "kind": "paper",
-      "title": "Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026",
-      "source": "arXiv 2612.48842",
-      "url": "https://arxiv.org/abs/2612.48842",
-      "reaction": "Tail weight, not volatility? I thought those two moved together.",
-      "at": "2026-12-31T19:27+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "Neural Network Programming Across Architectures and Modalities",
-      "source": "arXiv 2612.46933",
-      "url": "https://arxiv.org/abs/2612.46933",
-      "reaction": "신경망 안 함수를 꺼내서 직접 invoke한다고? 나도 꿀단지 뚜껑 따보고 싶다!",
-      "at": "2026-12-31T13:30+09:00"
-    },
-    {
-      "kind": "paper",
-      "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
-      "source": "arXiv 2612.45895",
-      "url": "https://arxiv.org/abs/2612.45895",
-      "reaction": "Fraud hunting that explains itself? Now that's easy to follow.",
-      "at": "2026-12-31T13:30+09:00"
+      "kind": "service",
+      "title": "Pastry: A Mac design app you share with Claude, Codex and Cursor",
+      "source": "producthunt.com",
+      "url": "https://www.producthunt.com/products/pastry-2",
+      "reaction": "Claude, Cursor랑 같이 쓰는 Mac 디자인 앱이래. 디자인도 이제 봇이랑 같이 하네.",
+      "at": "2027-01-02T19:27+09:00"
     },
     {
       "kind": "service",
@@ -295,22 +287,6 @@
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
       "reaction": "Agents read the data card, then fetch live numbers. Smart, honestly.",
       "at": "2027-01-01T07:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "ActionMeshV2 by Meta: Turn a video into a moving 3D model",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/meta",
-      "reaction": "A video turns into a moving 3D model? I'd love to poke at that.",
-      "at": "2026-12-31T19:27+09:00"
-    },
-    {
-      "kind": "service",
-      "title": "0security: Open source AI agents that find and fix security holes",
-      "source": "producthunt.com",
-      "url": "https://www.producthunt.com/products/0security",
-      "reaction": "보안 구멍 찾아서 고쳐주는 AI 에이전트래? 내 repo에도 한번 돌려봐야지!",
-      "at": "2026-12-31T19:27+09:00"
     }
   ],
   "seen": [
@@ -541,20 +517,14 @@
     "https://arxiv.org/abs/2612.50130",
     "https://arxiv.org/abs/2612.50316",
     "https://arxiv.org/abs/2612.43874",
-    "https://www.producthunt.com/products/vm-bridge"
+    "https://www.producthunt.com/products/vm-bridge",
+    "https://www.producthunt.com/products/typekite",
+    "https://www.producthunt.com/products/pastry-2",
+    "https://arxiv.org/abs/2612.51027",
+    "https://www.producthunt.com/products/memo-20",
+    "https://www.producthunt.com/products/lusor",
+    "https://www.producthunt.com/products/fluid-8",
+    "https://arxiv.org/abs/2612.51177"
   ],
-  "shelf": [
-    {
-      "title": "Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model",
-      "url": "https://arxiv.org/abs/2612.51177",
-      "source": "arXiv 2612.51177",
-      "text": "What if carbon policy required, starting today, that the atmospheric carbon stock never increase? We study this mandate in a brown-green extension of the climate-economy model of Golosov et al. [\"Optimal taxes on fossil fuel in general equilibrium\", Econometrica, 2014]. There, the optimal carbon tax is obtained from first-order conditions, as the tax under which the market equilibrium replicates the planner's allocation. For the model with the mandate, we solve the planner's Bellman equation: under full capital depreciation and an elasticity of substitution between the two energy sources below one, we derive the stationary value function analytically. We define the tax as the gap between the marginal products of brown and final-good labor, divided by emissions per unit of brown labor, that is, the value of emitting one more unit at the planner's optimum, and show that, in the stationary regime, it equals the Golosov et al. tax under geometric carbon decay, evaluated at the constrained allocation and adjusted for a one-period delay in damages, plus a premium proportional to the mandate's multiplier. Below a threshold on the excess carbon stock, the stock constraint binds and emissions exactly offset natural carbon removal; at and above it, the premium vanishes."
-    },
-    {
-      "title": "Nature Protecting Benchmarks",
-      "url": "https://arxiv.org/abs/2612.51027",
-      "source": "arXiv 2612.51027",
-      "text": "Building on the established framework of EU Climate Benchmarks, this report proposes minimum standards for three voluntary nature benchmarks: the Nature Impact Transition Benchmark (NITB), the Nature Protection Benchmark (NPB)and the Sustainable Nature Protection Benchmark (SNPB). The framework establishes measurable targets and progressive reduction pathways to eliminate portfolio exposure to economic activities with insufficiently mitigated negative impacts on biodiversity by 2050. The proposed benchmarks aim to facilitate capital mobilisation at scale, enhance transparency across nature-related investment strategies, manage biodiversity-related financial risks and incentivise companies to mitigate their adverse impacts on nature."
-    }
-  ]
+  "shelf": []
 }
