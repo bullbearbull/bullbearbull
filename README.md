@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/omi-teamup">Omi TeamUp&#58; AI teammates with their own computer</a> · <a href="https://arxiv.org/abs/2612.45895">ClaimPilot&#58; An Agentic System for Auditable Healthcare Clai…</a></sub>
+<sub><a href="https://duckdb.org/2026/12/29/duckdb-korea-community-roadmap-2027.html">Scaling the DuckDB Korea Community in 2027&#58; Weekly Meetups,…</a> · <a href="https://arxiv.org/abs/2612.45895">ClaimPilot&#58; An Agentic System for Auditable Healthcare Clai…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
