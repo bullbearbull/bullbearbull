@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.51177">
+<a href="https://arxiv.org/abs/2612.45624">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://github.com/simeronAI/simeron-recall">523K docs in a 93 MiB file, 2 ms search vs. DuckDB and SQLi…</a> · <a href="https://arxiv.org/abs/2612.51177">Social Cost of Carbon in a Deterministic Climate-Economy Eq…</a></sub>
+<sub><a href="https://www.producthunt.com/products/repertoire-2">Repertoire&#58; Find and reuse your Claude Code, Codex and Curs…</a> · <a href="https://arxiv.org/abs/2612.45624">The Value of One More Count in Portfolio Risk Assessment&#58; S…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
