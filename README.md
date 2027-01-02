@@ -8,7 +8,7 @@
 </picture>
 
 <!-- pet:start -->
-<a href="https://arxiv.org/abs/2612.50578">
+<a href="https://arxiv.org/abs/2612.47726">
   <picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-dark-mobile.webp">
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/bullbearbull/bullbearbull/pet-output/pet-light-mobile.webp">
@@ -17,7 +17,7 @@
   </picture>
 </a>
 
-<sub><a href="https://www.producthunt.com/products/autumn-5">Autumn&#58; Open-source Skydive alternative&#58; control Windows by…</a> · <a href="https://arxiv.org/abs/2612.50578">A coupled Brenier--Strassen Theorem for martingale transpor…</a></sub>
+<sub><a href="https://www.producthunt.com/products/hum-9">Hum&#58; Let your agents talk to each other</a> · <a href="https://arxiv.org/abs/2612.47726">AutoCLS&#58; Automated Transfer of Contrastive Learning Strateg…</a></sub>
 <!-- pet:end -->
 
 [LinkedIn](https://www.linkedin.com/in/minwoo-j-4a1034205)
